@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: إنشاء حالة رسومات مخصصة في PDF باستخدام Aspose.Pdf. تعلم كيفية تعديل
   موارد PDF وإضافة شفافية إلى PDF في بضع خطوات فقط.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

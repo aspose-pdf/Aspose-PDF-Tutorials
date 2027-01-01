@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Tambahkan state grafis PDF menggunakan Aspose.Pdf di C# untuk memodifikasi
   transparansi PDF. Ikuti panduan langkah demi langkah ini untuk menyematkan state
   grafis khusus dan mengontrol opasitas.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

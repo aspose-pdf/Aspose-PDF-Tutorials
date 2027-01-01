@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: เพิ่มสถานะกราฟิกใน PDF ด้วย Aspose.Pdf บน C# เพื่อแก้ไขความโปร่งใสของ
   PDF. ทำตามคู่มือขั้นตอนต่อขั้นตอนนี้เพื่อฝังสถานะกราฟิกที่กำหนดเองและควบคุมความทึบแสง.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

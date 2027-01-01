@@ -5,7 +5,6 @@ date: 2026-09-08
 description: Aspose kullanarak bir PDF'yi ICC profili belirterek PDF/X‑1A'ye nasıl
   dönüştüreceğinizi öğrenin. PDF dönüşüm seçeneklerini, ICC eklemeyi ve C#'ta Aspose
   ile PDF yüklemeyi keşfedin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

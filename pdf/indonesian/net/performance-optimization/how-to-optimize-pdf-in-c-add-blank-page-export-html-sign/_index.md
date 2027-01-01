@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Pelajari cara mengoptimalkan PDF di C# dengan kompresi gambar tanpa kehilangan
   kualitas, menyisipkan halaman kosong, mengekspor PDF ke HTML, dan menambahkan tanda
   tangan digital—semua dalam satu panduan.
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

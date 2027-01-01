@@ -4,7 +4,6 @@ category: general
 date: 2026-03-01
 description: เรียนรู้วิธีการปรับแต่ง PDF ใน C# ด้วยการบีบอัดภาพแบบไม่มีการสูญเสียข้อมูล,
   แทรกหน้าว่าง, ส่งออก PDF เป็น HTML, และเพิ่มลายเซ็นดิจิทัล—ทั้งหมดในคู่มือเดียว
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Tạo PDF tóm tắt bằng Aspose.Pdf.AI và OpenAI trong C#. Tìm hiểu cách
   thiết lập khóa API OpenAI, tạo PDF tóm tắt và tùy chỉnh các tùy chọn.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

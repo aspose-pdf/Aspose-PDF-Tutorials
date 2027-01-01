@@ -5,7 +5,6 @@ date: 2026-10-07
 description: C#'ta Aspose.Pdf kullanarak grafik durumu ekleyerek PDF şeffaflığını
   değiştirin. Özel grafik durumlarını gömmek ve opaklığı kontrol etmek için bu adım
   adım kılavuzu izleyin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

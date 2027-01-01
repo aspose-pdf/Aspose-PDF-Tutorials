@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Tạo trạng thái đồ họa tùy chỉnh trong PDF với Aspose.Pdf. Tìm hiểu cách
   chỉnh sửa tài nguyên PDF và thêm độ trong suốt vào PDF chỉ trong vài bước.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

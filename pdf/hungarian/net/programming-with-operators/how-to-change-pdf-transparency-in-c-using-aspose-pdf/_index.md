@@ -5,7 +5,6 @@ date: 2026-09-24
 description: Tanulja meg, hogyan módosíthatja a PDF átlátszóságát C#‑ban az Aspose.Pdf
   segítségével. Ez a lépésről‑lépésre útmutató a PDF átlátszóságot, keverési módot
   és a grafikai állapot szerkesztését tárgyalja.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

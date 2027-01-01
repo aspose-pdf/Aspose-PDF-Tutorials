@@ -4,7 +4,6 @@ category: general
 date: 2026-09-24
 description: Aspose.Pdf के साथ C# में PDF की पारदर्शिता कैसे बदलें, सीखें। यह चरण‑दर‑चरण
   गाइड PDF अपारदर्शिता, ब्लेंड मोड और ग्राफ़िक्स स्टेट संपादन को कवर करता है।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Lägg till grafikstatus i PDF med Aspose.Pdf i C# för att ändra PDF‑transparensen.
   Följ den här steg‑för‑steg‑guiden för att bädda in anpassade grafikstatusar och
   kontrollera opaciteten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

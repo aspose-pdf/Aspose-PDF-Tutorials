@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Tambahkan transparansi ke PDF dengan Aspose.PDF untuk .NET, edit sumber
   daya PDF, dan simpan file PDF yang dimodifikasi dalam satu contoh yang dapat dijalankan.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

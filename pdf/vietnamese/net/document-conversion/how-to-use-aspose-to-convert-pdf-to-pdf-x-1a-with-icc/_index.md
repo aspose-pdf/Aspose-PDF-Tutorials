@@ -5,7 +5,6 @@ date: 2026-09-08
 description: Cách sử dụng Aspose để chuyển đổi PDF sang PDF/X‑1A đồng thời chỉ định
   hồ sơ ICC. Tìm hiểu các tùy chọn chuyển đổi PDF, cách thêm ICC và tải PDF bằng Aspose
   trong C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

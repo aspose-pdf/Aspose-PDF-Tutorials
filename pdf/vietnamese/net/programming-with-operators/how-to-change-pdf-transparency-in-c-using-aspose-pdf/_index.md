@@ -5,7 +5,6 @@ date: 2026-09-24
 description: Tìm hiểu cách thay đổi độ trong suốt của PDF trong C# với Aspose.Pdf.
   Hướng dẫn từng bước này bao gồm độ mờ của PDF, chế độ hòa trộn và chỉnh sửa trạng
   thái đồ họa.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Utwórz niestandardowy stan graficzny w PDF przy użyciu Aspose.Pdf. Dowiedz
   się, jak edytować zasoby PDF i dodać przezroczystość w PDF w kilku prostych krokach.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

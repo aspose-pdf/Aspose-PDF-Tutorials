@@ -5,7 +5,6 @@ date: 2026-09-08
 description: Cómo usar Aspose para convertir un PDF a PDF/X‑1A especificando un perfil
   ICC. Aprende las opciones de conversión de PDF, cómo agregar ICC y cargar PDF con
   Aspose en C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Přidejte grafický stav PDF pomocí Aspose.Pdf v C# pro úpravu průhlednosti
   PDF. Postupujte podle tohoto krok‑za‑krokem průvodce, abyste vložili vlastní grafické
   stavy a ovládali neprůhlednost.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

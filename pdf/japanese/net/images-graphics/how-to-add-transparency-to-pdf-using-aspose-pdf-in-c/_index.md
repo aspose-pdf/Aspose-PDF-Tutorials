@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Aspose.PDF for .NET を使用して PDF に透明性を追加し、PDF リソースを編集し、単一の実行可能なサンプルで変更された
   PDF ファイルを保存します。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

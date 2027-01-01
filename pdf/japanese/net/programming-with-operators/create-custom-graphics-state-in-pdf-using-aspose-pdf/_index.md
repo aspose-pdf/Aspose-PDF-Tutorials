@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Aspose.Pdf を使用して PDF にカスタム グラフィックス状態を作成します。PDF のリソースを編集し、数ステップで透過 PDF
   を追加する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

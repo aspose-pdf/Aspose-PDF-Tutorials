@@ -5,7 +5,6 @@ date: 2026-09-24
 description: Узнайте, как изменить прозрачность PDF в C# с помощью Aspose.Pdf. Это
   пошаговое руководство охватывает непрозрачность PDF, режим наложения и редактирование
   графического состояния.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: إضافة حالة رسومية إلى ملف PDF باستخدام Aspose.Pdf في C# لتعديل شفافية
   PDF. اتبع هذا الدليل خطوة بخطوة لتضمين حالات رسومية مخصصة والتحكم في الشفافية.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

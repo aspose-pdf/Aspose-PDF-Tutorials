@@ -5,7 +5,6 @@ date: 2026-11-28
 description: C# में Aspose.Pdf.AI और OpenAI का उपयोग करके सारांश PDF बनाएं। जानें
   कि OpenAI API कुंजी कैसे सेट करें, PDF सारांश कैसे उत्पन्न करें, और विकल्पों को
   कैसे अनुकूलित करें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

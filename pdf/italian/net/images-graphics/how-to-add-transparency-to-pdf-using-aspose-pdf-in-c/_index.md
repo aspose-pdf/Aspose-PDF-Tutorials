@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Aggiungi trasparenza al PDF con Aspose.PDF per .NET, modifica le risorse
   PDF e salva i file PDF modificati in un unico esempio eseguibile.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

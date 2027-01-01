@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Tanulja meg, hogyan optimalizálja a PDF-et C#-ban veszteségmentes képtömörítéssel,
   hogyan szúrjon be üres oldalt, hogyan exportálja a PDF-et HTML-be, és hogyan adjon
   digitális aláírást – mindezt egy útmutatóban.
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

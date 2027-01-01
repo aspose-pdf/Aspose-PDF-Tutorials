@@ -4,7 +4,6 @@ category: general
 date: 2026-09-24
 description: Naučte se, jak změnit průhlednost PDF v C# pomocí Aspose.Pdf. Tento krok‑za‑krokem
   průvodce pokrývá průhlednost PDF, režim míchání a úpravu grafického stavu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Maak een aangepaste grafische toestand in PDF met Aspose.Pdf. Leer hoe
   je PDF‑resources bewerkt en transparantie toevoegt aan PDF in slechts een paar stappen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

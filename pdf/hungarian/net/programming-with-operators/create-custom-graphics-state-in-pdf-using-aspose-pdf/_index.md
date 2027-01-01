@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Egyedi grafikai állapot létrehozása PDF-ben az Aspose.Pdf segítségével.
   Tanulja meg, hogyan szerkesztheti a PDF-erőforrásokat, és adjon hozzá átlátszóságot
   a PDF-hez néhány lépésben.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

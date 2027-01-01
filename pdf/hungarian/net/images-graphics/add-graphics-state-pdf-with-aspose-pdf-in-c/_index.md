@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Grafikus állapot hozzáadása PDF-hez az Aspose.Pdf C# használatával a
   PDF átlátszóságának módosításához. Kövesse ezt a lépésről‑lépésre útmutatót az egyedi
   grafikus állapotok beágyazásához és az átlátszóság vezérléséhez.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

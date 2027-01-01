@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Grafikzustand PDF mit Aspose.Pdf in C# hinzufügen, um die PDF‑Transparenz
   zu ändern. Folgen Sie dieser Schritt‑für‑Schritt‑Anleitung, um benutzerdefinierte
   Grafikzustände einzubetten und die Opazität zu steuern.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

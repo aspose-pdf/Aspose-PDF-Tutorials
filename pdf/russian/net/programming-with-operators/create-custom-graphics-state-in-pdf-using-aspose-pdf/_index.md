@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Создайте пользовательское графическое состояние в PDF с помощью Aspose.Pdf.
   Узнайте, как редактировать ресурсы PDF и добавить прозрачность в PDF всего за несколько
   шагов.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

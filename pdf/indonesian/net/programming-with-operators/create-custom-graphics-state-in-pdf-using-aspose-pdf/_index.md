@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Buat state grafik khusus dalam PDF dengan Aspose.Pdf. Pelajari cara mengedit
   sumber daya PDF dan menambahkan transparansi PDF dalam beberapa langkah saja.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

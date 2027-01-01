@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Create custom graphics state in PDF with Aspose.Pdf. Learn how to edit
   PDF resources and add transparency PDF in just a few steps.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

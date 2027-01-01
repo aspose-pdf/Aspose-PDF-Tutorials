@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Voeg transparantie toe aan PDF met Aspose.PDF voor .NET, bewerk PDF‑bronnen
   en sla gewijzigde PDF‑bestanden op in één uitvoerbaar voorbeeld.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

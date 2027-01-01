@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Aspose.Pdf.AI ve OpenAI kullanarak C#'te özet PDF oluşturun. OpenAI API
   anahtarını nasıl ayarlayacağınızı, PDF özetini nasıl oluşturacağınızı ve seçenekleri
   nasıl özelleştireceğinizi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Dodaj stan graficzny PDF przy użyciu Aspose.Pdf w C#, aby zmodyfikować
   przezroczystość PDF. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby osadzić
   niestandardowe stany graficzne i kontrolować krycie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

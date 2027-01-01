@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Создайте PDF‑резюме с помощью Aspose.Pdf.AI и OpenAI на C#. Узнайте,
   как установить ключ API OpenAI, сгенерировать PDF‑резюме и настроить параметры.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

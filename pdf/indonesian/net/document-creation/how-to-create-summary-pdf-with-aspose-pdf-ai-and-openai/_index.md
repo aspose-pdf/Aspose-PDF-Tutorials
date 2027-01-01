@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Buat PDF ringkasan menggunakan Aspose.Pdf.AI dan OpenAI dalam C#. Pelajari
   cara mengatur kunci API OpenAI, menghasilkan ringkasan PDF, dan menyesuaikan opsi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: Aspose를 사용하여 ICC 프로파일을 지정하면서 PDF를 PDF/X‑1A로 변환하는 방법. PDF 변환 옵션, ICC 추가
   방법, C#에서 Aspose로 PDF를 로드하는 방법을 배웁니다.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

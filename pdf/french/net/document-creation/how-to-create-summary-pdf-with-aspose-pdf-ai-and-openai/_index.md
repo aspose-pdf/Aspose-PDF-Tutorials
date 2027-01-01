@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Créer un PDF de résumé en utilisant Aspose.Pdf.AI et OpenAI en C#. Apprenez
   comment définir la clé API OpenAI, générer un résumé PDF et personnaliser les options.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

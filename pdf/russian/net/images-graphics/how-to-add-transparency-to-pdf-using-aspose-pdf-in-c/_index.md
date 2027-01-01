@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Добавьте прозрачность в PDF с помощью Aspose.PDF для .NET, отредактируйте
   ресурсы PDF и сохраните изменённые PDF‑файлы в одном исполняемом примере.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

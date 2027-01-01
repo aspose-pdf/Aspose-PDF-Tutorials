@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Aggiungi lo stato grafico PDF usando Aspose.Pdf in C# per modificare
   la trasparenza del PDF. Segui questa guida passo passo per incorporare stati grafici
   personalizzati e controllare l'opacità.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

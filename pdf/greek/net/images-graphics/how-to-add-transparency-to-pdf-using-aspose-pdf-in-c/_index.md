@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Προσθέστε διαφάνεια σε PDF με το Aspose.PDF για .NET, επεξεργαστείτε
   πόρους PDF και αποθηκεύστε τροποποιημένα αρχεία PDF σε ένα ενιαίο, εκτελέσιμο παράδειγμα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

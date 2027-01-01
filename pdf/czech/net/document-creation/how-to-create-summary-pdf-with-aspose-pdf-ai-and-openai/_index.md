@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Vytvořte souhrnný PDF pomocí Aspose.Pdf.AI a OpenAI v C#. Naučte se,
   jak nastavit klíč API OpenAI, vygenerovat souhrn PDF a přizpůsobit možnosti.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

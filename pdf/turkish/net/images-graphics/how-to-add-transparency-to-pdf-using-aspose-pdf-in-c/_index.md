@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Aspose.PDF for .NET ile PDF'ye şeffaflık ekleyin, PDF kaynaklarını düzenleyin
   ve tek bir çalıştırılabilir örnekte değiştirilmiş PDF dosyalarını kaydedin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

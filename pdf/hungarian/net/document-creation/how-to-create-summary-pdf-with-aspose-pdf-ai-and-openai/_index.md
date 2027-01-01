@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Készíts összefoglaló PDF-et az Aspose.Pdf.AI és az OpenAI használatával
   C#-ban. Tanulja meg, hogyan állítsa be az OpenAI API kulcsot, generáljon PDF-összefoglalót,
   és testreszabja a beállításokat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

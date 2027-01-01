@@ -5,7 +5,6 @@ date: 2026-09-24
 description: Leer hoe je PDF-transparantie kunt aanpassen in C# met Aspose.Pdf. Deze
   stapsgewijze gids behandelt PDF-opaciteit, mengmodus en het bewerken van de grafische
   toestand.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

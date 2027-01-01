@@ -4,7 +4,6 @@ category: general
 date: 2026-09-24
 description: Aspose.Pdf ile C#’ta PDF şeffaflığını nasıl değiştireceğinizi öğrenin.
   Bu adım‑adım kılavuz, PDF opaklığı, karışım modu ve grafik durumu düzenlemeyi kapsar.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

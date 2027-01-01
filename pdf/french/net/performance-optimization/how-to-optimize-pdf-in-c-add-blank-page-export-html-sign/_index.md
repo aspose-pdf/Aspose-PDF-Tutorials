@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Apprenez à optimiser les PDF en C# avec une compression d'images sans
   perte, insérer une page blanche, exporter le PDF en HTML et ajouter une signature
   numérique — le tout dans un seul guide.
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

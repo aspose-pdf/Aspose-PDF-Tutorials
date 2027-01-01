@@ -5,7 +5,6 @@ date: 2026-02-25
 description: Erstelle ein PDF‑Dokument in C# mit einer Schritt‑für‑Schritt‑Anleitung.
   Lerne, wie man Seiten zum PDF hinzufügt, Felder verknüpft und das PDF in C# problemlos
   speichert.
-draft: false
 keywords:
 - create pdf document
 - add pages to pdf

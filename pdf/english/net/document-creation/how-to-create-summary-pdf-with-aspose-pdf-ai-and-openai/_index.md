@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Create summary PDF using Aspose.Pdf.AI and OpenAI in C#. Learn how to
   set OpenAI API key, generate a PDF summary, and customize options.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

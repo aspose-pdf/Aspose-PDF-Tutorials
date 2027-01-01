@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: كيفية استخدام Aspose لتحويل ملف PDF إلى PDF/X‑1A مع تحديد ملف تعريف ICC.
   تعلّم خيارات تحويل PDF، وكيفية إضافة ICC، وكيفية تحميل PDF باستخدام Aspose في C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

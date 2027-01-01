@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Thêm độ trong suốt vào PDF bằng Aspose.PDF cho .NET, chỉnh sửa tài nguyên
   PDF và lưu các tệp PDF đã chỉnh sửa trong một ví dụ duy nhất, có thể chạy được.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-07
 description: 使用 Aspose.Pdf 於 C# 新增圖形狀態 PDF，以修改 PDF 透明度。請按照本分步指南嵌入自訂圖形狀態並控制不透明度。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

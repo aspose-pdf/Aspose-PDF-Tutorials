@@ -4,7 +4,6 @@ category: general
 date: 2026-03-01
 description: Học cách tối ưu PDF trong C# với nén ảnh không mất dữ liệu, chèn trang
   trắng, xuất PDF sang HTML và thêm chữ ký số—tất cả trong một hướng dẫn.
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

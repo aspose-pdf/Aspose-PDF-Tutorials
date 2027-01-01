@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Přidejte průhlednost do PDF pomocí Aspose.PDF pro .NET, upravte zdroje
   PDF a uložte upravené PDF soubory v jediném spustitelném příkladu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

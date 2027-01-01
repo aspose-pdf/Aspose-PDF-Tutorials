@@ -5,7 +5,6 @@ date: 2026-09-24
 description: Pelajari cara mengubah transparansi PDF di C# dengan Aspose.Pdf. Panduan
   langkah demi langkah ini mencakup opasitas PDF, mode perpaduan, dan penyuntingan
   keadaan grafis.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

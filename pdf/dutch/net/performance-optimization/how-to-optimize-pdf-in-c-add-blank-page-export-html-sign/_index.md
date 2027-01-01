@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Leer hoe je PDF in C# optimaliseert met verliesloze beeldcompressie,
   een lege pagina invoegt, PDF naar HTML exporteert en een digitale handtekening toevoegt
   — allemaal in één gids.
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

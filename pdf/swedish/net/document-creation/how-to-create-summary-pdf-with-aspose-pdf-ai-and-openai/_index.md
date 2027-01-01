@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Skapa sammanfattnings‑PDF med Aspose.Pdf.AI och OpenAI i C#. Lär dig
   hur du ställer in OpenAI API‑nyckel, genererar en PDF‑sammanfattning och anpassar
   alternativ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

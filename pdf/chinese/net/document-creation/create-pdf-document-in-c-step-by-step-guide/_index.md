@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-02-25
 description: 在 C# 中创建 PDF 文档的分步指南。学习如何向 PDF 添加页面、如何链接字段，以及如何轻松保存 PDF（C#）。
-draft: false
 keywords:
 - create pdf document
 - add pages to pdf

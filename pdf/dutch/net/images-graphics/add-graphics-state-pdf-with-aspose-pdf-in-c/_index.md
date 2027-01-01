@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Voeg een graphics state toe aan een PDF met Aspose.Pdf in C# om de transparantie
   van de PDF te wijzigen. Volg deze stap‑voor‑stap gids om aangepaste graphics states
   in te sluiten en de doorzichtigheid te regelen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

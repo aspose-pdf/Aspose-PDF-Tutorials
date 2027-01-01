@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: Jak použít Aspose k převodu PDF na PDF/X‑1A při specifikaci ICC profilu.
   Naučte se možnosti převodu PDF, jak přidat ICC a načíst PDF pomocí Aspose v C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

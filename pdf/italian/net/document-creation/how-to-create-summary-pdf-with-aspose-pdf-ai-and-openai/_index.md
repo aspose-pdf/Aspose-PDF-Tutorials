@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Crea un PDF di riepilogo usando Aspose.Pdf.AI e OpenAI in C#. Scopri
   come impostare la chiave API di OpenAI, generare un riepilogo PDF e personalizzare
   le opzioni.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

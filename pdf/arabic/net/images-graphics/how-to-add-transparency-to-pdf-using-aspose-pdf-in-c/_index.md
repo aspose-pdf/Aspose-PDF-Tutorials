@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: أضف الشفافية إلى ملف PDF باستخدام Aspose.PDF لـ .NET، حرّر موارد PDF،
   واحفظ ملفات PDF المعدلة في مثال واحد قابل للتنفيذ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-03-01
 description: C# ile kayıpsız görüntü sıkıştırması, boş sayfa ekleme, PDF'yi HTML'ye
   dışa aktarma ve dijital imza ekleme konularında PDF'yi nasıl optimize edeceğinizi
   tek bir rehberde öğrenin.
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

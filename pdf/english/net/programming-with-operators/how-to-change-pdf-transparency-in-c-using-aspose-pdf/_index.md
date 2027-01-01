@@ -4,7 +4,6 @@ category: general
 date: 2026-09-24
 description: Learn how to change PDF transparency in C# with Aspose.Pdf. This step‑by‑step
   guide covers PDF opacity, blend mode and graphics state editing.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Aspose.Pdf के साथ PDF में कस्टम ग्राफ़िक्स स्टेट बनाएं। सीखें कि PDF
   संसाधनों को कैसे संपादित करें और कुछ ही चरणों में PDF में ट्रांसपेरेंसी कैसे जोड़ें।
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

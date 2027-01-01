@@ -5,7 +5,6 @@ date: 2026-03-01
 description: Μάθετε πώς να βελτιστοποιήσετε το PDF σε C# με συμπίεση εικόνας χωρίς
   απώλειες, να εισάγετε κενή σελίδα, να εξάγετε το PDF σε HTML και να προσθέσετε ψηφιακή
   υπογραφή—όλα σε έναν οδηγό.
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

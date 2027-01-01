@@ -5,7 +5,6 @@ date: 2026-10-07
 description: Thêm trạng thái đồ họa PDF bằng Aspose.Pdf trong C# để thay đổi độ trong
   suốt của PDF. Hãy làm theo hướng dẫn từng bước này để nhúng các trạng thái đồ họa
   tùy chỉnh và kiểm soát độ mờ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

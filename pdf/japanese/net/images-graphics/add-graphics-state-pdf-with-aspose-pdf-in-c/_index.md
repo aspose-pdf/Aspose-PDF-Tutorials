@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-07
 description: Aspose.Pdf を使用して C# で PDF の透明度を変更するために、グラフィックスステートを追加します。このステップバイステップガイドに従って、カスタムグラフィックスステートを埋め込み、透明度を制御してください。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

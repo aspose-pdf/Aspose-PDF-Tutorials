@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Aspose.Pdf ile PDF'de özel grafik durumu oluşturun. PDF kaynaklarını
   nasıl düzenleyeceğinizi ve sadece birkaç adımda PDF'ye şeffaflık eklemeyi öğrenin.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

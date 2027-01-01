@@ -4,7 +4,6 @@ category: general
 date: 2026-03-01
 description: تعلم كيفية تحسين ملفات PDF في C# باستخدام ضغط الصور بدون فقدان، وإدراج
   صفحة فارغة، وتصدير PDF إلى HTML، وإضافة توقيع رقمي—كل ذلك في دليل واحد.
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

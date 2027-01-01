@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: เพิ่มความโปร่งใสให้กับ PDF ด้วย Aspose.PDF สำหรับ .NET, แก้ไขทรัพยากร
   PDF, และบันทึกไฟล์ PDF ที่แก้ไขแล้วในตัวอย่างเดียวที่สามารถรันได้
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

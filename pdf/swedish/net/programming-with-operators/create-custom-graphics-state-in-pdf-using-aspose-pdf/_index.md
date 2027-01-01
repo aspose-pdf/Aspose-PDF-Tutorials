@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Skapa anpassat grafikläge i PDF med Aspose.Pdf. Lär dig hur du redigerar
   PDF-resurser och lägger till transparens i PDF på bara några steg.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

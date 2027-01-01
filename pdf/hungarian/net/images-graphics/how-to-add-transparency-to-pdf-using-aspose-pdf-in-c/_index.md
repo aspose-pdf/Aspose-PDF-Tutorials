@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Átlátszóság hozzáadása PDF-hez az Aspose.PDF for .NET segítségével, PDF-erőforrások
   szerkesztése, és a módosított PDF-fájlok mentése egyetlen, futtatható példában.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-02-25
 description: C# ile adım adım kılavuzda PDF belgesi oluşturun. PDF'e sayfa eklemeyi,
   alanları bağlamayı ve PDF'i sorunsuz bir şekilde C# ile kaydetmeyi öğrenin.
-draft: false
 keywords:
 - create pdf document
 - add pages to pdf

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Dodaj przezroczystość do PDF przy użyciu Aspose.PDF dla .NET, edytuj
   zasoby PDF i zapisz zmodyfikowane pliki PDF w jednym, uruchamialnym przykładzie.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

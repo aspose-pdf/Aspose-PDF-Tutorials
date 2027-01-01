@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Add transparency to PDF with Aspose.PDF for .NET, edit PDF resources,
   and save modified PDF files in a single, runnable example.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -3,7 +3,6 @@ draft: true
 category: general
 date: 2026-10-17
 description: 使用 Aspose.PDF for .NET 为 PDF 添加透明度，编辑 PDF 资源，并在一个可运行的示例中保存修改后的 PDF 文件。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

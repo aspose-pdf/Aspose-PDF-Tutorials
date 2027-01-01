@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Δημιουργήστε προσαρμοσμένη κατάσταση γραφικών σε PDF με το Aspose.Pdf.
   Μάθετε πώς να επεξεργάζεστε πόρους PDF και να προσθέτετε διαφάνεια σε PDF σε λίγα
   μόνο βήματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

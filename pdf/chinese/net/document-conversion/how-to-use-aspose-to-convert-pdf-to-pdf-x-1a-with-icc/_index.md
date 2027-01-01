@@ -4,7 +4,6 @@ category: general
 date: 2026-09-08
 description: 如何使用 Aspose 将 PDF 转换为 PDF/X‑1A 并指定 ICC 配置文件。了解 PDF 转换选项、如何添加 ICC，以及在
   C# 中加载 Aspose PDF。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

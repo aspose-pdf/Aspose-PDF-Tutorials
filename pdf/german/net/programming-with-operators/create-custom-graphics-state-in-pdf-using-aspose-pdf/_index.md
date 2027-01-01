@@ -5,7 +5,6 @@ date: 2026-08-20
 description: Erstellen Sie einen benutzerdefinierten Grafikzustand in PDF mit Aspose.Pdf.
   Erfahren Sie, wie Sie PDF‑Ressourcen bearbeiten und Transparenz zu PDFs hinzufügen,
   in nur wenigen Schritten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

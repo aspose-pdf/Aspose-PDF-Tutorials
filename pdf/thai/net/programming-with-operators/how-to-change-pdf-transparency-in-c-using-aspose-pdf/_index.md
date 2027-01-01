@@ -4,7 +4,6 @@ category: general
 date: 2026-09-24
 description: เรียนรู้วิธีเปลี่ยนความโปร่งใสของ PDF ใน C# ด้วย Aspose.Pdf คู่มือแบบขั้นตอนนี้ครอบคลุมความทึบของ
   PDF โหมดการผสมและการแก้ไขสถานะกราฟิก
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

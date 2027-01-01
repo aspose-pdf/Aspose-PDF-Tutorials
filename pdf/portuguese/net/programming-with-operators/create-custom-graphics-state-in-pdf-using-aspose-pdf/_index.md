@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: Crie um estado gráfico personalizado em PDF com Aspose.Pdf. Aprenda como
   editar recursos de PDF e adicionar transparência ao PDF em apenas alguns passos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -5,7 +5,6 @@ date: 2026-09-24
 description: Μάθετε πώς να αλλάζετε τη διαφάνεια PDF σε C# με το Aspose.Pdf. Αυτός
   ο οδηγός βήμα‑βήμα καλύπτει τη διαφάνεια PDF, τη λειτουργία ανάμειξης και την επεξεργασία
   της κατάστασης γραφικών.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

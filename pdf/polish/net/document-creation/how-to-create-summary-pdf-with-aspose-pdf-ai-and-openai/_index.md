@@ -4,7 +4,6 @@ category: general
 date: 2026-11-28
 description: Utwórz podsumowanie PDF przy użyciu Aspose.Pdf.AI i OpenAI w C#. Dowiedz
   się, jak ustawić klucz API OpenAI, wygenerować podsumowanie PDF i dostosować opcje.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

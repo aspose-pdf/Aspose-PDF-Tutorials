@@ -4,7 +4,6 @@ category: general
 date: 2026-02-25
 description: Skapa pdf-dokument i C# med en steg‑för‑steg‑guide. Lär dig hur du lägger
   till sidor i pdf, hur du länkar fält och sparar pdf i C# utan krångel.
-draft: false
 keywords:
 - create pdf document
 - add pages to pdf

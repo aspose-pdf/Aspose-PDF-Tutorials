@@ -4,7 +4,6 @@ category: general
 date: 2026-10-17
 description: Lägg till transparens i PDF med Aspose.PDF för .NET, redigera PDF‑resurser
   och spara modifierade PDF‑filer i ett enda körbart exempel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

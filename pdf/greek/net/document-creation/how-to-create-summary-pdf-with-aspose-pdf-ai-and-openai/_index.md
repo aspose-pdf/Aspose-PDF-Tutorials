@@ -5,7 +5,6 @@ date: 2026-11-28
 description: Δημιουργήστε PDF περίληψης χρησιμοποιώντας το Aspose.Pdf.AI και το OpenAI
   σε C#. Μάθετε πώς να ορίσετε το κλειδί API του OpenAI, να δημιουργήσετε μια PDF
   περίληψη και να προσαρμόσετε τις επιλογές.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

@@ -4,7 +4,6 @@ category: general
 date: 2026-10-07
 description: Add graphics state pdf using Aspose.Pdf in C# to modify PDF transparency.
   Follow this step‑by‑step guide to embed custom graphics states and control opacity.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

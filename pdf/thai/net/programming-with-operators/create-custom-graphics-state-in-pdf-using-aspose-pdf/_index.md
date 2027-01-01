@@ -4,7 +4,6 @@ category: general
 date: 2026-08-20
 description: สร้างสถานะกราฟิกแบบกำหนดเองใน PDF ด้วย Aspose.Pdf เรียนรู้วิธีแก้ไขทรัพยากร
   PDF และเพิ่มความโปร่งใสให้ PDF เพียงไม่กี่ขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
