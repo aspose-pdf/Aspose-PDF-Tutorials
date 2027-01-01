@@ -271,5 +271,5 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/ja/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/ja/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

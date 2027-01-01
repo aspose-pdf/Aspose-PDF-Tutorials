@@ -177,5 +177,5 @@ Miłego kodowania!
 
 ## Powiązane samouczki
 
-- [Utwórz dokument PDF z Aspose.PDF – Dodaj stronę, kształt i zapisz](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Utwórz oznaczone PDF-y z Aspose.PDF dla .NET&#58; Kompletny przewodnik po zwiększaniu dostępności i struktury dokumentu](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
+- [Utwórz dokument PDF z Aspose.PDF – Dodaj stronę, kształt i zapisz](/pdf/pl/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Utwórz oznaczone PDF-y z Aspose.PDF dla .NET&#58; Kompletny przewodnik po zwiększaniu dostępności i struktury dokumentu](/pdf/pl/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)

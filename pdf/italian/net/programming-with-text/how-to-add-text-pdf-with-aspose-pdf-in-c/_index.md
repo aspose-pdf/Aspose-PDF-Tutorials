@@ -201,6 +201,6 @@ Pronto a esplorare di più? Prova ad aggiungere immagini, disegnare forme o crea
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come aggiungere un timbro di testo a PDF usando Aspose.PDF .NET: Guida completa](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Come ruotare il testo nei PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Aggiungere, modificare ed estrarre testo usando Aspose.PDF per .NET](/pdf/english/net/programming-with-text/)
+- [Come aggiungere un timbro di testo a PDF usando Aspose.PDF .NET: Guida completa](/pdf/it/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Come ruotare il testo nei PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/it/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Aggiungere, modificare ed estrarre testo usando Aspose.PDF per .NET](/pdf/it/net/programming-with-text/)

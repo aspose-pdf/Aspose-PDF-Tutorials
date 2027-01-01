@@ -256,6 +256,6 @@ Thumbprint: A1B2C3D4E5F60718293A...
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在已有技巧的基础上继续深入。每篇资源都提供完整的可运行代码示例以及逐步解释，助你掌握更多 API 功能并在项目中尝试不同实现方式。
 
-- [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [How to Extract Images from PDF Signature Fields using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
+- [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/zh/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [How to Extract Images from PDF Signature Fields using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/zh/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

@@ -191,6 +191,6 @@ Kodlamaktan keyif alın ve PDF'lerinizin artık katı PDF/X‑1 standardına uyd
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.PDF for .NET Kullanarak PDF'leri PDF/X-4'e Dönüştürme: Adım Adım Kılavuz](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Aspose.PDF for .NET Kullanarak PDF'yi XML'e Dönüştürme: Adım Adım Kılavuz](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Aspose.PDF for .NET Kullanarak PDF Sayfalarını Görsellere Dönüştürme (Adım Adım Kılavuz)]( /pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Aspose.PDF for .NET Kullanarak PDF'leri PDF/X-4'e Dönüştürme: Adım Adım Kılavuz](/pdf/tr/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Aspose.PDF for .NET Kullanarak PDF'yi XML'e Dönüştürme: Adım Adım Kılavuz](/pdf/tr/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Aspose.PDF for .NET Kullanarak PDF Sayfalarını Görsellere Dönüştürme (Adım Adım Kılavuz)](/pdf/tr/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

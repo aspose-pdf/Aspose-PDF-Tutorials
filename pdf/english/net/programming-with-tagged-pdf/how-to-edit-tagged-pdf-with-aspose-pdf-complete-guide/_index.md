@@ -192,6 +192,6 @@ Happy coding, and may your PDFs always be both beautiful and accessible!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

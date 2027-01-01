@@ -211,6 +211,6 @@ Console.WriteLine(isCompliant
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접하게 관련된 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 작동 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.PDF .NET을 사용하여 PDF/A를 표준 PDF로 변환하기 : 종합 가이드](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
-- [Aspose.PDF for .NET을 사용하여 PDF에 만료 날짜 설정하기 (C# 튜토리얼)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
-- [종합 가이드: Aspose.PDF .NET을 사용하여 PDF를 TIFF로 변환하여 원활한 문서 변환 수행](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
+- [Aspose.PDF .NET을 사용하여 PDF/A를 표준 PDF로 변환하기 : 종합 가이드](/pdf/ko/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
+- [Aspose.PDF for .NET을 사용하여 PDF에 만료 날짜 설정하기 (C# 튜토리얼)](/pdf/ko/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
+- [종합 가이드: Aspose.PDF .NET을 사용하여 PDF를 TIFF로 변환하여 원활한 문서 변환 수행](/pdf/ko/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)

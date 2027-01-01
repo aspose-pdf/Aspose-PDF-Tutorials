@@ -213,5 +213,5 @@ Punya pertanyaan lebih lanjut tentang konversi PDF, atau menemukan kasus khusus 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi PDF ke PDF/X-4 Menggunakan Aspose.PDF for .NET: Panduan Langkah‑per‑Langkah](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Cara Mengonversi Halaman PDF ke Gambar Menggunakan Aspose.PDF for .NET (Panduan Langkah‑per‑Langkah)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Cara Mengonversi PDF ke PDF/X-4 Menggunakan Aspose.PDF for .NET: Panduan Langkah‑per‑Langkah](/pdf/id/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Cara Mengonversi Halaman PDF ke Gambar Menggunakan Aspose.PDF for .NET (Panduan Langkah‑per‑Langkah)](/pdf/id/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

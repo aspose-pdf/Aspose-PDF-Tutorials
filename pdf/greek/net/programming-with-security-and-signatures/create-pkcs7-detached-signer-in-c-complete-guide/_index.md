@@ -205,6 +205,6 @@ openssl pkcs7 -inform DER -in SignedDocument.p7s -print_certs -noout
 
 ## Σχετικά Tutorials
 
-- [Δημιουργία Διαδραστικών PDF Φορμών με Aspose.PDF Java: Ένας Πλήρης Οδηγός](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
+- [Δημιουργία Διαδραστικών PDF Φορμών με Aspose.PDF Java: Ένας Πλήρης Οδηγός](/pdf/el/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Δημιουργία Προσαρμοσμένων Σφραγίδων PDF με Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Δημιουργία Προσαρμοσμένων Πινάκων σε PDF με Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)

@@ -262,6 +262,6 @@ Quelle est la prochaine étape de votre apprentissage ? Essayez d'ajouter la p
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment extraire les informations de signature PDF en utilisant Aspose.PDF .NET : guide étape par étape](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Comment extraire les images des champs de signature PDF en utilisant Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
+- [Comment extraire les informations de signature PDF en utilisant Aspose.PDF .NET : guide étape par étape](/pdf/fr/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Comment extraire les images des champs de signature PDF en utilisant Aspose.PDF pour .NET : guide étape par étape](/pdf/fr/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Tutoriel sur la signature numérique Aspose Pdf Net](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

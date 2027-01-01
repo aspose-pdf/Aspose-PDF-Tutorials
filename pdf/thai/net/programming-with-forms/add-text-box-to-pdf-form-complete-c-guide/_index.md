@@ -258,6 +258,6 @@ All of these build on the same core concepts we covered, so you’re well‑posi
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-- [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
+- [How to Add TextBox Fields in PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/th/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/th/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [How to Add Tooltips to PDF Text Using Aspose.PDF for .NET ( Forms & Annotations )](/pdf/th/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)

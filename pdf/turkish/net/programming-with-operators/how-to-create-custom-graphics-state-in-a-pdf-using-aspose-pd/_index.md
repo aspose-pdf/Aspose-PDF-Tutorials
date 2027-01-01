@@ -202,4 +202,4 @@ Kodları çok sayfalı belgeler, farklı opaklık değerleri veya alternatif kar
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C# ile PDF'de boş grafik durumu oluşturma](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
+- [C# ile PDF'de boş grafik durumu oluşturma](/pdf/tr/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

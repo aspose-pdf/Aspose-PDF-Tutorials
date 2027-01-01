@@ -257,6 +257,6 @@ Aspose.Pdf 默认读取逻辑文本顺序，忽略隐藏或不可见的层。如
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [如何使用 Aspose.PDF for .NET 从 PDF 中提取特定区域的文本](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [如何使用 Aspose.PDF for .NET 从 PDF 中提取高亮文本](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [如何使用 Aspose.PDF for .NET 提取 PDF 元数据（C# 教程）](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [如何使用 Aspose.PDF for .NET 从 PDF 中提取特定区域的文本](/pdf/zh/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [如何使用 Aspose.PDF for .NET 从 PDF 中提取高亮文本](/pdf/zh/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [如何使用 Aspose.PDF for .NET 提取 PDF 元数据（C# 教程）](/pdf/zh/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

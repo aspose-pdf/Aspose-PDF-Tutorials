@@ -231,4 +231,4 @@ Bạn đã biết **cách xác thực pdf** bằng Aspose.PDF cho .NET, cách **
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Trích Xuất Thông Tin Chữ Ký PDF Sử Dụng Aspose.PDF .NET: Hướng Dẫn Từng Bước](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Cách Trích Xuất Thông Tin Chữ Ký PDF Sử Dụng Aspose.PDF .NET: Hướng Dẫn Từng Bước](/pdf/vi/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)

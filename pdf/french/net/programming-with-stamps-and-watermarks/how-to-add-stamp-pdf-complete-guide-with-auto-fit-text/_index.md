@@ -191,6 +191,6 @@ Vous avez une variante à partager ? Laissez un commentaire, ou lancez un nouv
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment ajouter un tampon texte aux PDF avec Aspose.PDF pour .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Comment ajouter et aligner des tampons texte dans les PDF avec Aspose.PDF pour .NET | Filigranes & arrière‑plans](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Comment ajouter un tampon image à un PDF avec Aspose.PDF pour .NET : guide complet](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Comment ajouter un tampon texte aux PDF avec Aspose.PDF pour .NET](/pdf/fr/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Comment ajouter et aligner des tampons texte dans les PDF avec Aspose.PDF pour .NET | Filigranes & arrière‑plans](/pdf/fr/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Comment ajouter un tampon image à un PDF avec Aspose.PDF pour .NET : guide complet](/pdf/fr/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

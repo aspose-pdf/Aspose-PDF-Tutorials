@@ -215,6 +215,6 @@ Chúc lập trình vui vẻ, và tận hưởng sự tự tin khi xuất ra các
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert PDF/A to Standard PDF Using Aspose.PDF .NET : A Comprehensive Guide](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
-- [How to Set an Expiry Date on PDFs Using Aspose.PDF for .NET (C# Tutorial)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
-- [Comprehensive Guide&#58; Convert PDF to TIFF Using Aspose.PDF .NET for Seamless Document Conversion](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
+- [Convert PDF/A to Standard PDF Using Aspose.PDF .NET : A Comprehensive Guide](/pdf/vi/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
+- [How to Set an Expiry Date on PDFs Using Aspose.PDF for .NET (C# Tutorial)](/pdf/vi/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
+- [Comprehensive Guide&#58; Convert PDF to TIFF Using Aspose.PDF .NET for Seamless Document Conversion](/pdf/vi/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)

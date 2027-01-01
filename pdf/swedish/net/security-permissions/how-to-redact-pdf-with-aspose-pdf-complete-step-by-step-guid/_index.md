@@ -230,6 +230,6 @@ Känn dig fri att experimentera, justera rektangelstorlekarna, eller kombinera d
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [How to Remove PDF Annotations Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [How to Remove Specific Metadata from PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [How to Remove PDF Annotations Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/sv/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [How to Remove Specific Metadata from PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/sv/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/sv/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

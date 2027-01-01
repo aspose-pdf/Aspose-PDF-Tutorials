@@ -203,6 +203,6 @@ Berikut adalah program lengkap yang menggabungkan semua praktik terbaik yang tel
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memperbaiki File PDF – Panduan C# Lengkap dengan Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [Cara Menggabungkan File PDF Menggunakan Aspose.PDF untuk .NET: Penggabungan Stream dan Pelestarian Struktur Logis](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [Cara Menambahkan File PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [Cara Memperbaiki File PDF – Panduan C# Lengkap dengan Aspose.Pdf](/pdf/id/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [Cara Menggabungkan File PDF Menggunakan Aspose.PDF untuk .NET: Penggabungan Stream dan Pelestarian Struktur Logis](/pdf/id/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [Cara Menambahkan File PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/id/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

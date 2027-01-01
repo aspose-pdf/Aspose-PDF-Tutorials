@@ -236,6 +236,6 @@ Miłego hakowania PDF‑ów i zachęcamy do eksploracji innych scenariuszy **Asp
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
-- [Jak utworzyć linie przerywane w PDF przy użyciu Aspose.PDF dla .NET&#58; przewodnik krok po kroku](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Jak usunąć grafikę z PDF przy użyciu Aspose.PDF .NET&#58; kompletny przewodnik](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Tworzenie i wypełnianie prostokątów w PDF przy użyciu Aspose.PDF dla .NET&#58; przewodnik krok po kroku](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Jak utworzyć linie przerywane w PDF przy użyciu Aspose.PDF dla .NET&#58; przewodnik krok po kroku](/pdf/pl/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Jak usunąć grafikę z PDF przy użyciu Aspose.PDF .NET&#58; kompletny przewodnik](/pdf/pl/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Tworzenie i wypełnianie prostokątów w PDF przy użyciu Aspose.PDF dla .NET&#58; przewodnik krok po kroku](/pdf/pl/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

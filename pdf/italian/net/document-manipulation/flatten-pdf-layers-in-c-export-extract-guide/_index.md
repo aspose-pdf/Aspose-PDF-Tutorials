@@ -239,6 +239,6 @@ Se incontri qualche
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Aggiungere livelli a un file PDF](/pdf/english/net/programming-with-document/addlayers/)
-- [Aggiungere livelli di linee colorate ai PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [Come creare livelli PDF con Aspose.PDF per Java – Guida passo‑passo](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Aggiungere livelli a un file PDF](/pdf/it/net/programming-with-document/addlayers/)
+- [Aggiungere livelli di linee colorate ai PDF usando Aspose.PDF per .NET: Guida completa](/pdf/it/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [Come creare livelli PDF con Aspose.PDF per Java – Guida passo‑passo](/pdf/it/java/advanced-features/create-pdf-layers-aspose-java/)

@@ -273,5 +273,5 @@ Chúc lập trình vui vẻ, và tận hưởng việc biến các PDF cồng k�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo PDF Đánh Thẻ với Aspose.PDF cho .NET: Hướng Dẫn Nâng Cao](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Cách Tạo Danh Mục PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [Cách Tạo PDF Đánh Thẻ với Aspose.PDF cho .NET: Hướng Dẫn Nâng Cao](/pdf/vi/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Cách Tạo Danh Mục PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/vi/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

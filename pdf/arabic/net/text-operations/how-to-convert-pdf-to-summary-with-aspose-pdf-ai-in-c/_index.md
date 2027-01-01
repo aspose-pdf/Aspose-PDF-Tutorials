@@ -187,6 +187,6 @@ Summary PDF saved to: C:\Path\To\PdfSummaryDemo\summary_out.pdf
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Convert MHT Files to PDF Using Aspose.PDF for .NET - A Step-by-Step Guide](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
-- [How to Convert CGM Files to PDF Using Aspose.PDF for .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
-- [How to Convert CGM Files to PDF Using Aspose.PDF for .NET: A Developer's Guide](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
+- [How to Convert MHT Files to PDF Using Aspose.PDF for .NET - A Step-by-Step Guide](/pdf/ar/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
+- [How to Convert CGM Files to PDF Using Aspose.PDF for .NET](/pdf/ar/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
+- [How to Convert CGM Files to PDF Using Aspose.PDF for .NET: A Developer's Guide](/pdf/ar/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)

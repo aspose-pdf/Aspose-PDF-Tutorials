@@ -237,6 +237,6 @@ Nếu bạn gặp bất kỳ
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm Lớp vào Tệp PDF](/pdf/english/net/programming-with-document/addlayers/)
-- [Thêm Các Lớp Đường Nét Màu vào PDF bằng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [Cách tạo lớp pdf với Aspose.PDF cho Java – Hướng Dẫn Từng Bước](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Thêm Lớp vào Tệp PDF](/pdf/vi/net/programming-with-document/addlayers/)
+- [Thêm Các Lớp Đường Nét Màu vào PDF bằng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/vi/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [Cách tạo lớp pdf với Aspose.PDF cho Java – Hướng Dẫn Từng Bước](/pdf/vi/java/advanced-features/create-pdf-layers-aspose-java/)

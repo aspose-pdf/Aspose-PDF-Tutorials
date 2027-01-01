@@ -243,6 +243,6 @@ Có câu hỏi hoặc tình huống khó khăn? Để lại bình luận bên d�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách ký PDF số bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [Cách ký PDF số có dấu thời gian bằng Aspose.PDF .NET | Hướng dẫn Bảo mật & Quyền](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [Ký PDF số với Giao diện Tùy chỉnh bằng Aspose.PDF cho .NET: Hướng dẫn Từng bước](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [Cách ký PDF số bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](/pdf/vi/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [Cách ký PDF số có dấu thời gian bằng Aspose.PDF .NET | Hướng dẫn Bảo mật & Quyền](/pdf/vi/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [Ký PDF số với Giao diện Tùy chỉnh bằng Aspose.PDF cho .NET: Hướng dẫn Từng bước](/pdf/vi/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

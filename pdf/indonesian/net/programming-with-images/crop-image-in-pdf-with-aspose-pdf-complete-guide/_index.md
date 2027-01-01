@@ -248,6 +248,6 @@ Ada skenario lain yang ingin Anda ketahui? Tinggalkan komentar, dan selamat codi
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara Mengatur Ukuran Gambar dalam PDF Menggunakan Aspose.PDF untuk .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Cara Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Komprehensif](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Cara Mengekstrak Informasi Gambar dari PDF Menggunakan Aspose.PDF untuk .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Cara Mengatur Ukuran Gambar dalam PDF Menggunakan Aspose.PDF untuk .NET](/pdf/id/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Cara Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Komprehensif](/pdf/id/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Cara Mengekstrak Informasi Gambar dari PDF Menggunakan Aspose.PDF untuk .NET](/pdf/id/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

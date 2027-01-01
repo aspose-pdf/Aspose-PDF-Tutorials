@@ -278,6 +278,6 @@ namespace HeicToPdfDemo
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하고, 프로젝트에 적용할 수 있는 다양한 API 기능과 대체 구현 방법을 단계별 예제와 함께 제공합니다.
 
-- [How to Add an Image Header to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Add Image Stamp to PDF Footer Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [How to Add an Image Header to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/ko/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/ko/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Add Image Stamp to PDF Footer Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/ko/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

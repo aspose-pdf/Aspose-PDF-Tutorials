@@ -193,6 +193,6 @@ Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz, albo rozp
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Add a Text Stamp to PDFs Using Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [How to Add a Text Stamp to PDFs Using Aspose.PDF for .NET](/pdf/pl/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/pl/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/pl/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

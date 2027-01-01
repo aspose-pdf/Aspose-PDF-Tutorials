@@ -259,6 +259,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.PDF for .NET을 사용하여 PDF에서 점선 만들기: 단계별 가이드](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Aspose.PDF .NET을 사용하여 PDF에서 그래픽 제거하기: 완전 가이드](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Aspose.PDF for .NET을 사용하여 다중 레이어 PDF 만들기: 종합 가이드](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET을 사용하여 PDF에서 점선 만들기: 단계별 가이드](/pdf/ko/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Aspose.PDF .NET을 사용하여 PDF에서 그래픽 제거하기: 완전 가이드](/pdf/ko/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Aspose.PDF for .NET을 사용하여 다중 레이어 PDF 만들기: 종합 가이드](/pdf/ko/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)

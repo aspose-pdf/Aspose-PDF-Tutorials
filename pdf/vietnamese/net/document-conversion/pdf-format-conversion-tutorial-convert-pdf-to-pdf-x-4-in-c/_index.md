@@ -234,5 +234,5 @@ Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn sẵn sàn
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chuyển Đổi PDF sang XML Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Từng Bước](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Cách Theo Dõi Tiến Trình Chuyển Đổi PDF với Aspose.PDF cho .NET&#58; Hướng Dẫn Từng Bước](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Cách Chuyển Đổi PDF sang XML Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Từng Bước](/pdf/vi/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Cách Theo Dõi Tiến Trình Chuyển Đổi PDF với Aspose.PDF cho .NET&#58; Hướng Dẫn Từng Bước](/pdf/vi/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

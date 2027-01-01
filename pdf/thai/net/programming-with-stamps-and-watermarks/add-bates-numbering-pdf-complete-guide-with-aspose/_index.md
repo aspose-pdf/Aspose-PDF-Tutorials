@@ -233,6 +233,6 @@ bates.Separator = "-";
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีเพิ่มและปรับแต่งหมายเลขหน้าใน PDF ด้วย Aspose.PDF สำหรับ .NET | คู่มือการจัดการเอกสาร](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [วิธีเพิ่มตราหมายเลขหน้าใน PDF ด้วย Aspose.PDF สำหรับ .NET | ลายน้ำและพื้นหลัง](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: เพิ่มหมายเลขหน้าใน PDF ด้วย FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [วิธีเพิ่มและปรับแต่งหมายเลขหน้าใน PDF ด้วย Aspose.PDF สำหรับ .NET | คู่มือการจัดการเอกสาร](/pdf/th/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [วิธีเพิ่มตราหมายเลขหน้าใน PDF ด้วย Aspose.PDF สำหรับ .NET | ลายน้ำและพื้นหลัง](/pdf/th/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: เพิ่มหมายเลขหน้าใน PDF ด้วย FloatingBox](/pdf/th/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

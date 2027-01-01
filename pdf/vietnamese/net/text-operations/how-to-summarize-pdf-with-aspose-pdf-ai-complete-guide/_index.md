@@ -263,6 +263,6 @@ Thử nghiệm với các giá trị temperature khác nhau, kỹ thuật prompt
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Extract PDF Page Properties Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [How to Extract Images from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [How to Extract Hyperlinks from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [How to Extract PDF Page Properties Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/vi/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [How to Extract Images from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/vi/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [How to Extract Hyperlinks from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/vi/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

@@ -196,5 +196,5 @@ Programı çalıştırdığınızda düz‑metin özeti konsola yazdırılır ve
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri içerir. Her biri adım adım açıklamalarla API özelliklerini daha iyi kavramanızı ve projelerinizde alternatif uygulama yaklaşımları keşfetmenizi sağlar.
 
-- [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/tr/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/tr/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

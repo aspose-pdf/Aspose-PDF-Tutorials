@@ -219,5 +219,5 @@ Opanowując **aspose.pdf save as pdfx4**, możesz niezawodnie tworzyć gotowe do
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [samouczek konwersji pdfx4 – ustaw standard PDF i konwertuj PDF przy użyciu Aspose](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
-- [Konwersja Aspose PDF w C#: Ładowanie, konwersja do PDF/X-4, zapis](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
+- [samouczek konwersji pdfx4 – ustaw standard PDF i konwertuj PDF przy użyciu Aspose](/pdf/pl/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
+- [Konwersja Aspose PDF w C#: Ładowanie, konwersja do PDF/X-4, zapis](/pdf/pl/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)

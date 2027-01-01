@@ -229,6 +229,6 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 
 ## Σχετικά Μαθήματα
 
-- [Αφαίρεση Γραμματοσειρών από PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Μείωση Μεγέθους Αρχείου και Βελτίωση Απόδοσης](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [Πώς να Ενσωματώσετε και να Υποσύνολο Γραμματοσειρών σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET - Ένας Πλήρης Οδηγός](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [Πώς να Αφαιρέσετε Όλα τα Συνημμένα από ένα PDF Χρησιμοποιώντας Aspose.PDF .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Αφαίρεση Γραμματοσειρών από PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Μείωση Μεγέθους Αρχείου και Βελτίωση Απόδοσης](/pdf/el/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [Πώς να Ενσωματώσετε και να Υποσύνολο Γραμματοσειρών σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET - Ένας Πλήρης Οδηγός](/pdf/el/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [Πώς να Αφαιρέσετε Όλα τα Συνημμένα από ένα PDF Χρησιμοποιώντας Aspose.PDF .NET: Ένας Πλήρης Οδηγός](/pdf/el/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

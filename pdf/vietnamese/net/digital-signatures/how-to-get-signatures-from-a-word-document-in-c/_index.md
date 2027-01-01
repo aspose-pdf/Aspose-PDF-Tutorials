@@ -232,5 +232,5 @@ Hãy thoải mái thử nghiệm với mẫu, điều chỉnh nó cho quy trình
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Mở PDF đã ký – Cách đọc chữ ký số của nó](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
-- [Cách trích xuất chữ ký từ PDF trong C# – Hướng dẫn từng bước](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
+- [Mở PDF đã ký – Cách đọc chữ ký số của nó](/pdf/vi/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
+- [Cách trích xuất chữ ký từ PDF trong C# – Hướng dẫn từng bước](/pdf/vi/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)

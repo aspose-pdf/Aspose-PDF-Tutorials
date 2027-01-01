@@ -184,6 +184,6 @@ Summary PDF saved to: C:\Path\To\PdfSummaryDemo\summary_out.pdf
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.PDF for .NET を使用して MHT ファイルを PDF に変換する方法 - ステップバイステップガイド](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET を使用して CGM ファイルを PDF に変換する方法](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
-- [Aspose.PDF for .NET を使用して CGM ファイルを PDF に変換する方法: 開発者ガイド](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
+- [Aspose.PDF for .NET を使用して MHT ファイルを PDF に変換する方法 - ステップバイステップガイド](/pdf/ja/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET を使用して CGM ファイルを PDF に変換する方法](/pdf/ja/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
+- [Aspose.PDF for .NET を使用して CGM ファイルを PDF に変換する方法: 開発者ガイド](/pdf/ja/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)

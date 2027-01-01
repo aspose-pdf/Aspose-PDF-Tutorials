@@ -252,5 +252,5 @@ Experimentieren Sie gern mit mehreren Signaturen, benutzerdefinierter Validierun
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
-- [PDF‑Signatur in C# überprüfen – Vollständiger Leitfaden zur Validierung digitaler Signatur PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [PDF‑Signatur in C# überprüfen – Vollständiger Leitfaden zur Validierung digitaler Signatur PDF](/pdf/de/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Digitale Signatur verifizieren](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

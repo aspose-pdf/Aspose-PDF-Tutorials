@@ -176,6 +176,6 @@ Van kérdésed a szélsőséges esetekkel kapcsolatban, vagy segítségre van sz
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan adjunk hozzá üres oldalt a PDF végéhez az Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Oldaltörések hozzáadása PDF‑hez az Aspose.PDF for .NET használatával: Teljes útmutató](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-- [Hogyan adjunk hozzá és testre szabjuk az oldalszámokat PDF‑ekben az Aspose.PDF for .NET használatával | Dokumentummanipulációs útmutató](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Hogyan adjunk hozzá üres oldalt a PDF végéhez az Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/hu/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Oldaltörések hozzáadása PDF‑hez az Aspose.PDF for .NET használatával: Teljes útmutató](/pdf/hu/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Hogyan adjunk hozzá és testre szabjuk az oldalszámokat PDF‑ekben az Aspose.PDF for .NET használatával | Dokumentummanipulációs útmutató](/pdf/hu/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

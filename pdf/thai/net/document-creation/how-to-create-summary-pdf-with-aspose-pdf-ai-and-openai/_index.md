@@ -248,5 +248,5 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Generate a summary PDF with Aspose.Pdf.AI API in C# – step‑by‑step guide](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
+- [How to create OpenAI client and generate a PDF summary in C#](/pdf/th/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Generate a summary PDF with Aspose.Pdf.AI API in C# – step‑by‑step guide](/pdf/th/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

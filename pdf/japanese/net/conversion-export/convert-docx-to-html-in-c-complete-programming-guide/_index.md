@@ -230,6 +230,6 @@ You
 
 以下のチュートリアルは、本ガイドで示したテクニックに密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Convert HTML to PDF in C# using Aspose.PDF&#58; A Complete Guide](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-- [Convert PDF to HTML Using Aspose.PDF for .NET&#58; Stream Output Guide](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Convert HTML to PDF in C# using Aspose.PDF&#58; A Complete Guide](/pdf/ja/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Convert PDF to HTML Using Aspose.PDF for .NET&#58; Stream Output Guide](/pdf/ja/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/ja/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)

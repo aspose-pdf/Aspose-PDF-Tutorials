@@ -202,6 +202,6 @@ IsPdfValid(outputPath);
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إصلاح ملفات PDF – دليل C# كامل مع Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [كيفية دمج ملفات PDF باستخدام Aspose.PDF for .NET&#58; دمج التدفقات والحفاظ على البنية المنطقية](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [كيفية إلحاق ملفات PDF باستخدام Aspose.PDF for .NET&#58; دليل شامل](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [كيفية إصلاح ملفات PDF – دليل C# كامل مع Aspose.Pdf](/pdf/ar/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [كيفية دمج ملفات PDF باستخدام Aspose.PDF for .NET&#58; دمج التدفقات والحفاظ على البنية المنطقية](/pdf/ar/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [كيفية إلحاق ملفات PDF باستخدام Aspose.PDF for .NET&#58; دليل شامل](/pdf/ar/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

@@ -241,5 +241,5 @@ if (info.Certificate != null)
 
 ## Связанные руководства
 
-- [verify pdf signature in C# – Полное руководство по валидации цифровой подписи PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Мастерство Aspose.PDF .NET: как проверять цифровые подписи в PDF‑файлах](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [verify pdf signature in C# – Полное руководство по валидации цифровой подписи PDF](/pdf/ru/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Мастерство Aspose.PDF .NET: как проверять цифровые подписи в PDF‑файлах](/pdf/ru/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

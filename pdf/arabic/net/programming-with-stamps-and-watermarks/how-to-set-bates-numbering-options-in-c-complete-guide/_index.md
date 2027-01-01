@@ -238,6 +238,6 @@ viewer.View(viewOptions); // OCR step
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إضافة ترقيم بايتس PDF في C# – دليل كامل](/pdf/english/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
-- [كيفية إضافة وتخصيص أرقام الصفحات في PDFs باستخدام Aspose.PDF for .NET | دليل معالجة المستندات](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [كيفية إضافة تذييل طابع نصي في PDFs باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [إضافة ترقيم بايتس PDF في C# – دليل كامل](/pdf/ar/net/programming-with-stamps-and-watermarks/add-bates-numbering-pdf-in-c-complete-guide/)
+- [كيفية إضافة وتخصيص أرقام الصفحات في PDFs باستخدام Aspose.PDF for .NET | دليل معالجة المستندات](/pdf/ar/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [كيفية إضافة تذييل طابع نصي في PDFs باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/ar/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

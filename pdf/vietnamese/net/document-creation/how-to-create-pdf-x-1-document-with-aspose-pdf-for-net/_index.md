@@ -192,6 +192,6 @@ Chúc bạn lập trình vui vẻ, và tự tin vì các PDF của bạn giờ �
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chuyển Đổi PDF sang PDF/X-4 Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Cách Chuyển Đổi PDF sang XML Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Cách Chuyển Đổi Các Trang PDF sang Hình Ảnh Sử Dụng Aspose.PDF cho .NET (Hướng Dẫn Từng Bước)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Cách Chuyển Đổi PDF sang PDF/X-4 Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/vi/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Cách Chuyển Đổi PDF sang XML Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/vi/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Cách Chuyển Đổi Các Trang PDF sang Hình Ảnh Sử Dụng Aspose.PDF cho .NET (Hướng Dẫn Từng Bước)](/pdf/vi/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

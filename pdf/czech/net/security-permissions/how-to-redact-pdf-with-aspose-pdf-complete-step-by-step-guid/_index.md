@@ -231,6 +231,6 @@ Klidně experimentujte, upravujte velikosti obdélníků nebo kombinujte s funkc
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak odstranit anotace PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [Jak odstranit konkrétní metadata z PDF pomocí Aspose.PDF pro Java: Komplexní průvodce](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [Jak odstranit všechny přílohy z PDF pomocí Aspose.PDF .NET: Komplexní průvodce](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Jak odstranit anotace PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/cs/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [Jak odstranit konkrétní metadata z PDF pomocí Aspose.PDF pro Java: Komplexní průvodce](/pdf/cs/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [Jak odstranit všechny přílohy z PDF pomocí Aspose.PDF .NET: Komplexní průvodce](/pdf/cs/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

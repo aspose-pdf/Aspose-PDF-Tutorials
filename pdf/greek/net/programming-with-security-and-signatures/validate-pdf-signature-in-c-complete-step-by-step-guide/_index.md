@@ -224,5 +224,5 @@ Sig1: Valid ✅
 
 ## Σχετικά Μαθήματα
 
-- [verify pdf signature in C# – Πλήρης Οδηγός για Επικύρωση Ψηφιακής Υπογραφής PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [verify pdf signature in C# – Πλήρης Οδηγός για Επικύρωση Ψηφιακής Υπογραφής PDF](/pdf/el/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Επαλήθευση Ψηφιακής Υπογραφής](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

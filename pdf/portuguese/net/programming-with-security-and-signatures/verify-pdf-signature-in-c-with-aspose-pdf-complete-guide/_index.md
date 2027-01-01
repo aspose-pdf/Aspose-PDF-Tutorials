@@ -249,5 +249,5 @@ Sinta‑se à vontade para experimentar múltiplas assinaturas, lógica de valid
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [verificar assinatura pdf em C# – Guia Completo para Validar Assinatura Digital PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [verificar assinatura pdf em C# – Guia Completo para Validar Assinatura Digital PDF](/pdf/pt/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verificar Assinatura Digital](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

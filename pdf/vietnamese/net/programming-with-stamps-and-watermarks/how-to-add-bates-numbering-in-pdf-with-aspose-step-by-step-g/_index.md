@@ -256,6 +256,6 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, để lại b
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Thêm Tem Trang trong PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Toàn Diện](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Cách Thêm Tem Số Trang trong PDF Sử Dụng Aspose.PDF cho .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Cách Thêm và Tùy Chỉnh Số Trang trong PDF Sử Dụng Aspose.PDF cho .NET | Hướng Dẫn Manipulation Tài Liệu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Cách Thêm Tem Trang trong PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Toàn Diện](/pdf/vi/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Cách Thêm Tem Số Trang trong PDF Sử Dụng Aspose.PDF cho .NET | Watermarks & Backgrounds](/pdf/vi/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Cách Thêm và Tùy Chỉnh Số Trang trong PDF Sử Dụng Aspose.PDF cho .NET | Hướng Dẫn Manipulation Tài Liệu](/pdf/vi/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

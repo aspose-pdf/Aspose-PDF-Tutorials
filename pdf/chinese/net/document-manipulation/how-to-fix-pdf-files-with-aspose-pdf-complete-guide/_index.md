@@ -200,6 +200,6 @@ IsPdfValid(outputPath);
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您进一步掌握 API 的其他功能，并在项目中探索替代实现方案。
 
-- [如何修复 PDF 文件 – 完整 C# 指南（使用 Aspose.Pdf）](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [如何使用 Aspose.PDF for .NET 合并 PDF 文件：流拼接与逻辑结构保留](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [如何使用 Aspose.PDF for .NET 追加 PDF 文件：全面指南](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [如何修复 PDF 文件 – 完整 C# 指南（使用 Aspose.Pdf）](/pdf/zh/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [如何使用 Aspose.PDF for .NET 合并 PDF 文件：流拼接与逻辑结构保留](/pdf/zh/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [如何使用 Aspose.PDF for .NET 追加 PDF 文件：全面指南](/pdf/zh/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

@@ -166,6 +166,6 @@ class PdfX1AConverter
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to set ICC in Aspose PDF conversion – Complete Guide](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
-- [How to Convert PDFs to PDF/A Using Aspose.PDF for Java : A Step‑By‑Step Guide](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [How to Track PDF Conversion Progress with Aspose.PDF for .NET : A Step‑By‑Step Guide](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [How to set ICC in Aspose PDF conversion – Complete Guide](/pdf/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
+- [How to Convert PDFs to PDF/A Using Aspose.PDF for Java : A Step‑By‑Step Guide](/pdf/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
+- [How to Track PDF Conversion Progress with Aspose.PDF for .NET : A Step‑By‑Step Guide](/pdf/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

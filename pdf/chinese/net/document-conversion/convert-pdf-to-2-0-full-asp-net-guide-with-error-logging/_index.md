@@ -247,6 +247,6 @@ A: 将 `PdfProcessor` 注入为服务，在动作方法中调用 `ConvertAndSave
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本教程演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.PDF for .NET 将 PDF 转换为 XML：分步指南](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [如何使用 Aspose.PDF for .NET 将 PDF 页面转换为图像（分步指南）](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [如何使用 Aspose.PDF for .NET 将 PDF 转换为 TIFF：分步指南](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [如何使用 Aspose.PDF for .NET 将 PDF 转换为 XML：分步指南](/pdf/zh/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [如何使用 Aspose.PDF for .NET 将 PDF 页面转换为图像（分步指南）](/pdf/zh/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [如何使用 Aspose.PDF for .NET 将 PDF 转换为 TIFF：分步指南](/pdf/zh/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

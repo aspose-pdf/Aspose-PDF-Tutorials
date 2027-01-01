@@ -208,6 +208,6 @@ Selamat coding, semoga PDF Anda selalu cantik dan dapat diakses!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Membuat PDF Ber‑tag dengan Gambar di .NET Menggunakan Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [Cara Membuat PDF Ber‑tag dengan Aspose.PDF untuk .NET: Panduan Lanjutan](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Cara Membuat PDF Ber‑tag dengan Aspose.PDF untuk .NET: Tingkatkan Aksesibilitas](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Cara Membuat PDF Ber‑tag dengan Gambar di .NET Menggunakan Aspose.PDF](/pdf/id/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [Cara Membuat PDF Ber‑tag dengan Aspose.PDF untuk .NET: Panduan Lanjutan](/pdf/id/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Cara Membuat PDF Ber‑tag dengan Aspose.PDF untuk .NET: Tingkatkan Aksesibilitas](/pdf/id/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

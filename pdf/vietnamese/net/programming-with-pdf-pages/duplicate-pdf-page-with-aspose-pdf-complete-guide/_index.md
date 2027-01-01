@@ -219,6 +219,6 @@ Bạn có thể tự do chỉnh sửa mã, đặt câu hỏi trong phần bình 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chèn một trang trống vào PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
-- [Cách thêm một trang trống vào cuối PDF bằng Aspose.PDF for .NET | Hướng dẫn từng bước](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Thêm ngắt trang trong PDF bằng Aspose.PDF for .NET&#58; Hướng dẫn đầy đủ](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Chèn một trang trống vào PDF bằng Aspose.PDF .NET&#58; Hướng dẫn toàn diện](/pdf/vi/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
+- [Cách thêm một trang trống vào cuối PDF bằng Aspose.PDF for .NET | Hướng dẫn từng bước](/pdf/vi/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Thêm ngắt trang trong PDF bằng Aspose.PDF for .NET&#58; Hướng dẫn đầy đủ](/pdf/vi/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)

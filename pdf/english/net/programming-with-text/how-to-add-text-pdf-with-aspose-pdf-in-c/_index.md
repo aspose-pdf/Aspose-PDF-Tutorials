@@ -196,6 +196,6 @@ Ready to explore more? Try adding images, drawing shapes, or creating tables wit
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [How to Rotate Text in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Add, Edit, and Extract Text Using Aspose.PDF for .NET](/pdf/english/net/programming-with-text/)
+- [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [How to Rotate Text in PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Add, Edit, and Extract Text Using Aspose.PDF for .NET](/pdf/net/programming-with-text/)

@@ -249,6 +249,6 @@ Hepsi bu! Artık Aspose.PDF ile **PDF'yi PDF/X-4'e nasıl dönüştüreceğinizi
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF for .NET ile PDF'leri PDF/X-4'e Nasıl Dönüştürürsünüz: Adım Adım Kılavuz](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Aspose.PDF .NET ile PDF'yi Çok Sayfalı TIFF'e Nasıl Dönüştürürsünüz - Adım Adım Kılavuz](/pdf/english/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
-- [Aspose.PDF for .NET ile PDF Sayfalarını Görsellere Nasıl Dönüştürürsünüz (Adım Adım Kılavuz)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Aspose.PDF for .NET ile PDF'leri PDF/X-4'e Nasıl Dönüştürürsünüz: Adım Adım Kılavuz](/pdf/tr/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Aspose.PDF .NET ile PDF'yi Çok Sayfalı TIFF'e Nasıl Dönüştürürsünüz - Adım Adım Kılavuz](/pdf/tr/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
+- [Aspose.PDF for .NET ile PDF Sayfalarını Görsellere Nasıl Dönüştürürsünüz (Adım Adım Kılavuz)](/pdf/tr/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

@@ -176,6 +176,6 @@ pdf.Pages.Add(blank);
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να προσθέσετε μια κενή σελίδα στο τέλος ενός PDF χρησιμοποιώντας Aspose.PDF for .NET | Οδηγός βήμα‑βήμα](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Προσθήκη αλλαγών σελίδας σε PDF χρησιμοποιώντας Aspose.PDF for .NET: Πλήρης Οδηγός](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-- [Πώς να προσθέσετε και να προσαρμόσετε αριθμούς σελίδων σε PDF χρησιμοποιώντας Aspose.PDF for .NET | Οδηγός Διαχείρισης Εγγράφου](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Πώς να προσθέσετε μια κενή σελίδα στο τέλος ενός PDF χρησιμοποιώντας Aspose.PDF for .NET | Οδηγός βήμα‑βήμα](/pdf/el/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Προσθήκη αλλαγών σελίδας σε PDF χρησιμοποιώντας Aspose.PDF for .NET: Πλήρης Οδηγός](/pdf/el/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Πώς να προσθέσετε και να προσαρμόσετε αριθμούς σελίδων σε PDF χρησιμοποιώντας Aspose.PDF for .NET | Οδηγός Διαχείρισης Εγγράφου](/pdf/el/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

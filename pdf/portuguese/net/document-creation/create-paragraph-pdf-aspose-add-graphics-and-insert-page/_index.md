@@ -171,6 +171,6 @@ Sinta‑se à vontade para experimentar diferentes índices de página, formas g
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Criar documento PDF com Aspose.PDF – adicionar página, forma e salvar](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Como criar PDF em C# – adicionar página, desenhar retângulo e salvar](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Como adicionar uma página vazia ao final de um PDF usando Aspose.PDF for .NET | Guia passo a passo](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Criar documento PDF com Aspose.PDF – adicionar página, forma e salvar](/pdf/pt/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Como criar PDF em C# – adicionar página, desenhar retângulo e salvar](/pdf/pt/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Como adicionar uma página vazia ao final de um PDF usando Aspose.PDF for .NET | Guia passo a passo](/pdf/pt/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

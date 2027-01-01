@@ -204,6 +204,6 @@ IsPdfValid(outputPath);
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Επισκευάσετε Αρχεία PDF – Πλήρης Οδηγός C# με Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [Πώς να Συγχωνεύσετε Αρχεία PDF Χρησιμοποιώντας το Aspose.PDF για .NET&#58; Συνεκτική Ροή και Διατήρηση Λογικής Δομής](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [Πώς να Προσθέσετε Αρχεία PDF Χρησιμοποιώντας το Aspose.PDF για .NET&#58; Ένας Πλήρης Οδηγός](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [Πώς να Επισκευάσετε Αρχεία PDF – Πλήρης Οδηγός C# με Aspose.Pdf](/pdf/el/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [Πώς να Συγχωνεύσετε Αρχεία PDF Χρησιμοποιώντας το Aspose.PDF για .NET&#58; Συνεκτική Ροή και Διατήρηση Λογικής Δομής](/pdf/el/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [Πώς να Προσθέσετε Αρχεία PDF Χρησιμοποιώντας το Aspose.PDF για .NET&#58; Ένας Πλήρης Οδηγός](/pdf/el/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

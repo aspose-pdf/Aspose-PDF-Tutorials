@@ -185,6 +185,6 @@ Neváhejte experimentovat s nastavením teploty, vlastními promptami nebo dávk
 
 Následující návody pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést soubory MHT na PDF pomocí Aspose.PDF pro .NET – krok za krokem](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
-- [Jak převést soubory CGM na PDF pomocí Aspose.PDF pro .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
-- [Jak převést soubory CGM na PDF pomocí Aspose.PDF pro .NET: Průvodce pro vývojáře](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
+- [Jak převést soubory MHT na PDF pomocí Aspose.PDF pro .NET – krok za krokem](/pdf/cs/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
+- [Jak převést soubory CGM na PDF pomocí Aspose.PDF pro .NET](/pdf/cs/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
+- [Jak převést soubory CGM na PDF pomocí Aspose.PDF pro .NET: Průvodce pro vývojáře](/pdf/cs/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)

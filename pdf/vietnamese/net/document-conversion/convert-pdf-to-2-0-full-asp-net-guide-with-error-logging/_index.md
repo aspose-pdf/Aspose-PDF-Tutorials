@@ -249,6 +249,6 @@ Chúc bạn lập trình vui vẻ, và đừng ngại để lại bình luận n
 
 Các hướng dẫn dưới đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong bài này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh cùng giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Convert PDF to XML Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [How to Convert PDF to TIFF Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [How to Convert PDF to XML Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/vi/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/vi/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [How to Convert PDF to TIFF Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/vi/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

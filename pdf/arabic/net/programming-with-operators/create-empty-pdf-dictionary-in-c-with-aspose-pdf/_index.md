@@ -259,6 +259,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء خطوط متقطعة في ملفات PDF باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [كيفية إزالة الرسومات من ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [كيفية إنشاء ملفات PDF متعددة الطبقات باستخدام Aspose.PDF for .NET: دليل شامل](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [كيفية إنشاء خطوط متقطعة في ملفات PDF باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/ar/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [كيفية إزالة الرسومات من ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/ar/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [كيفية إنشاء ملفات PDF متعددة الطبقات باستخدام Aspose.PDF for .NET: دليل شامل](/pdf/ar/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)

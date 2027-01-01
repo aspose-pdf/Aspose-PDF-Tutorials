@@ -224,6 +224,6 @@ Máte jiný scénář? Možná potřebujete ponechat některá písma a odstrani
 
 ## Související tutoriály
 
-- [Odstranit písma z PDF pomocí Aspose.PDF pro .NET&#58; Snížení velikosti souboru a zlepšení výkonu](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [Jak vložit a podmnožovat písma v PDF pomocí Aspose.PDF pro .NET – Kompletní průvodce](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [Jak odstranit všechny přílohy z PDF pomocí Aspose.PDF .NET&#58; Kompletní průvodce](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Odstranit písma z PDF pomocí Aspose.PDF pro .NET&#58; Snížení velikosti souboru a zlepšení výkonu](/pdf/cs/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [Jak vložit a podmnožovat písma v PDF pomocí Aspose.PDF pro .NET – Kompletní průvodce](/pdf/cs/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [Jak odstranit všechny přílohy z PDF pomocí Aspose.PDF .NET&#58; Kompletní průvodce](/pdf/cs/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

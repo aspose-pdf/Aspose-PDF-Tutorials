@@ -203,6 +203,6 @@ PDF/A‑4 saved to: C:\MyFiles\out_pdfa4.pdf
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to Convert PDFs to XML Using Aspose.PDF for Java&#58; Step-by-Step Guide](/pdf/english/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-- [How to Convert PDF to Excel Using Aspose.PDF for Java | Step-by-Step Guide](/pdf/english/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
-- [How to Convert PDF to EMF Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/english/java/conversion-export/convert-pdf-to-emf-aspose-java/)
+- [How to Convert PDFs to XML Using Aspose.PDF for Java&#58; Step-by-Step Guide](/pdf/el/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
+- [How to Convert PDF to Excel Using Aspose.PDF for Java | Step-by-Step Guide](/pdf/el/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
+- [How to Convert PDF to EMF Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/el/java/conversion-export/convert-pdf-to-emf-aspose-java/)

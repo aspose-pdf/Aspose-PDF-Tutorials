@@ -276,6 +276,6 @@ PDF/X‑1A は透明度を許容しません。`ConvertErrorAction.Delete` フ�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API のさらなる機能習得や代替実装の検討に役立ちます。
 
-- [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [How to Convert PDF to XPS Using Aspose.PDF for .NET&#58; A Developer's Guide](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET | Document Manipulation Guide](/pdf/ja/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [How to Convert PDF to XPS Using Aspose.PDF for .NET&#58; A Developer's Guide](/pdf/ja/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/ja/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

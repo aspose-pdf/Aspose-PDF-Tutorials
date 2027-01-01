@@ -241,5 +241,5 @@ Lycka till med kodandet, och må alla dina PDF-filer förbli säkert signerade!
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [verifiera pdf-signatur i C# – Komplett guide för att validera digital signatur PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Hur man extraherar PDF-signaturinformation med Aspose.PDF .NET: En steg‑för‑steg‑guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [verifiera pdf-signatur i C# – Komplett guide för att validera digital signatur PDF](/pdf/sv/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Hur man extraherar PDF-signaturinformation med Aspose.PDF .NET: En steg‑för‑steg‑guide](/pdf/sv/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)

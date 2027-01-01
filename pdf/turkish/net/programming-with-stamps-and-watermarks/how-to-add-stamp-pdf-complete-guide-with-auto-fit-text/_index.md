@@ -192,6 +192,6 @@ Paylaşmak istediğiniz bir varyasyon mu var? Yorum bırakın ya da yeni bir pro
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.PDF for .NET Kullanarak PDF’lere Metin Damgası Ekleme](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET Kullanarak PDF’lerde Metin Damgalarını Ekleyip Hizalama | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET Kullanarak PDF’e Görüntü Damgası Ekleme: Kapsamlı Rehber](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF’lere Metin Damgası Ekleme](/pdf/tr/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF’lerde Metin Damgalarını Ekleyip Hizalama | Watermarks & Backgrounds](/pdf/tr/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF’e Görüntü Damgası Ekleme: Kapsamlı Rehber](/pdf/tr/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

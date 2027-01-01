@@ -192,6 +192,6 @@ Lycka till med kodningen, och njut av förtroendet att dina PDF‑filer nu uppfy
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar PDF‑filer till PDF/X‑4 med Aspose.PDF för .NET: Steg‑för‑steg‑guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Hur man konverterar PDF till XML med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Hur man konverterar PDF‑sidor till bilder med Aspose.PDF för .NET (Steg‑för‑steg‑guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Hur man konverterar PDF‑filer till PDF/X‑4 med Aspose.PDF för .NET: Steg‑för‑steg‑guide](/pdf/sv/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Hur man konverterar PDF till XML med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Hur man konverterar PDF‑sidor till bilder med Aspose.PDF för .NET (Steg‑för‑steg‑guide)](/pdf/sv/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

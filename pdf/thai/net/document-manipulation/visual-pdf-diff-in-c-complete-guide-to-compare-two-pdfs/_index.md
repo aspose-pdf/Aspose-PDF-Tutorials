@@ -242,5 +242,5 @@ class VisualPdfDiffDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจคของคุณ.
 
-- [วิธีไฮไลท์ข้อความใน PDF ด้วย Aspose.PDF .NET: คู่มือเชิงลึก](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
-- [เข้ารหัสและถอดรหัส PDF ด้วย Aspose.PDF for .NET: ปกป้องเอกสารของคุณอย่างง่ายดาย](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
+- [วิธีไฮไลท์ข้อความใน PDF ด้วย Aspose.PDF .NET: คู่มือเชิงลึก](/pdf/th/net/text-operations/highlight-text-aspose-pdf-net/)
+- [เข้ารหัสและถอดรหัส PDF ด้วย Aspose.PDF for .NET: ปกป้องเอกสารของคุณอย่างง่ายดาย](/pdf/th/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)

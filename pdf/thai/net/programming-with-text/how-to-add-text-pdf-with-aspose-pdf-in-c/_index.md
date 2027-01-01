@@ -199,6 +199,6 @@ namespace PdfTextAdder
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีเพิ่มสแตมป์ข้อความลงใน PDF ด้วย Aspose.PDF .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [วิธีหมุนข้อความใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [เพิ่ม, แก้ไข, และดึงข้อความด้วย Aspose.PDF for .NET](/pdf/english/net/programming-with-text/)
+- [วิธีเพิ่มสแตมป์ข้อความลงใน PDF ด้วย Aspose.PDF .NET: คู่มือฉบับสมบูรณ์](/pdf/th/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [วิธีหมุนข้อความใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/th/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [เพิ่ม, แก้ไข, และดึงข้อความด้วย Aspose.PDF for .NET](/pdf/th/net/programming-with-text/)

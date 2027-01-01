@@ -238,4 +238,4 @@ Feel free to modify the temperature, chunk size, or output format to suit your s
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

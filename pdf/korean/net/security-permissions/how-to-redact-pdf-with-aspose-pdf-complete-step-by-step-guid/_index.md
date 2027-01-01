@@ -232,6 +232,6 @@ namespace PdfRedactionDemo
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하여 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하고 있어 API 기능을 더 깊이 파악하고 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.PDF for .NET을 사용해 PDF 주석 제거하기: 완전 가이드](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [Aspose.PDF for Java를 사용해 PDF 메타데이터 특정 항목 제거하기: 종합 가이드](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [Aspose.PDF .NET을 사용해 PDF에서 모든 첨부 파일 제거하기: 종합 가이드](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET을 사용해 PDF 주석 제거하기: 완전 가이드](/pdf/ko/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [Aspose.PDF for Java를 사용해 PDF 메타데이터 특정 항목 제거하기: 종합 가이드](/pdf/ko/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [Aspose.PDF .NET을 사용해 PDF에서 모든 첨부 파일 제거하기: 종합 가이드](/pdf/ko/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

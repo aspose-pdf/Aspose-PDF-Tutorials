@@ -203,6 +203,6 @@ Kodlamaktan keyif alın ve bir şey net değilse yorum bırakmaktan çekinmeyin!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [PDF'de Java Kullanarak Element İçine Yapı Elemanı Ekleme](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
-- [Aspose.PDF for Java Kullanarak PDF'lere Metin Ekleme: Kapsamlı Kılavuz](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
-- [Aspose.PDF for Java Kullanarak PDF'lere Metin Damgası Ekleme](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
+- [PDF'de Java Kullanarak Element İçine Yapı Elemanı Ekleme](/pdf/tr/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
+- [Aspose.PDF for Java Kullanarak PDF'lere Metin Ekleme: Kapsamlı Kılavuz](/pdf/tr/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
+- [Aspose.PDF for Java Kullanarak PDF'lere Metin Damgası Ekleme](/pdf/tr/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)

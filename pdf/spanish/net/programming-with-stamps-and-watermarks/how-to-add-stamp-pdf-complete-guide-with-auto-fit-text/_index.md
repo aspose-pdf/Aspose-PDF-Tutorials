@@ -190,6 +190,6 @@ Ahora tienes una solución completa, lista para copiar y pegar para **cómo agre
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo agregar un sello de texto a PDFs usando Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Cómo agregar y alinear sellos de texto en PDFs usando Aspose.PDF for .NET | Marcas de agua y fondos](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Cómo agregar un sello de imagen a un PDF usando Aspose.PDF for .NET: Guía completa](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Cómo agregar un sello de texto a PDFs usando Aspose.PDF for .NET](/pdf/es/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Cómo agregar y alinear sellos de texto en PDFs usando Aspose.PDF for .NET | Marcas de agua y fondos](/pdf/es/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Cómo agregar un sello de imagen a un PDF usando Aspose.PDF for .NET: Guía completa](/pdf/es/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

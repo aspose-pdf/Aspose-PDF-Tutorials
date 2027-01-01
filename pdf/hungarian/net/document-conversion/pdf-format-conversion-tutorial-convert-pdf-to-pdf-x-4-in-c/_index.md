@@ -240,5 +240,5 @@ Boldog kódolást, és legyenek a PDF-jeid mindig nyomtatásra készek!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk PDF-et XML-re az Aspose.PDF for .NET használatával: Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Hogyan követhetjük a PDF konverzió előrehaladását az Aspose.PDF for .NET használatával: Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Hogyan konvertáljunk PDF-et XML-re az Aspose.PDF for .NET használatával: Lépésről‑lépésre útmutató](/pdf/hu/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Hogyan követhetjük a PDF konverzió előrehaladását az Aspose.PDF for .NET használatával: Lépésről‑lépésre útmutató](/pdf/hu/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

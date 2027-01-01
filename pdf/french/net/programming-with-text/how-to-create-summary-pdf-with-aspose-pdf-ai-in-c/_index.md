@@ -274,5 +274,5 @@ Bon codage, et profitez de la transformation de gros PDF en résumés concis et 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer des PDF balisés avec Aspose.PDF pour .NET : Guide avancé](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Comment créer un portefeuille PDF en utilisant Aspose.PDF pour .NET : Guide complet](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [Comment créer des PDF balisés avec Aspose.PDF pour .NET : Guide avancé](/pdf/fr/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Comment créer un portefeuille PDF en utilisant Aspose.PDF pour .NET : Guide complet](/pdf/fr/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

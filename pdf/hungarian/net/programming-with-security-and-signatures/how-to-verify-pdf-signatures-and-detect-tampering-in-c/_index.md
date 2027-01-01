@@ -217,5 +217,5 @@ Nyugodtan kísérletezzen több aláírással, titkosított PDF-ekkel vagy egyed
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldát tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan nyerhetők ki a PDF aláírás információk az Aspose.PDF .NET használatával: Lépésről‑lépésre útmutató](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [PDF aláírások ellenőrzése – Hogyan listázhatók az aláírások C#-ban az Aspose.PDF segítségével](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [Hogyan nyerhetők ki a PDF aláírás információk az Aspose.PDF .NET használatával: Lépésről‑lépésre útmutató](/pdf/hu/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [PDF aláírások ellenőrzése – Hogyan listázhatók az aláírások C#-ban az Aspose.PDF segítségével](/pdf/hu/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)

@@ -217,6 +217,6 @@ Sonraki adımda, **pdf içine resim ekleme**, **Aspose.Pdf ile tablo oluşturma*
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF ile PDF Belgesi Oluşturma – Sayfa Ekle, Şekil & Kaydet](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Aspose.PDF for .NET ile PDF'in Sonuna Boş Sayfa Ekleme | Adım Adım Kılavuz](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Aspose.PDF .NET ile PDF'e Metin Damgası Ekleme: Kapsamlı Rehber](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Aspose.PDF ile PDF Belgesi Oluşturma – Sayfa Ekle, Şekil & Kaydet](/pdf/tr/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Aspose.PDF for .NET ile PDF'in Sonuna Boş Sayfa Ekleme | Adım Adım Kılavuz](/pdf/tr/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Aspose.PDF .NET ile PDF'e Metin Damgası Ekleme: Kapsamlı Rehber](/pdf/tr/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

@@ -241,5 +241,5 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать пользовательские таблицы в PDF с использованием Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [Как создать пользовательские таблицы в PDF с использованием Aspose.PDF .NET](/pdf/ru/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Создание пользовательских штампов PDF Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

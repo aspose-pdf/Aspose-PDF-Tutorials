@@ -257,6 +257,6 @@ class Program
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.PDF for .NET ile PDF'lerde Kesikli Çizgiler Oluşturma: Adım Adım Kılavuz](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Aspose.PDF .NET ile PDF'lerden Grafikleri Kaldırma: Tam Kılavuz](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Aspose.PDF for .NET ile Çok Katmanlı PDF'ler Oluşturma: Kapsamlı Kılavuz](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET ile PDF'lerde Kesikli Çizgiler Oluşturma: Adım Adım Kılavuz](/pdf/tr/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Aspose.PDF .NET ile PDF'lerden Grafikleri Kaldırma: Tam Kılavuz](/pdf/tr/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Aspose.PDF for .NET ile Çok Katmanlı PDF'ler Oluşturma: Kapsamlı Kılavuz](/pdf/tr/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)

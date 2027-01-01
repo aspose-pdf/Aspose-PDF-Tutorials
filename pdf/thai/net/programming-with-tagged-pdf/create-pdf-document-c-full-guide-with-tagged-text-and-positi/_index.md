@@ -176,5 +176,5 @@ Happy coding!
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า, รูปร่าง & บันทึก](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [สร้าง Tagged PDFs ด้วย Aspose.PDF for .NET: คู่มือครบเพื่อเพิ่มการเข้าถึงและโครงสร้างเอกสาร](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
+- [สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า, รูปร่าง & บันทึก](/pdf/th/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [สร้าง Tagged PDFs ด้วย Aspose.PDF for .NET: คู่มือครบเพื่อเพิ่มการเข้าถึงและโครงสร้างเอกสาร](/pdf/th/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)

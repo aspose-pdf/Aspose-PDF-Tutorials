@@ -254,6 +254,6 @@ Programı çalıştırdığınızda `tagged_out.pdf` oluşturulur; bu PDF artık
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.PDF for .NET ile Etiketli PDF'ler Oluşturma: Erişilebilirliği ve Belge Yapısını Geliştirmek İçin Tam Kılavuz](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Aspose.PDF for .NET ile Etiketli PDF'ler Oluşturma ve Yönetme: Erişilebilirliği ve SEO'yu Geliştirin](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Etiketleme ile PDF Erişilebilirliğini Artırma](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [Aspose.PDF for .NET ile Etiketli PDF'ler Oluşturma: Erişilebilirliği ve Belge Yapısını Geliştirmek İçin Tam Kılavuz](/pdf/tr/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [Aspose.PDF for .NET ile Etiketli PDF'ler Oluşturma ve Yönetme: Erişilebilirliği ve SEO'yu Geliştirin](/pdf/tr/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Etiketleme ile PDF Erişilebilirliğini Artırma](/pdf/tr/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

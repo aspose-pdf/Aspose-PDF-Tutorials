@@ -279,6 +279,6 @@ PDF/X‑1A transparanlığı yasaklar. `ConvertErrorAction.Delete` bayrağı tra
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [PDF Sayfa Boyutunu A4'e Dönüştürme Aspose.PDF .NET ile | Belge Manipülasyonu Kılavuzu](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [PDF'yi XPS'e Dönüştürme Aspose.PDF for .NET ile: Geliştirici Kılavuzu](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [PDF Sayfalarını Görüntülere Dönüştürme Aspose.PDF for .NET (Adım Adım Kılavuz)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [PDF Sayfa Boyutunu A4'e Dönüştürme Aspose.PDF .NET ile | Belge Manipülasyonu Kılavuzu](/pdf/tr/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [PDF'yi XPS'e Dönüştürme Aspose.PDF for .NET ile: Geliştirici Kılavuzu](/pdf/tr/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [PDF Sayfalarını Görüntülere Dönüştürme Aspose.PDF for .NET (Adım Adım Kılavuz)](/pdf/tr/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

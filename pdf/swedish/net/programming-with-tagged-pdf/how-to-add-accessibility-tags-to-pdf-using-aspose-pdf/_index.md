@@ -253,6 +253,6 @@ När programmet körs skapas `tagged_out.pdf`, en PDF som nu innehåller en styc
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Skapa taggade PDF‑filer med Aspose.PDF för .NET: En komplett guide för att förbättra tillgänglighet och dokumentstruktur](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Skapa och hantera taggade PDF‑filer med Aspose.PDF för .NET: Förbättra tillgänglighet och SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Förbättra PDF‑tillgänglighet genom taggning](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [Skapa taggade PDF‑filer med Aspose.PDF för .NET: En komplett guide för att förbättra tillgänglighet och dokumentstruktur](/pdf/sv/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [Skapa och hantera taggade PDF‑filer med Aspose.PDF för .NET: Förbättra tillgänglighet och SEO](/pdf/sv/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Förbättra PDF‑tillgänglighet genom taggning](/pdf/sv/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

@@ -274,6 +274,6 @@ Neváhejte experimentovat, sdílet své poznatky nebo klást otázky v komentá�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přidat obrázkovou hlavičku do PDF pomocí Aspose.PDF pro .NET&#58; Průvodce krok za krokem](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Jak přidat obrázkové razítko do PDF pomocí Aspose.PDF pro .NET&#58; Průvodce krok za krokem](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Přidat obrázkové razítko do paty PDF pomocí Aspose.PDF .NET&#58; Průvodce krok za krokem](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Jak přidat obrázkovou hlavičku do PDF pomocí Aspose.PDF pro .NET&#58; Průvodce krok za krokem](/pdf/cs/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Jak přidat obrázkové razítko do PDF pomocí Aspose.PDF pro .NET&#58; Průvodce krok za krokem](/pdf/cs/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Přidat obrázkové razítko do paty PDF pomocí Aspose.PDF .NET&#58; Průvodce krok za krokem](/pdf/cs/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

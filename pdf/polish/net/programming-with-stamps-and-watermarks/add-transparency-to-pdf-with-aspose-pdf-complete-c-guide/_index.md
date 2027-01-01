@@ -248,6 +248,6 @@ Otwórz `output.pdf` w dowolnym przeglądarce (Adobe Reader, Foxit itp.). Każdy
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak dodać znak tekstowy do PDF przy użyciu Aspose.PDF .NET: Kompletny przewodnik](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Jak dodać znaki stron w PDF przy użyciu Aspose.PDF dla .NET: Pełny przewodnik](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Jak dodać obiekt linii w PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Jak dodać znak tekstowy do PDF przy użyciu Aspose.PDF .NET: Kompletny przewodnik](/pdf/pl/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Jak dodać znaki stron w PDF przy użyciu Aspose.PDF dla .NET: Pełny przewodnik](/pdf/pl/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Jak dodać obiekt linii w PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/pl/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

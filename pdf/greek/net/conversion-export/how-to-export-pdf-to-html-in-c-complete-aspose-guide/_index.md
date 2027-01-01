@@ -283,6 +283,6 @@ class PdfToHtmlExporter
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικούς θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή PDF σε HTML Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Εξόδου Ροής](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Μετατροπή PDF σε HTML με Aspose.PDF για .NET: Διατήρηση Γραμματοσειρών σε μορφές TTF και WOFF](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
-- [Μετατροπή HTML σε PDF σε C# χρησιμοποιώντας Aspose.PDF: Πλήρης Οδηγός](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Μετατροπή PDF σε HTML Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Εξόδου Ροής](/pdf/el/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Μετατροπή PDF σε HTML με Aspose.PDF για .NET: Διατήρηση Γραμματοσειρών σε μορφές TTF και WOFF](/pdf/el/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
+- [Μετατροπή HTML σε PDF σε C# χρησιμοποιώντας Aspose.PDF: Πλήρης Οδηγός](/pdf/el/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)

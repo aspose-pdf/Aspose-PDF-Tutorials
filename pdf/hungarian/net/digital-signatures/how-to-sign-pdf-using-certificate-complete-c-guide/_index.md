@@ -250,6 +250,6 @@ Van kérdésed vagy bonyolult helyzeted? Írj egy megjegyzést alább, és jó k
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Digitally Sign PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [How to Digitally Sign PDFs with Timestamps using Aspose.PDF .NET | Security & Permissions Guide](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [How to Digitally Sign PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/hu/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [How to Digitally Sign PDFs with Timestamps using Aspose.PDF .NET | Security & Permissions Guide](/pdf/hu/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/hu/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

@@ -224,5 +224,5 @@ Nyní víte, jak **ověřit digitální podpis PDF** v C# a spolehlivě **valido
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [ověřit PDF podpis v C# – Kompletní průvodce validací digitálního PDF podpisu](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [ověřit PDF podpis v C# – Kompletní průvodce validací digitálního PDF podpisu](/pdf/cs/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Ověření digitálního podpisu](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

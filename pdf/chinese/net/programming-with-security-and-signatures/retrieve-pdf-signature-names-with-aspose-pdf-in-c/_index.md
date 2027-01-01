@@ -239,6 +239,6 @@ foreach (var name in signatureNames)
 
 ## 相关教程
 
-- [使用 Aspose.PDF 从 PDF 中提取数字签名信息](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [使用 Aspose.PDF 从 PDF 中提取数字签名信息](/pdf/zh/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [使用 Aspose.PDF 从 PDF 中提取数字签名信息（德语）](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
 - [使用 Aspose.PDF 从 PDF 中提取数字签名信息（法语）](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)

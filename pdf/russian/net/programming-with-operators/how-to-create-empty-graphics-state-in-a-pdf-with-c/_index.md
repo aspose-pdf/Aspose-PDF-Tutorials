@@ -235,6 +235,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как создать пунктирные линии в PDF с помощью Aspose.PDF для .NET&#58; Пошаговое руководство](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Как удалить графику из PDF с помощью Aspose.PDF .NET&#58; Полное руководство](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Создание и заполнение прямоугольников в PDF с помощью Aspose.PDF для .NET&#58; Пошаговое руководство](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Как создать пунктирные линии в PDF с помощью Aspose.PDF для .NET&#58; Пошаговое руководство](/pdf/ru/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Как удалить графику из PDF с помощью Aspose.PDF .NET&#58; Полное руководство](/pdf/ru/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Создание и заполнение прямоугольников в PDF с помощью Aspose.PDF для .NET&#58; Пошаговое руководство](/pdf/ru/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

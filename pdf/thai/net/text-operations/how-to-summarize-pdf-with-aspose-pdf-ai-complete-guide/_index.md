@@ -262,6 +262,6 @@ var options = OpenAISummaryCopilotOptions.Create()
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่นในโปรเจกต์ของคุณ
 
-- [How to Extract PDF Page Properties Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [How to Extract Images from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [How to Extract Hyperlinks from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [How to Extract PDF Page Properties Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/th/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [How to Extract Images from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/th/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [How to Extract Hyperlinks from PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/th/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

@@ -205,6 +205,6 @@ Berikut adalah program lengkap yang siap disalin‑tempel. Program ini dapat dik
 
 ## Tutorial Terkait
 
-- [Buat Formulir PDF Interaktif dengan Aspose.PDF Java: Panduan Komprehensif](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
+- [Buat Formulir PDF Interaktif dengan Aspose.PDF Java: Panduan Komprehensif](/pdf/id/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Buat Stempel PDF Kustom Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Buat Tabel Kustom dalam PDF Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)

@@ -234,6 +234,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF を使用した .NET でのデジタル署名実装方法：包括的ガイド](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
-- [Aspose.PDF .NET のマスタリング：PDF ファイルでデジタル署名を検証する方法](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Aspose.PDF .NET を使用して PDF デジタル署名を削除する方法 | 完全ガイド](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [Aspose.PDF を使用した .NET でのデジタル署名実装方法：包括的ガイド](/pdf/ja/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
+- [Aspose.PDF .NET のマスタリング：PDF ファイルでデジタル署名を検証する方法](/pdf/ja/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Aspose.PDF .NET を使用して PDF デジタル署名を削除する方法 | 完全ガイド](/pdf/ja/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

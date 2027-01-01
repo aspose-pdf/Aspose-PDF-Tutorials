@@ -197,6 +197,6 @@ namespace PdfTextAdder
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF .NET を使用した PDF へのテキストスタンプの追加方法: 包括的ガイド](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET を使用した PDF のテキスト回転方法: ステップバイステップガイド](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Aspose.PDF for .NET を使用したテキストの追加、編集、抽出](/pdf/english/net/programming-with-text/)
+- [Aspose.PDF .NET を使用した PDF へのテキストスタンプの追加方法: 包括的ガイド](/pdf/ja/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET を使用した PDF のテキスト回転方法: ステップバイステップガイド](/pdf/ja/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Aspose.PDF for .NET を使用したテキストの追加、編集、抽出](/pdf/ja/net/programming-with-text/)

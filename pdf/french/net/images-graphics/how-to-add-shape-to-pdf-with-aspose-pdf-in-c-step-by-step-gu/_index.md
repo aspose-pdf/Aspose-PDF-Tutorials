@@ -257,6 +257,6 @@ Bon codage, et que vos PDF ressemblent toujours exactement à ce que vous avez p
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un document PDF avec Aspose.PDF – Ajouter une page, une forme et enregistrer](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Comment ajouter et personnaliser les numéros de page dans les PDF avec Aspose.PDF pour .NET | Guide de manipulation de documents](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Comment ajouter des hyperliens dans les PDF avec Aspose.PDF pour .NET&#58; Guide complet](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
+- [Créer un document PDF avec Aspose.PDF – Ajouter une page, une forme et enregistrer](/pdf/fr/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Comment ajouter et personnaliser les numéros de page dans les PDF avec Aspose.PDF pour .NET | Guide de manipulation de documents](/pdf/fr/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Comment ajouter des hyperliens dans les PDF avec Aspose.PDF pour .NET&#58; Guide complet](/pdf/fr/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)

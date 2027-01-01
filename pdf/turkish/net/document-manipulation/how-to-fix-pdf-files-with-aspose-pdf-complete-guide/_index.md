@@ -199,6 +199,6 @@ Aşağıda tartıştığımız tüm en iyi uygulamaları içeren tam program yer
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [PDF Dosyalarını Onarma – Aspose.Pdf ile Tam C# Kılavuzu](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [Aspose.PDF for .NET ile PDF Dosyalarını Birleştirme: Akış Birleştirme ve Mantıksal Yapı Koruma](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [Aspose.PDF for .NET ile PDF Dosyalarını Ekleme: Kapsamlı Bir Kılavuz](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [PDF Dosyalarını Onarma – Aspose.Pdf ile Tam C# Kılavuzu](/pdf/tr/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [Aspose.PDF for .NET ile PDF Dosyalarını Birleştirme: Akış Birleştirme ve Mantıksal Yapı Koruma](/pdf/tr/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [Aspose.PDF for .NET ile PDF Dosyalarını Ekleme: Kapsamlı Bir Kılavuz](/pdf/tr/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

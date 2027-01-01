@@ -232,5 +232,5 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY\batch", "*.pdf"))
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本教程演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.PDF for .NET 将 PDF 转换为 XML：一步步指南](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [如何使用 Aspose.PDF for .NET 跟踪 PDF 转换进度：一步步指南](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 将 PDF 转换为 XML：一步步指南](/pdf/zh/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [如何使用 Aspose.PDF for .NET 跟踪 PDF 转换进度：一步步指南](/pdf/zh/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

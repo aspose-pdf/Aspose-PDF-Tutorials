@@ -279,6 +279,6 @@ Bạn cứ tự do thử nghiệm, chia sẻ kết quả, hoặc đặt câu h�
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Thêm Header Ảnh vào PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Từng Bước](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Cách Thêm Ấn Ảnh vào PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Từng Bước](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Thêm Ấn Ảnh vào Chân Trang PDF Sử Dụng Aspose.PDF .NET&#58; Hướng Dẫn Từng Bước](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Cách Thêm Header Ảnh vào PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Từng Bước](/pdf/vi/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Cách Thêm Ấn Ảnh vào PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Từng Bước](/pdf/vi/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Thêm Ấn Ảnh vào Chân Trang PDF Sử Dụng Aspose.PDF .NET&#58; Hướng Dẫn Từng Bước](/pdf/vi/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

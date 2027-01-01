@@ -191,6 +191,6 @@ N'hésitez pas à expérimenter avec différentes valeurs d'opacité, modes de f
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment ajouter un tampon à un PDF avec Aspose.Pdf – Guide étape par étape](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Comment ajouter des images aux PDF en utilisant Aspose.PDF for .NET : Guide étape par étape](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Comment supprimer des graphiques des PDF en utilisant Aspose.PDF .NET : Guide complet](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Comment ajouter un tampon à un PDF avec Aspose.Pdf – Guide étape par étape](/pdf/fr/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Comment ajouter des images aux PDF en utilisant Aspose.PDF for .NET : Guide étape par étape](/pdf/fr/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Comment supprimer des graphiques des PDF en utilisant Aspose.PDF .NET : Guide complet](/pdf/fr/net/images-graphics/remove-graphics-aspose-pdf-net/)

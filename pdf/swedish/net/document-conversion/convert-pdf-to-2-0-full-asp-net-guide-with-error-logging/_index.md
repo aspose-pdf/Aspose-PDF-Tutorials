@@ -249,6 +249,6 @@ Lycka till med kodandet, och tveka inte att lämna en kommentar om du stöter p�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar PDF till XML med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Hur man konverterar PDF‑sidor till bilder med Aspose.PDF för .NET (Steg‑för‑steg‑guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [Hur man konverterar PDF till TIFF med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [Hur man konverterar PDF till XML med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Hur man konverterar PDF‑sidor till bilder med Aspose.PDF för .NET (Steg‑för‑steg‑guide)](/pdf/sv/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Hur man konverterar PDF till TIFF med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

@@ -249,5 +249,5 @@ Now that you’ve mastered the basics, consider extending the tutorial:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Как извлечь информацию о подписи PDF с помощью Aspose.PDF .NET: пошаговое руководство](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/ru/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Как извлечь информацию о подписи PDF с помощью Aspose.PDF .NET: пошаговое руководство](/pdf/ru/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)

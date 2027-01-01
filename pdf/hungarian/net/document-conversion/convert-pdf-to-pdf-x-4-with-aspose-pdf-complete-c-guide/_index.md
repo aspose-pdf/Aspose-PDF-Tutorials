@@ -249,6 +249,6 @@ Ennyi! Most már tudod, hogyan **konvertálj PDF-et PDF/X‑4-re** az Aspose.PDF
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk PDF-eket PDF/X-4-re az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Hogyan konvertáljunk PDF-et többoldalas TIFF-re az Aspose.PDF .NET használatával – Lépésről lépésre útmutató](/pdf/english/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
-- [Hogyan konvertáljunk PDF oldalakat képekké az Aspose.PDF for .NET használatával (Lépésről lépésre útmutató)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Hogyan konvertáljunk PDF-eket PDF/X-4-re az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató](/pdf/hu/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Hogyan konvertáljunk PDF-et többoldalas TIFF-re az Aspose.PDF .NET használatával – Lépésről lépésre útmutató](/pdf/hu/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
+- [Hogyan konvertáljunk PDF oldalakat képekké az Aspose.PDF for .NET használatával (Lépésről lépésre útmutató)](/pdf/hu/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

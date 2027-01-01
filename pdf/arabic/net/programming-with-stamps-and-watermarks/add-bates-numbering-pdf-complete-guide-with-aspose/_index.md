@@ -233,6 +233,6 @@ bates.Separator = "-";
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إضافة وتخصيص أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | دليل معالجة المستندات](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [كيفية إضافة طوابع أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | العلامات المائية والخلفيات](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: إضافة أرقام الصفحات إلى ملفات PDF باستخدام FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [كيفية إضافة وتخصيص أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | دليل معالجة المستندات](/pdf/ar/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [كيفية إضافة طوابع أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | العلامات المائية والخلفيات](/pdf/ar/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: إضافة أرقام الصفحات إلى ملفات PDF باستخدام FloatingBox](/pdf/ar/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

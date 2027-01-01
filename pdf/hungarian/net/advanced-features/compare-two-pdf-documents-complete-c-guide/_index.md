@@ -254,6 +254,6 @@ Következő lépések, amelyeket érdemes felfedezni:
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre több rétegű PDF-eket az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-- [Hogyan fűzzünk hozzá több PDF fájlt az Aspose.PDF for .NET használatával: Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
-- [Hogyan változtassuk meg a PDF jelszavakat az Aspose.PDF for .NET használatával: Könnyű dokumentumvédelem](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
+- [Hogyan hozzunk létre több rétegű PDF-eket az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/hu/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Hogyan fűzzünk hozzá több PDF fájlt az Aspose.PDF for .NET használatával: Lépésről‑lépésre útmutató](/pdf/hu/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
+- [Hogyan változtassuk meg a PDF jelszavakat az Aspose.PDF for .NET használatával: Könnyű dokumentumvédelem](/pdf/hu/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)

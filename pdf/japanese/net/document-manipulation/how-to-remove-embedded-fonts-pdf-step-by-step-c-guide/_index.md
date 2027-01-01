@@ -221,6 +221,6 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 
 ## 関連チュートリアル
 
-- [Aspose.PDF for .NET を使用して PDF のフォントを埋め込み解除する&#58; ファイルサイズを削減しパフォーマンスを向上させる](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [Aspose.PDF for .NET を使用して PDF にフォントを埋め込み・サブセット化する方法 - 包括的ガイド](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [Aspose.PDF .NET を使用して PDF からすべての添付ファイルを削除する方法&#58; 包括的ガイド](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET を使用して PDF のフォントを埋め込み解除する&#58; ファイルサイズを削減しパフォーマンスを向上させる](/pdf/ja/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [Aspose.PDF for .NET を使用して PDF にフォントを埋め込み・サブセット化する方法 - 包括的ガイド](/pdf/ja/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [Aspose.PDF .NET を使用して PDF からすべての添付ファイルを削除する方法&#58; 包括的ガイド](/pdf/ja/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

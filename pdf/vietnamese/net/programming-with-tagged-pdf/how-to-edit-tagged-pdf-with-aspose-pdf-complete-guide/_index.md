@@ -208,6 +208,6 @@ Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn vừa đ�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo PDF Có Thẻ với Hình Ảnh trong .NET Sử dụng Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [Cách Tạo PDF Có Thẻ với Aspose.PDF for .NET: Hướng Dẫn Nâng Cao](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Cách Tạo PDF Có Thẻ với Aspose.PDF for .NET: Tăng Cường Truy Cập](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Cách Tạo PDF Có Thẻ với Hình Ảnh trong .NET Sử dụng Aspose.PDF](/pdf/vi/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [Cách Tạo PDF Có Thẻ với Aspose.PDF for .NET: Hướng Dẫn Nâng Cao](/pdf/vi/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Cách Tạo PDF Có Thẻ với Aspose.PDF for .NET: Tăng Cường Truy Cập](/pdf/vi/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

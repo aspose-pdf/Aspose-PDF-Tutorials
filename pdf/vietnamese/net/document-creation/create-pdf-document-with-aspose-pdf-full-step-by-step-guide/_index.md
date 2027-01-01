@@ -218,5 +218,5 @@ Hãy tự do thử nghiệm—thay hình chữ nhật bằng vòng tròn, thay �
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Thêm và Tùy Chỉnh Số Trang trong PDF bằng Aspose.PDF cho .NET \| Hướng Dẫn Manipulation Tài Liệu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Cách Chuyển Đổi Kích Thước Trang PDF sang A4 bằng Aspose.PDF .NET \| Hướng Dẫn Manipulation Tài Liệu](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Cách Thêm và Tùy Chỉnh Số Trang trong PDF bằng Aspose.PDF cho .NET \| Hướng Dẫn Manipulation Tài Liệu](/pdf/vi/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Cách Chuyển Đổi Kích Thước Trang PDF sang A4 bằng Aspose.PDF .NET \| Hướng Dẫn Manipulation Tài Liệu](/pdf/vi/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)

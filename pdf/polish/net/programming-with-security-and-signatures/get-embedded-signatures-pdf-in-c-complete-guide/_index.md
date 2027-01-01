@@ -310,5 +310,5 @@ Masz pytania lub napotkałeś problem? zostaw komentarz poniżej i powodzenia w 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zweryfikować podpisy PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
-- [Jak usunąć cyfrowe podpisy PDF przy użyciu Aspose.PDF .NET | Kompletny przewodnik](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [Jak zweryfikować podpisy PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/pl/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
+- [Jak usunąć cyfrowe podpisy PDF przy użyciu Aspose.PDF .NET | Kompletny przewodnik](/pdf/pl/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

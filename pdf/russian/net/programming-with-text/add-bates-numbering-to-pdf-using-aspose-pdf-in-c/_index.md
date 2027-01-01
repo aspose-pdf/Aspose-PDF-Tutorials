@@ -208,5 +208,5 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Создать PDF‑документ C# – Добавить нумерацию Бейтса](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [Добавить нумерацию Бейтса в PDF – Пошаговое руководство по нумерации страниц PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [Создать PDF‑документ C# – Добавить нумерацию Бейтса](/pdf/ru/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [Добавить нумерацию Бейтса в PDF – Пошаговое руководство по нумерации страниц PDF](/pdf/ru/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

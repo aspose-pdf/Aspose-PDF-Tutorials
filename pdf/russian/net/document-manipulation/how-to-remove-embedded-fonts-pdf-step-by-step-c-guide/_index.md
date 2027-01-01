@@ -227,6 +227,6 @@ foreach (var file in Directory.GetFiles(sourceFolder, "*.pdf"))
 
 ## Связанные учебники
 
-- [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Unembed Fonts in PDFs Using Aspose.PDF for .NET&#58; Reduce File Size and Improve Performance](/pdf/ru/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [How to Embed and Subset Fonts in PDFs Using Aspose.PDF for .NET - A Comprehensive Guide](/pdf/ru/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/ru/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

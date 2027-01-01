@@ -240,5 +240,5 @@ Gotowy na kolejne wyzwanie? Spróbuj połączyć tę technikę z **Aspose.Pdf op
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Zmień przezroczystość PDF przy użyciu Aspose.PDF – Kompletny przewodnik C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-- [Jak zmienić przezroczystość PDF w C# przy użyciu Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
+- [Zmień przezroczystość PDF przy użyciu Aspose.PDF – Kompletny przewodnik C#](/pdf/pl/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
+- [Jak zmienić przezroczystość PDF w C# przy użyciu Aspose.Pdf](/pdf/pl/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)

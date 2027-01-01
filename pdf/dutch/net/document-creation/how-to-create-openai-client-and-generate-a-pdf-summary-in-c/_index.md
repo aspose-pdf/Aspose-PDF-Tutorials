@@ -258,6 +258,6 @@ Als de samenvatting onvolledig lijkt:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF maken in C# – Pagina toevoegen, rechthoek tekenen & opslaan](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Leer hoe PDF‑documenten te genereren met Aspose.PDF voor .NET](/pdf/english/net/document-creation/)
-- [Hoe getagde PDF’s te maken met Aspose.PDF voor .NET – Toegankelijkheid verbeteren](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Hoe PDF maken in C# – Pagina toevoegen, rechthoek tekenen & opslaan](/pdf/nl/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Leer hoe PDF‑documenten te genereren met Aspose.PDF voor .NET](/pdf/nl/net/document-creation/)
+- [Hoe getagde PDF’s te maken met Aspose.PDF voor .NET – Toegankelijkheid verbeteren](/pdf/nl/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

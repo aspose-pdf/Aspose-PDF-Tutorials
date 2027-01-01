@@ -264,6 +264,6 @@ If you found this guide helpful, give it a share, leave a comment, or explore ou
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.PDF for .NET를 사용하여 PDF에 페이지 스탬프 추가하기: 완전 가이드](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Aspose.PDF for .NET를 사용하여 PDF에 페이지 번호 스탬프 추가하기 | 워터마크 및 배경](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET를 사용하여 PDF에 페이지 번호 추가 및 사용자 정의하기 | 문서 조작 가이드](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Aspose.PDF for .NET를 사용하여 PDF에 페이지 스탬프 추가하기: 완전 가이드](/pdf/ko/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Aspose.PDF for .NET를 사용하여 PDF에 페이지 번호 스탬프 추가하기 | 워터마크 및 배경](/pdf/ko/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET를 사용하여 PDF에 페이지 번호 추가 및 사용자 정의하기 | 문서 조작 가이드](/pdf/ko/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

@@ -229,5 +229,5 @@ A partir de aquí puedes explorar características adicionales como prompts pers
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo inicializar cliente API OpenAI en C# con Aspose.Pdf.AI y resumir PDF con IA](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Cómo convertir PDF a resumen con Aspose.Pdf.AI en C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Cómo inicializar cliente API OpenAI en C# con Aspose.Pdf.AI y resumir PDF con IA](/pdf/es/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Cómo convertir PDF a resumen con Aspose.Pdf.AI en C#](/pdf/es/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

@@ -227,6 +227,6 @@ Haben Sie einen anderen Anwendungsfall? Vielleicht müssen Sie bestimmte Schrift
 
 ## Verwandte Tutorials
 
-- [Schriftarten in PDFs mit Aspose.PDF für .NET entfernen : Dateigröße reduzieren und Leistung steigern](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [Wie man Schriftarten in PDFs mit Aspose.PDF für .NET einbettet und subsetzt – ein umfassender Leitfaden](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [Wie man alle Anhänge aus einem PDF mit Aspose.PDF .NET entfernt – ein umfassender Leitfaden](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Schriftarten in PDFs mit Aspose.PDF für .NET entfernen : Dateigröße reduzieren und Leistung steigern](/pdf/de/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [Wie man Schriftarten in PDFs mit Aspose.PDF für .NET einbettet und subsetzt – ein umfassender Leitfaden](/pdf/de/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [Wie man alle Anhänge aus einem PDF mit Aspose.PDF .NET entfernt – ein umfassender Leitfaden](/pdf/de/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

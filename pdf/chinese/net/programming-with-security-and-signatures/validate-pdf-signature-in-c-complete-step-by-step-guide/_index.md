@@ -222,5 +222,5 @@ Sig1: Valid ✅
 
 ## 相关教程
 
-- [在 C# 中验证 PDF 签名 – 验证数字签名 PDF 的完整指南](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [在 C# 中验证 PDF 签名 – 验证数字签名 PDF 的完整指南](/pdf/zh/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf .NET 验证数字签名](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

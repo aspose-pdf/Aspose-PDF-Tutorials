@@ -240,5 +240,5 @@ Känn dig fri att experimentera med tröskelvärden, färger och upplösningar�
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man markerar text i PDF‑filer med Aspose.PDF .NET: En omfattande guide](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
-- [Kryptera och dekryptera PDF‑filer med Aspose.PDF för .NET: Säkerställ dina dokument enkelt](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
+- [Hur man markerar text i PDF‑filer med Aspose.PDF .NET: En omfattande guide](/pdf/sv/net/text-operations/highlight-text-aspose-pdf-net/)
+- [Kryptera och dekryptera PDF‑filer med Aspose.PDF för .NET: Säkerställ dina dokument enkelt](/pdf/sv/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)

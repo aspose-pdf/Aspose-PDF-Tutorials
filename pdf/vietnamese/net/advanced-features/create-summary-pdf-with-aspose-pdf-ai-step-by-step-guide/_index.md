@@ -266,5 +266,5 @@ Những mở rộng này cho phép bạn xây dựng các pipeline trí tuệ t�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [How to create OpenAI client and generate a PDF summary in C#](/pdf/vi/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/vi/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

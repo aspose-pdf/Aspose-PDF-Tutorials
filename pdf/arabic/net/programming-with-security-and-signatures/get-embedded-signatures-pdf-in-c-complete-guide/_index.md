@@ -319,5 +319,5 @@ class SignatureExtractor
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
-- [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/ar/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
+- [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/ar/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

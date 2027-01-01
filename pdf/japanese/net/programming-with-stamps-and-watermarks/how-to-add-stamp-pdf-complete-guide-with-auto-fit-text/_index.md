@@ -188,6 +188,6 @@ document.Pages[1].AddStamp(imgStamp);
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF for .NET を使用した PDF へのテキストスタンプの追加方法](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET を使用した PDF へのテキストスタンプの追加と配置 | ウォーターマークと背景](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET を使用した PDF への画像スタンプの追加：包括的ガイド](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET を使用した PDF へのテキストスタンプの追加方法](/pdf/ja/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET を使用した PDF へのテキストスタンプの追加と配置 | ウォーターマークと背景](/pdf/ja/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET を使用した PDF への画像スタンプの追加：包括的ガイド](/pdf/ja/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

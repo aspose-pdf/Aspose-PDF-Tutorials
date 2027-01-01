@@ -222,6 +222,6 @@ namespace PdfRedactionDemo
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和分步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.PDF for .NET 删除 PDF 注释：完整指南](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [如何使用 Aspose.PDF for Java 删除 PDF 中的特定元数据：全面指南](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [如何使用 Aspose.PDF .NET 删除 PDF 中的所有附件：全面指南](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 删除 PDF 注释：完整指南](/pdf/zh/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [如何使用 Aspose.PDF for Java 删除 PDF 中的特定元数据：全面指南](/pdf/zh/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [如何使用 Aspose.PDF .NET 删除 PDF 中的所有附件：全面指南](/pdf/zh/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

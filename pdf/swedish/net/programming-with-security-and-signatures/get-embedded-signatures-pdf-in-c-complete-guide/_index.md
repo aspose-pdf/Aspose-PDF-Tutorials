@@ -307,5 +307,5 @@ Har du frågor eller stöter på problem? Lämna en kommentar nedan, och lycka t
 
 ## Vad bör du lära dig härnäst?
 
-- [Hur man verifierar PDF‑signaturer med Aspose.PDF för .NET&#58; En omfattande guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
-- [Hur man tar bort digitala PDF‑signaturer med Aspose.PDF .NET | Komplett guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [Hur man verifierar PDF‑signaturer med Aspose.PDF för .NET&#58; En omfattande guide](/pdf/sv/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
+- [Hur man tar bort digitala PDF‑signaturer med Aspose.PDF .NET | Komplett guide](/pdf/sv/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

@@ -266,5 +266,5 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF في C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [كيفية تحويل PDF إلى ملخص باستخدام Aspose.Pdf.AI في C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF في C#](/pdf/ar/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [كيفية تحويل PDF إلى ملخص باستخدام Aspose.Pdf.AI في C#](/pdf/ar/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

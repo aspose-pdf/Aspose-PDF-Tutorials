@@ -177,6 +177,6 @@ Kenar durumlar hakkında sorularınız mı var ya da belirli bir PDF düzeniyle 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF for .NET kullanarak bir PDF'nin sonuna Boş Sayfa Ekleme | Adım Adım Kılavuz](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Aspose.PDF for .NET kullanarak PDF'de Sayfa Sonlandırıcıları Ekleme: Tam Kılavuz](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET kullanarak PDF'lerde Sayfa Numaralarını Ekleme ve Özelleştirme | Belge Manipülasyonu Kılavuzu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Aspose.PDF for .NET kullanarak bir PDF'nin sonuna Boş Sayfa Ekleme | Adım Adım Kılavuz](/pdf/tr/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Aspose.PDF for .NET kullanarak PDF'de Sayfa Sonlandırıcıları Ekleme: Tam Kılavuz](/pdf/tr/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET kullanarak PDF'lerde Sayfa Numaralarını Ekleme ve Özelleştirme | Belge Manipülasyonu Kılavuzu](/pdf/tr/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

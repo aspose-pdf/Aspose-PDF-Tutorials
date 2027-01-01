@@ -260,6 +260,6 @@ Bu kılavuzu faydalı bulduysanız, paylaşın, yorum bırakın veya PDF birleş
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Damgaları Ekleme: Tam Kılavuz](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Numarası Damgaları Ekleme | Filigranlar ve Arka Planlar](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Numaralarını Ekleme ve Özelleştirme | Belge Manipülasyonu Kılavuzu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Damgaları Ekleme: Tam Kılavuz](/pdf/tr/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Numarası Damgaları Ekleme | Filigranlar ve Arka Planlar](/pdf/tr/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Numaralarını Ekleme ve Özelleştirme | Belge Manipülasyonu Kılavuzu](/pdf/tr/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

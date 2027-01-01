@@ -216,6 +216,6 @@ PDF created successfully at: C:\YourProject\bin\Debug\net6.0\output.pdf
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
-- [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [如何使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页 | 步骤指南](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [如何使用 Aspose.PDF .NET 添加文本水印到 PDF：综合指南](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/zh/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [如何使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页 | 步骤指南](/pdf/zh/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [如何使用 Aspose.PDF .NET 添加文本水印到 PDF：综合指南](/pdf/zh/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

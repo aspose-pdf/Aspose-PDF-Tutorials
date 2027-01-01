@@ -253,6 +253,6 @@ Chúc lập trình vui vẻ, và mong PDF của bạn luôn hiển thị đúng 
 
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, giúp bạn mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để bạn nắm vững các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo Tài Liệu PDF với Aspose.PDF – Thêm Trang, Hình & Lưu](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Cách Thêm và Tùy Chỉnh Số Trang trong PDF Sử Dụng Aspose.PDF for .NET | Hướng Dẫn Manipulation Tài Liệu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Cách Thêm Liên Kết Hyperlink trong PDF Sử Dụng Aspose.PDF for .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
+- [Tạo Tài Liệu PDF với Aspose.PDF – Thêm Trang, Hình & Lưu](/pdf/vi/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Cách Thêm và Tùy Chỉnh Số Trang trong PDF Sử Dụng Aspose.PDF for .NET | Hướng Dẫn Manipulation Tài Liệu](/pdf/vi/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Cách Thêm Liên Kết Hyperlink trong PDF Sử Dụng Aspose.PDF for .NET: Hướng Dẫn Toàn Diện](/pdf/vi/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)

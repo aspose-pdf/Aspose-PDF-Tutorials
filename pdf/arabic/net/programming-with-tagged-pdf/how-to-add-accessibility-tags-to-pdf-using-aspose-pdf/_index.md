@@ -251,6 +251,6 @@ namespace PdfTagger
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [إنشاء ملفات PDF مُوسومة باستخدام Aspose.PDF لـ .NET: دليل كامل لتعزيز إمكانية الوصول وبنية المستند](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [إنشاء وإدارة ملفات PDF مُوسومة باستخدام Aspose.PDF لـ .NET: تعزيز إمكانية الوصول وتحسين محركات البحث](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: تعزيز إمكانية وصول PDF عبر الوسم](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [إنشاء ملفات PDF مُوسومة باستخدام Aspose.PDF لـ .NET: دليل كامل لتعزيز إمكانية الوصول وبنية المستند](/pdf/ar/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [إنشاء وإدارة ملفات PDF مُوسومة باستخدام Aspose.PDF لـ .NET: تعزيز إمكانية الوصول وتحسين محركات البحث](/pdf/ar/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: تعزيز إمكانية وصول PDF عبر الوسم](/pdf/ar/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

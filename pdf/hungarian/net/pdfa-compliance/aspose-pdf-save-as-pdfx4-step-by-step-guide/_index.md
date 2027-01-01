@@ -218,5 +218,5 @@ Az **aspose.pdf save as pdfx4** elsajátításával megbízhatóan előállítha
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [pdfx4 konverziós útmutató – PDF szabvány beállítása és PDF konvertálása Aspose használatával](/pdf/english/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
-- [Aspose PDF konverzió C#‑ban: betöltés, konvertálás PDF/X-4‑re, mentés](/pdf/english/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)
+- [pdfx4 konverziós útmutató – PDF szabvány beállítása és PDF konvertálása Aspose használatával](/pdf/hu/net/document-conversion/pdfx4-conversion-tutorial-set-pdf-standard-and-convert-pdf-u/)
+- [Aspose PDF konverzió C#‑ban: betöltés, konvertálás PDF/X-4‑re, mentés](/pdf/hu/net/document-conversion/aspose-pdf-conversion-in-c-load-convert-to-pdf-x-4-save/)

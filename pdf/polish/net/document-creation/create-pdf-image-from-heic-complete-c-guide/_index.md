@@ -274,6 +274,6 @@ Następnie spróbuj rozbudować skrypt: wygeneruj wielostronicowy PDF, gdzie ka�
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak dodać nagłówek obrazu do PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Jak dodać pieczątkę obrazu do PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Dodaj pieczątkę obrazu do stopki PDF przy użyciu Aspose.PDF .NET: przewodnik krok po kroku](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Jak dodać nagłówek obrazu do PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/pl/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Jak dodać pieczątkę obrazu do PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/pl/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Dodaj pieczątkę obrazu do stopki PDF przy użyciu Aspose.PDF .NET: przewodnik krok po kroku](/pdf/pl/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

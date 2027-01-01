@@ -217,6 +217,6 @@ Vervolgens kun je gerelateerde onderwerpen verkennen zoals **PDF-manipulatie C#*
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Rechthoeken maken en vullen in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [Hoe gestippelde lijnen te maken in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Hoe een lege pagina toevoegen aan het einde van een PDF met Aspose.PDF voor .NET | Stapsgewijze gids](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Rechthoeken maken en vullen in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Hoe gestippelde lijnen te maken in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Hoe een lege pagina toevoegen aan het einde van een PDF met Aspose.PDF voor .NET | Stapsgewijze gids](/pdf/nl/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

@@ -260,6 +260,6 @@ Ensuite, ajoutez `customStamp` aux pages souhaitées comme précédemment. Cette
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment ajouter et aligner des tampons texte dans les PDF avec Aspose.PDF for .NET \| Filigranes & arrière‑plans](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Comment ajouter un filigrane image rotatif aux PDF avec Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
-- [Comment ajouter un tampon texte à un PDF avec Aspose.PDF .NET : Guide complet](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Comment ajouter et aligner des tampons texte dans les PDF avec Aspose.PDF for .NET \| Filigranes & arrière‑plans](/pdf/fr/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Comment ajouter un filigrane image rotatif aux PDF avec Aspose.PDF for .NET](/pdf/fr/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
+- [Comment ajouter un tampon texte à un PDF avec Aspose.PDF .NET : Guide complet](/pdf/fr/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

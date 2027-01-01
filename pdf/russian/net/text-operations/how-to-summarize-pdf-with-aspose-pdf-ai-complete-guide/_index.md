@@ -263,6 +263,6 @@ var options = OpenAISummaryCopilotOptions.Create()
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как извлечь свойства страниц PDF с помощью Aspose.PDF .NET: пошаговое руководство](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [Как извлечь изображения из PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [Как извлечь гиперссылки из PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [Как извлечь свойства страниц PDF с помощью Aspose.PDF .NET: пошаговое руководство](/pdf/ru/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [Как извлечь изображения из PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/ru/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [Как извлечь гиперссылки из PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/ru/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

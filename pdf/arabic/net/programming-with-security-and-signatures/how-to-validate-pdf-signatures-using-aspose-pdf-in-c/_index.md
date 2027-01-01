@@ -231,4 +231,4 @@ Hash algorithm used: Sha3_256
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية استخراج معلومات توقيع PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [كيفية استخراج معلومات توقيع PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/ar/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)

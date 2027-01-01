@@ -191,6 +191,6 @@ Có cách tiếp cận nào bạn muốn chia sẻ? Để lại bình luận, ho
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn hoàn chỉnh cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thêm Text Stamp vào PDF bằng Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Cách thêm và căn chỉnh Text Stamp trong PDF bằng Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Cách thêm Image Stamp vào PDF bằng Aspose.PDF for .NET: Hướng dẫn toàn diện](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Cách thêm Text Stamp vào PDF bằng Aspose.PDF for .NET](/pdf/vi/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Cách thêm và căn chỉnh Text Stamp trong PDF bằng Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/vi/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Cách thêm Image Stamp vào PDF bằng Aspose.PDF for .NET: Hướng dẫn toàn diện](/pdf/vi/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

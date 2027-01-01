@@ -233,6 +233,6 @@ Nu kommer varje sida att visa `2023-CASE-00123`, `2023-CASE-00124`, osv. Detta v
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man lägger till och anpassar sidnummer i PDF‑filer med Aspose.PDF för .NET \| Dokumentmanipuleringsguide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Hur man lägger till sidnummerstämplar i PDF‑filer med Aspose.PDF för .NET \| Vattenstämplar & bakgrunder](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Lägg till sidnummer i PDF‑filer med FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [Hur man lägger till och anpassar sidnummer i PDF‑filer med Aspose.PDF för .NET \| Dokumentmanipuleringsguide](/pdf/sv/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Hur man lägger till sidnummerstämplar i PDF‑filer med Aspose.PDF för .NET \| Vattenstämplar & bakgrunder](/pdf/sv/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Lägg till sidnummer i PDF‑filer med FloatingBox](/pdf/sv/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

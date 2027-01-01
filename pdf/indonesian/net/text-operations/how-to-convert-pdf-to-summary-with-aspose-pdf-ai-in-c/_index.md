@@ -189,6 +189,6 @@ Silakan bereksperimen dengan pengaturan suhu, prompt khusus, atau pemrosesan bat
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengonversi File MHT ke PDF Menggunakan Aspose.PDF untuk .NET - Panduan Langkah demi Langkah](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
-- [Cara Mengonversi File CGM ke PDF Menggunakan Aspose.PDF untuk .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
-- [Cara Mengonversi File CGM ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
+- [Cara Mengonversi File MHT ke PDF Menggunakan Aspose.PDF untuk .NET - Panduan Langkah demi Langkah](/pdf/id/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
+- [Cara Mengonversi File CGM ke PDF Menggunakan Aspose.PDF untuk .NET](/pdf/id/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
+- [Cara Mengonversi File CGM ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Pengembang](/pdf/id/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)

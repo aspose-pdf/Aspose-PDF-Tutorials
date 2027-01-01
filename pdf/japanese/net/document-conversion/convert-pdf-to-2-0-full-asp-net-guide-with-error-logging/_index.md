@@ -246,6 +246,6 @@ A: `PdfProcessor` をサービスとして注入し、アクション内で `Con
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose.PDF for .NET を使用して PDF を XML に変換する方法: ステップバイステップガイド](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Aspose.PDF for .NET を使用して PDF ページを画像に変換する方法 (ステップバイステップガイド)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [Aspose.PDF for .NET を使用して PDF を TIFF に変換する方法: ステップバイステップガイド](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [Aspose.PDF for .NET を使用して PDF を XML に変換する方法: ステップバイステップガイド](/pdf/ja/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Aspose.PDF for .NET を使用して PDF ページを画像に変換する方法 (ステップバイステップガイド)](/pdf/ja/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Aspose.PDF for .NET を使用して PDF を TIFF に変換する方法: ステップバイステップガイド](/pdf/ja/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

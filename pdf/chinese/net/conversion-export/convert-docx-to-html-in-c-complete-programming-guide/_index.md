@@ -229,6 +229,6 @@ A: 确保输出编码为 UTF‑8（Aspose.Words 的默认设置）。如果出�
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方法。
 
-- [使用 Aspose.PDF 将 HTML 转换为 PDF（C#）：完整指南](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-- [使用 Aspose.PDF for .NET 将 PDF 转换为 HTML：流输出指南](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [使用 Aspose.PDF 将 PDF 转换为 HTML（自定义图像路径）](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [使用 Aspose.PDF 将 HTML 转换为 PDF（C#）：完整指南](/pdf/zh/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [使用 Aspose.PDF for .NET 将 PDF 转换为 HTML：流输出指南](/pdf/zh/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [使用 Aspose.PDF 将 PDF 转换为 HTML（自定义图像路径）](/pdf/zh/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)

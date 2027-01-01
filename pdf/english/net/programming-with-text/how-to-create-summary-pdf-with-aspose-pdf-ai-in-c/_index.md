@@ -273,5 +273,5 @@ Happy coding, and enjoy turning bulky PDFs into concise, shareable summaries!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

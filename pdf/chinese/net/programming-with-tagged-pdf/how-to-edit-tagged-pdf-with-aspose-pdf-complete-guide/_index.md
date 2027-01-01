@@ -205,6 +205,6 @@ class TaggedPdfEditor
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇均提供完整可运行的代码示例和逐步说明。
 
-- [如何在 .NET 中使用 Aspose.PDF 创建带图像的带标签 PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [使用 Aspose.PDF for .NET 创建带标签 PDF 的高级指南](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [使用 Aspose.PDF for .NET 创建带标签 PDF：提升可访问性](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [如何在 .NET 中使用 Aspose.PDF 创建带图像的带标签 PDF](/pdf/zh/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [使用 Aspose.PDF for .NET 创建带标签 PDF 的高级指南](/pdf/zh/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [使用 Aspose.PDF for .NET 创建带标签 PDF：提升可访问性](/pdf/zh/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

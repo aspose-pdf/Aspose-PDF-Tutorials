@@ -259,6 +259,6 @@ Co bude dál na vaší učební cestě? Zkuste přidat podporu pro více podpis�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak extrahovat informace o PDF podpisu pomocí Aspose.PDF .NET: Průvodce krok za krokem](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Jak extrahovat obrázky z PDF polí podpisu pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
+- [Jak extrahovat informace o PDF podpisu pomocí Aspose.PDF .NET: Průvodce krok za krokem](/pdf/cs/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Jak extrahovat obrázky z PDF polí podpisu pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/cs/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digitální podpis Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

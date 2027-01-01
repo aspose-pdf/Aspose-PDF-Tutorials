@@ -267,6 +267,6 @@ PDF/X‑1A melarang transparansi. Flag `ConvertErrorAction.Delete` secara otomat
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode kerja lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi Ukuran Halaman PDF ke A4 Menggunakan Aspose.PDF .NET \| Panduan Manipulasi Dokumen](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [Cara Mengonversi PDF ke XPS Menggunakan Aspose.PDF untuk .NET&#58; Panduan Pengembang](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [Cara Mengonversi Halaman PDF ke Gambar Menggunakan Aspose.PDF untuk .NET (Panduan Langkah‑per‑Langkah)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Cara Mengonversi Ukuran Halaman PDF ke A4 Menggunakan Aspose.PDF .NET \| Panduan Manipulasi Dokumen](/pdf/id/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Cara Mengonversi PDF ke XPS Menggunakan Aspose.PDF untuk .NET&#58; Panduan Pengembang](/pdf/id/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [Cara Mengonversi Halaman PDF ke Gambar Menggunakan Aspose.PDF untuk .NET (Panduan Langkah‑per‑Langkah)](/pdf/id/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

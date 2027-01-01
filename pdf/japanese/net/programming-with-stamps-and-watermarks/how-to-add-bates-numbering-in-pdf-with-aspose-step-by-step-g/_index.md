@@ -260,6 +260,6 @@ A: Aspose.Pdf は 30 日間のトライアルを提供しています。本番�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.PDF for .NET を使用して PDF にページスタンプを追加する方法：完全ガイド](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Aspose.PDF for .NET を使用して PDF にページ番号スタンプを追加する方法 | 透かしと背景](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET を使用して PDF にページ番号を追加・カスタマイズする方法 | ドキュメント操作ガイド](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Aspose.PDF for .NET を使用して PDF にページスタンプを追加する方法：完全ガイド](/pdf/ja/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Aspose.PDF for .NET を使用して PDF にページ番号スタンプを追加する方法 | 透かしと背景](/pdf/ja/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET を使用して PDF にページ番号を追加・カスタマイズする方法 | ドキュメント操作ガイド](/pdf/ja/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

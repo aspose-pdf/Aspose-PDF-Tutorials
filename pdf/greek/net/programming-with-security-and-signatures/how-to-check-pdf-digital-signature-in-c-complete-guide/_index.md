@@ -256,6 +256,6 @@ Thumbprint: A1B2C3D4E5F60718293A...
 
 Τα παρακάτω εκπαιδευτικά υλικά καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε Πληροφορίες Υπογραφής PDF Χρησιμοποιώντας το Aspose.PDF .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Πώς να Εξάγετε Εικόνες από Πεδία Υπογραφής PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
+- [Πώς να Εξάγετε Πληροφορίες Υπογραφής PDF Χρησιμοποιώντας το Aspose.PDF .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Πώς να Εξάγετε Εικόνες από Πεδία Υπογραφής PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signature Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

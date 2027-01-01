@@ -225,6 +225,6 @@ Van másik felhasználási eset? Lehet, hogy bizonyos betűtípusokat meg kell t
 
 ## Kapcsolódó útmutatók
 
-- [Betűtípusok beágyazásának megszüntetése PDF‑ekben az Aspose.PDF for .NET&#58; Fájlméret csökkentése és teljesítmény javítása](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [Hogyan ágyazzunk be és készítsünk alhalmazt (subset) a betűtípusokból PDF‑ekben az Aspose.PDF for .NET – Átfogó útmutató](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [Hogyan távolítsuk el az összes mellékletet egy PDF‑ből az Aspose.PDF .NET&#58; Átfogó útmutató](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Betűtípusok beágyazásának megszüntetése PDF‑ekben az Aspose.PDF for .NET&#58; Fájlméret csökkentése és teljesítmény javítása](/pdf/hu/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [Hogyan ágyazzunk be és készítsünk alhalmazt (subset) a betűtípusokból PDF‑ekben az Aspose.PDF for .NET – Átfogó útmutató](/pdf/hu/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [Hogyan távolítsuk el az összes mellékletet egy PDF‑ből az Aspose.PDF .NET&#58; Átfogó útmutató](/pdf/hu/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

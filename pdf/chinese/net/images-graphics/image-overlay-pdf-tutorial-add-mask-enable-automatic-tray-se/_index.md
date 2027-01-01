@@ -264,6 +264,6 @@ A: 可以，将 `pdfDocument.PickTrayByPdfSize = false;`，然后在对应页面
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。
 
-- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像水印：完整指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像页眉：分步指南](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [如何使用 Aspose.PDF .NET 在 C# 中为 PDF 添加图像页脚](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像水印：完整指南](/pdf/zh/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像页眉：分步指南](/pdf/zh/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [如何使用 Aspose.PDF .NET 在 C# 中为 PDF 添加图像页脚](/pdf/zh/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

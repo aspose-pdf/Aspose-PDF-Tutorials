@@ -264,6 +264,6 @@ Om du fann den här guiden hjälpsam, dela den, lämna en kommentar, eller utfor
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man lägger till sidstämplar i PDF‑filer med Aspose.PDF för .NET: En komplett guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Hur man lägger till sidnummerstämplar i PDF‑filer med Aspose.PDF för .NET | Vattenstämplar & bakgrunder](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Hur man lägger till och anpassar sidnummer i PDF‑filer med Aspose.PDF för .NET | Guide för dokumentmanipulation](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Hur man lägger till sidstämplar i PDF‑filer med Aspose.PDF för .NET: En komplett guide](/pdf/sv/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Hur man lägger till sidnummerstämplar i PDF‑filer med Aspose.PDF för .NET | Vattenstämplar & bakgrunder](/pdf/sv/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Hur man lägger till och anpassar sidnummer i PDF‑filer med Aspose.PDF för .NET | Guide för dokumentmanipulation](/pdf/sv/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

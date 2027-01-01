@@ -234,6 +234,6 @@ namespace AsposeSpanDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.PDF for .NET でタグ付き PDF を作成する方法：アクセシビリティを強化](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-- [Aspose.PDF for .NET でタグ付き PDF を作成・管理する方法：アクセシビリティと SEO を向上](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET でアクセシビリティ用タグ付き PDF を作成・検証する方法](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
+- [Aspose.PDF for .NET でタグ付き PDF を作成する方法：アクセシビリティを強化](/pdf/ja/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Aspose.PDF for .NET でタグ付き PDF を作成・管理する方法：アクセシビリティと SEO を向上](/pdf/ja/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET でアクセシビリティ用タグ付き PDF を作成・検証する方法](/pdf/ja/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)

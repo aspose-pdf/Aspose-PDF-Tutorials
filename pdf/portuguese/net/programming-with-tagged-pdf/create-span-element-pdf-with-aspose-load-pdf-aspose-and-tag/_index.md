@@ -235,6 +235,6 @@ Tem alguma variação que está tentando? Compartilhe nos comentários e feliz c
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Criar PDFs Marcados com Aspose.PDF para .NET&#58; Aprimore a Acessibilidade](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-- [Criar e Gerenciar PDFs Marcados com Aspose.PDF para .NET&#58; Aprimore a Acessibilidade e SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Criar & Validar PDFs Marcados para Acessibilidade com Aspose.PDF para .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
+- [Como Criar PDFs Marcados com Aspose.PDF para .NET&#58; Aprimore a Acessibilidade](/pdf/pt/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Criar e Gerenciar PDFs Marcados com Aspose.PDF para .NET&#58; Aprimore a Acessibilidade e SEO](/pdf/pt/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Criar & Validar PDFs Marcados para Acessibilidade com Aspose.PDF para .NET](/pdf/pt/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)

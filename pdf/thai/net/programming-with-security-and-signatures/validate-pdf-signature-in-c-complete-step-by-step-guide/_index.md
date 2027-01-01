@@ -222,5 +222,5 @@ Sig1: Valid ✅
 
 ## Related Tutorials
 
-- [ตรวจสอบลายเซ็น PDF ใน C# – คู่มือเต็มสำหรับการตรวจสอบลายเซ็นดิจิทัล PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [ตรวจสอบลายเซ็น PDF ใน C# – คู่มือเต็มสำหรับการตรวจสอบลายเซ็นดิจิทัล PDF](/pdf/th/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net ตรวจสอบลายเซ็นดิจิทัล](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

@@ -202,6 +202,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية التحقق من التوقيع في PDF باستخدام C# – دليل Aspose الكامل](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [كيفية استخراج معلومات توقيع PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [التحقق من صحة التوقيع الرقمي PDF في C# – دليل Aspose-Pdf الكامل](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [كيفية التحقق من التوقيع في PDF باستخدام C# – دليل Aspose الكامل](/pdf/ar/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [كيفية استخراج معلومات توقيع PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/ar/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [التحقق من صحة التوقيع الرقمي PDF في C# – دليل Aspose-Pdf الكامل](/pdf/ar/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

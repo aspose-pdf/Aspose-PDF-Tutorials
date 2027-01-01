@@ -256,6 +256,6 @@ Jika ringkasan terlihat tidak lengkap:
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Learn How to Generate PDF Documents with Aspose.PDF for .NET](/pdf/english/net/document-creation/)
-- [How to Create Tagged PDFs with Aspose.PDF for .NET – Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/id/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Learn How to Generate PDF Documents with Aspose.PDF for .NET](/pdf/id/net/document-creation/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET – Enhance Accessibility](/pdf/id/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

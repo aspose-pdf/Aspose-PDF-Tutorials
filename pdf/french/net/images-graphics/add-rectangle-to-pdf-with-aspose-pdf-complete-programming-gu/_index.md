@@ -242,6 +242,6 @@ Testez ces idées, ajustez les coordonnées du rectangle, ou remplacez la bordur
 
 ## Tutoriels associés
 
-- [Comment ajouter un objet ligne dans un PDF avec Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-- [Comment ajouter des tampons de page dans les PDF avec Aspose.PDF pour .NET : guide complet](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Comment ajouter un pied de page tampon texte dans les PDF avec Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [Comment ajouter un objet ligne dans un PDF avec Aspose.PDF pour .NET : guide étape par étape](/pdf/fr/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Comment ajouter des tampons de page dans les PDF avec Aspose.PDF pour .NET : guide complet](/pdf/fr/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Comment ajouter un pied de page tampon texte dans les PDF avec Aspose.PDF pour .NET : guide étape par étape](/pdf/fr/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

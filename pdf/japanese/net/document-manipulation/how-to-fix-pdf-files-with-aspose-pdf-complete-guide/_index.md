@@ -202,6 +202,6 @@ IsPdfValid(outputPath);
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [PDFファイルの修復方法 – Aspose.Pdf を使用した完全な C# ガイド](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [Aspose.PDF for .NET を使用した PDF ファイルの結合方法：ストリーム連結と論理構造の保持](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [Aspose.PDF for .NET を使用した PDF ファイルの追加方法：包括的ガイド](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [PDFファイルの修復方法 – Aspose.Pdf を使用した完全な C# ガイド](/pdf/ja/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [Aspose.PDF for .NET を使用した PDF ファイルの結合方法：ストリーム連結と論理構造の保持](/pdf/ja/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [Aspose.PDF for .NET を使用した PDF ファイルの追加方法：包括的ガイド](/pdf/ja/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

@@ -247,6 +247,6 @@ Ahora tienes un patrón sólido, de extremo a extremo, para **convert pdf to 2.0
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir PDF a XML usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Cómo convertir páginas PDF a imágenes usando Aspose.PDF para .NET (Guía paso a paso)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [Cómo convertir PDF a TIFF usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [Cómo convertir PDF a XML usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Cómo convertir páginas PDF a imágenes usando Aspose.PDF para .NET (Guía paso a paso)](/pdf/es/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Cómo convertir PDF a TIFF usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

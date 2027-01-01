@@ -250,6 +250,6 @@ using (var pdfDocument = new Document(inputPath))
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Προσθέσετε Στίγμα Κειμένου σε PDF Χρησιμοποιώντας Aspose.PDF .NET&#58; Ολοκληρωμένος Οδηγός](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Πώς να Προσθέσετε Στίγματα Σελίδας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET&#58; Πλήρης Οδηγός](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Πώς να Προσθέσετε Αντικείμενο Γραμμής σε PDF Χρησιμοποιώντας Aspose.PDF για .NET&#58; Οδηγός Βήμα‑Βήμα](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Πώς να Προσθέσετε Στίγμα Κειμένου σε PDF Χρησιμοποιώντας Aspose.PDF .NET&#58; Ολοκληρωμένος Οδηγός](/pdf/el/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Πώς να Προσθέσετε Στίγματα Σελίδας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET&#58; Πλήρης Οδηγός](/pdf/el/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Πώς να Προσθέσετε Αντικείμενο Γραμμής σε PDF Χρησιμοποιώντας Aspose.PDF για .NET&#58; Οδηγός Βήμα‑Βήμα](/pdf/el/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

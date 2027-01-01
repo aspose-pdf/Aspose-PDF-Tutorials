@@ -266,5 +266,5 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโครงการของคุณเอง
 
-- [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [How to create OpenAI client and generate a PDF summary in C#](/pdf/th/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/th/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

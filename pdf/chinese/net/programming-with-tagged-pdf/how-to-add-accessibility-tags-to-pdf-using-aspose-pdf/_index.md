@@ -252,6 +252,6 @@ namespace PdfTagger
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [使用 Aspose.PDF for .NET 创建带标签的 PDF：提升可访问性和文档结构的完整指南](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [使用 Aspose.PDF for .NET 创建和管理带标签的 PDF：提升可访问性和 SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET：通过标签提升 PDF 可访问性](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [使用 Aspose.PDF for .NET 创建带标签的 PDF：提升可访问性和文档结构的完整指南](/pdf/zh/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [使用 Aspose.PDF for .NET 创建和管理带标签的 PDF：提升可访问性和 SEO](/pdf/zh/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET：通过标签提升 PDF 可访问性](/pdf/zh/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

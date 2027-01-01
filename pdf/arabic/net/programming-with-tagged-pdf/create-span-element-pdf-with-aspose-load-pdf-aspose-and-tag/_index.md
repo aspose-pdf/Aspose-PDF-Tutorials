@@ -218,6 +218,6 @@ namespace AsposeSpanDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء ملفات PDF ذات علامات مع Aspose.PDF لـ .NET&#58; تحسين إمكانية الوصول](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-- [إنشاء وإدارة ملفات PDF ذات علامات مع Aspose.PDF لـ .NET&#58; تحسين إمكانية الوصول وتحسين محركات البحث](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [إنشاء والتحقق من ملفات PDF ذات علامات لإمكانية الوصول مع Aspose.PDF لـ .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
+- [كيفية إنشاء ملفات PDF ذات علامات مع Aspose.PDF لـ .NET&#58; تحسين إمكانية الوصول](/pdf/ar/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [إنشاء وإدارة ملفات PDF ذات علامات مع Aspose.PDF لـ .NET&#58; تحسين إمكانية الوصول وتحسين محركات البحث](/pdf/ar/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [إنشاء والتحقق من ملفات PDF ذات علامات لإمكانية الوصول مع Aspose.PDF لـ .NET](/pdf/ar/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)

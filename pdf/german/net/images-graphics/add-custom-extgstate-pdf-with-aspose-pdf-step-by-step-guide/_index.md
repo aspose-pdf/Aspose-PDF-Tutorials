@@ -289,5 +289,5 @@ Fühlen Sie sich frei, mit den Werten zu experimentieren, den Grafik‑Zustand u
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Seitenstempel zu PDFs mit Aspose.PDF für Java hinzufügt (2023 Leitfaden)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
-- [Wie man einen Textstempel zu PDF mit Aspose.PDF für Java hinzufügt: Ein umfassender Leitfaden](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
+- [Wie man einen Seitenstempel zu PDFs mit Aspose.PDF für Java hinzufügt (2023 Leitfaden)](/pdf/de/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
+- [Wie man einen Textstempel zu PDF mit Aspose.PDF für Java hinzufügt: Ein umfassender Leitfaden](/pdf/de/java/document-manipulation/aspose-pdf-java-add-text-stamp/)

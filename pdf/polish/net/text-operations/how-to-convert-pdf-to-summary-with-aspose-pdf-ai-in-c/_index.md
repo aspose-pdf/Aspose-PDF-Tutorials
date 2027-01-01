@@ -189,6 +189,6 @@ Ten tutorial pokazał, jak **convert PDF to summary** przy użyciu Aspose.Pdf.AI
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak przekonwertować pliki MHT na PDF przy użyciu Aspose.PDF dla .NET - Przewodnik krok po kroku](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
-- [Jak przekonwertować pliki CGM na PDF przy użyciu Aspose.PDF dla .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
-- [Jak przekonwertować pliki CGM na PDF przy użyciu Aspose.PDF dla .NET: Poradnik dewelopera](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
+- [Jak przekonwertować pliki MHT na PDF przy użyciu Aspose.PDF dla .NET - Przewodnik krok po kroku](/pdf/pl/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
+- [Jak przekonwertować pliki CGM na PDF przy użyciu Aspose.PDF dla .NET](/pdf/pl/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
+- [Jak przekonwertować pliki CGM na PDF przy użyciu Aspose.PDF dla .NET: Poradnik dewelopera](/pdf/pl/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)

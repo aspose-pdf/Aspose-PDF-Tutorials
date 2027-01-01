@@ -212,6 +212,6 @@ Tento **pdfx4 conversion tutorial** vám ukázal, jak **set pdf standard** na PD
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod PDF/A na standardní PDF pomocí Aspose.PDF .NET : Komplexní průvodce](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
-- [Jak nastavit datum expirace PDF pomocí Aspose.PDF pro .NET (C# tutoriál)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
-- [Komplexní průvodce: Převod PDF na TIFF pomocí Aspose.PDF .NET pro bezproblémovou konverzi dokumentů](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
+- [Převod PDF/A na standardní PDF pomocí Aspose.PDF .NET : Komplexní průvodce](/pdf/cs/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
+- [Jak nastavit datum expirace PDF pomocí Aspose.PDF pro .NET (C# tutoriál)](/pdf/cs/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
+- [Komplexní průvodce: Převod PDF na TIFF pomocí Aspose.PDF .NET pro bezproblémovou konverzi dokumentů](/pdf/cs/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)

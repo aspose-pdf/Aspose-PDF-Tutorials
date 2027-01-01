@@ -263,6 +263,6 @@ Farklı sıcaklık değerleri, prompt mühendisliği ve özel post‑processing 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsar. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece ek API özelliklerini ustalaşabilir ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.PDF .NET ile PDF Sayfa Özelliklerini Çıkarma: Adım Adım Kılavuz](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [Aspose.PDF for .NET ile PDF'lerden Görüntü Çıkarma: Adım Adım Kılavuz](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [Aspose.PDF for .NET ile PDF'lerden Hipermetin Bağlantılarını Çıkarma: Adım Adım Kılavuz](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET ile PDF Sayfa Özelliklerini Çıkarma: Adım Adım Kılavuz](/pdf/tr/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [Aspose.PDF for .NET ile PDF'lerden Görüntü Çıkarma: Adım Adım Kılavuz](/pdf/tr/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [Aspose.PDF for .NET ile PDF'lerden Hipermetin Bağlantılarını Çıkarma: Adım Adım Kılavuz](/pdf/tr/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

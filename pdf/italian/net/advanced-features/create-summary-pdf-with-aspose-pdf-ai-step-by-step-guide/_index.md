@@ -267,5 +267,5 @@ Queste estensioni ti consentono di costruire pipeline di intelligenza documental
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un client OpenAI e generare un riepilogo PDF in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Come convertire PDF in riepilogo con Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Come creare un client OpenAI e generare un riepilogo PDF in C#](/pdf/it/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Come convertire PDF in riepilogo con Aspose.Pdf.AI in C#](/pdf/it/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

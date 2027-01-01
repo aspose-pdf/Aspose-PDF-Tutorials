@@ -222,5 +222,5 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET \| Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET \| Document Manipulation Guide](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET \| Document Manipulation Guide](/pdf/el/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET \| Document Manipulation Guide](/pdf/el/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)

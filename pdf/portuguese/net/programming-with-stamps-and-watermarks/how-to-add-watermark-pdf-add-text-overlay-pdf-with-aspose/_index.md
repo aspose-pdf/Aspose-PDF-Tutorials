@@ -278,6 +278,6 @@ Em seguida, adicione `customStamp` às páginas desejadas da mesma forma que ant
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Adicionar e Alinhar Selos de Texto em PDFs Usando Aspose.PDF para .NET | Marcas d'Água & Fundos](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Como Adicionar uma Marca d'Água de Imagem Rotativa em PDFs Usando Aspose.PDF para .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
-- [Como Adicionar um Selo de Texto a PDF Usando Aspose.PDF .NET: Guia Abrangente](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Como Adicionar e Alinhar Selos de Texto em PDFs Usando Aspose.PDF para .NET | Marcas d'Água & Fundos](/pdf/pt/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Como Adicionar uma Marca d'Água de Imagem Rotativa em PDFs Usando Aspose.PDF para .NET](/pdf/pt/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
+- [Como Adicionar um Selo de Texto a PDF Usando Aspose.PDF .NET: Guia Abrangente](/pdf/pt/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

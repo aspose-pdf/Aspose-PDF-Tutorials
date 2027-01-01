@@ -264,6 +264,6 @@ Bereksperimenlah dengan nilai temperatur yang berbeda, rekayasa prompt, dan pasc
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengekstrak Properti Halaman PDF Menggunakan Aspose.PDF .NET: Panduan Langkah-demi-Langkah](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [Cara Mengekstrak Gambar dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah-demi-Langkah](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [Cara Mengekstrak Tautan Hiper dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah-demi-Langkah](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [Cara Mengekstrak Properti Halaman PDF Menggunakan Aspose.PDF .NET: Panduan Langkah-demi-Langkah](/pdf/id/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [Cara Mengekstrak Gambar dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah-demi-Langkah](/pdf/id/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [Cara Mengekstrak Tautan Hiper dari PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah-demi-Langkah](/pdf/id/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

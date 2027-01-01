@@ -242,6 +242,6 @@ Console.WriteLine($"Signature OK: {signatureOk}, Border intact: {borderIntact}")
 
 ## Связанные руководства
 
-- [Как добавить объект линии в PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-- [Как добавить штампы страниц в PDF с помощью Aspose.PDF for .NET: полное руководство](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Как добавить текстовый штамп‑нижний колонтитул в PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [Как добавить объект линии в PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/ru/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Как добавить штампы страниц в PDF с помощью Aspose.PDF for .NET: полное руководство](/pdf/ru/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Как добавить текстовый штамп‑нижний колонтитул в PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/ru/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

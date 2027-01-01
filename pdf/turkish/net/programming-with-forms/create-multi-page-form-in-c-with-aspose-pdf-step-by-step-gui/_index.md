@@ -220,4 +220,4 @@ Paylaşmak istediğiniz bir farklılık var mı? Aşağıya bir yorum bırakın,
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.PDF for .NET Kullanarak PDF Form Alanlarını Ekleme ve Çıkarma: Kapsamlı Rehber](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF Form Alanlarını Ekleme ve Çıkarma: Kapsamlı Rehber](/pdf/tr/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)

@@ -274,6 +274,6 @@ namespace HeicToPdfDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่นในโปรเจกต์ของคุณ
 
-- [วิธีเพิ่มหัวรูปภาพใน PDF ด้วย Aspose.PDF for .NET&#58; คู่มือขั้นตอนเต็ม](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [วิธีเพิ่มตรารูปภาพลงใน PDF ด้วย Aspose.PDF for .NET&#58; คู่มือขั้นตอนเต็ม](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [เพิ่มตรารูปภาพลงในส่วนท้ายของ PDF ด้วย Aspose.PDF .NET&#58; คู่มือขั้นตอนเต็ม](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [วิธีเพิ่มหัวรูปภาพใน PDF ด้วย Aspose.PDF for .NET&#58; คู่มือขั้นตอนเต็ม](/pdf/th/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [วิธีเพิ่มตรารูปภาพลงใน PDF ด้วย Aspose.PDF for .NET&#58; คู่มือขั้นตอนเต็ม](/pdf/th/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [เพิ่มตรารูปภาพลงในส่วนท้ายของ PDF ด้วย Aspose.PDF .NET&#58; คู่มือขั้นตอนเต็ม](/pdf/th/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

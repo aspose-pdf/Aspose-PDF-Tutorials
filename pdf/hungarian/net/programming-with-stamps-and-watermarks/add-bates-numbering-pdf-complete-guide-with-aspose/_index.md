@@ -231,6 +231,6 @@ Most minden oldal `2023-CASE-00123`, `2023-CASE-00124`, stb. szöveget fog tarta
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan adjunk hozzá és testre szabjuk az oldalszámokat PDF‑ekben az Aspose.PDF for .NET használatával | Dokumentummanipulációs útmutató](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Hogyan adjunk hozzá oldalszám pecséteket PDF‑ekben az Aspose.PDF for .NET használatával | Vízjelek és háttér](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Oldalszámok hozzáadása PDF‑ekhez FloatingBox használatával](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [Hogyan adjunk hozzá és testre szabjuk az oldalszámokat PDF‑ekben az Aspose.PDF for .NET használatával | Dokumentummanipulációs útmutató](/pdf/hu/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Hogyan adjunk hozzá oldalszám pecséteket PDF‑ekben az Aspose.PDF for .NET használatával | Vízjelek és háttér](/pdf/hu/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Oldalszámok hozzáadása PDF‑ekhez FloatingBox használatával](/pdf/hu/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

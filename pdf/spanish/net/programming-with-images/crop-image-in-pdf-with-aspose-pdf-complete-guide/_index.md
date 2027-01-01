@@ -250,6 +250,6 @@ Ahora puedes incrustar imágenes recortadas con precisión en cualquier PDF que 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo establecer el tamaño de la imagen en un PDF usando Aspose.PDF para .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Cómo añadir una marca de imagen a un PDF usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Cómo extraer información de imágenes de PDFs usando Aspose.PDF para .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Cómo establecer el tamaño de la imagen en un PDF usando Aspose.PDF para .NET](/pdf/es/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Cómo añadir una marca de imagen a un PDF usando Aspose.PDF para .NET: Guía completa](/pdf/es/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Cómo extraer información de imágenes de PDFs usando Aspose.PDF para .NET](/pdf/es/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

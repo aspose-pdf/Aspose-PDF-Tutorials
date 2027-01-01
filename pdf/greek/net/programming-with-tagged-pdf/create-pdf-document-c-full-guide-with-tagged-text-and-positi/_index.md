@@ -178,5 +178,5 @@ using (var doc = new Document())
 
 ## Σχετικά Tutorials
 
-- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
+- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/el/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Create Tagged PDFs with Aspose.PDF for .NET&#58; A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/el/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)

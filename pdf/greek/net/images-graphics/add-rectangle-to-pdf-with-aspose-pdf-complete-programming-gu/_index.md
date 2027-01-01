@@ -242,6 +242,6 @@ Console.WriteLine($"Signature OK: {signatureOk}, Border intact: {borderIntact}")
 
 ## Σχετικές Εκπαιδεύσεις
 
-- [Πώς να Προσθέσετε ένα Αντικείμενο Γραμμής σε PDF Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-- [Πώς να Προσθέσετε Σφραγίδες Σελίδας σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Πλήρης Οδηγός](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Πώς να Προσθέσετε Υποσέλιδο Σφραγίδας Κειμένου σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [Πώς να Προσθέσετε ένα Αντικείμενο Γραμμής σε PDF Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Πώς να Προσθέσετε Σφραγίδες Σελίδας σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Πλήρης Οδηγός](/pdf/el/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Πώς να Προσθέσετε Υποσέλιδο Σφραγίδας Κειμένου σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

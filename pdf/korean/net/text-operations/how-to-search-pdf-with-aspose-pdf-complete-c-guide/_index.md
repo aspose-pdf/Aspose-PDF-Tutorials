@@ -257,6 +257,6 @@ Aspose.Pdf는 논리적인 텍스트 순서를 읽으며 기본적으로 숨겨�
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [How to Extract Text from Specific Regions in PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [How to Extract PDF Metadata Using Aspose.PDF for .NET (C# Tutorial)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [How to Extract Text from Specific Regions in PDFs Using Aspose.PDF for .NET](/pdf/ko/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET](/pdf/ko/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [How to Extract PDF Metadata Using Aspose.PDF for .NET (C# Tutorial)](/pdf/ko/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

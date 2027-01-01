@@ -238,5 +238,5 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء جداول مخصصة في PDFs باستخدام Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [كيفية إنشاء جداول مخصصة في PDFs باستخدام Aspose.PDF .NET](/pdf/ar/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [إنشاء طوابع PDF مخصصة Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

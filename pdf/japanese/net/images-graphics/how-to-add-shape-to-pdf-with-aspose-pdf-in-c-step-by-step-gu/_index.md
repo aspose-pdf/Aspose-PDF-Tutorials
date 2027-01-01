@@ -253,6 +253,6 @@ Aspose.PDF を使用した C# での **PDF に形状を追加する方法** を�
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探るのに役立ちます。
 
-- [Aspose.PDF で PDF ドキュメントを作成 – ページ追加、形状追加、保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Aspose.PDF for .NET を使用して PDF にページ番号を追加・カスタマイズする方法 | ドキュメント操作ガイド](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Aspose.PDF for .NET を使用して PDF にハイパーリンクを追加する方法：包括的ガイド](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
+- [Aspose.PDF で PDF ドキュメントを作成 – ページ追加、形状追加、保存](/pdf/ja/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Aspose.PDF for .NET を使用して PDF にページ番号を追加・カスタマイズする方法 | ドキュメント操作ガイド](/pdf/ja/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Aspose.PDF for .NET を使用して PDF にハイパーリンクを追加する方法：包括的ガイド](/pdf/ja/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)

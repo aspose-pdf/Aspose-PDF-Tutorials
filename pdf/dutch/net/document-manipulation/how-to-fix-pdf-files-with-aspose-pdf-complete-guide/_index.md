@@ -270,6 +270,6 @@ namespace PdfRepairFullDemo
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to Repair PDF Files – Complete C# Guide with Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [How to Merge PDF Files Using Aspose.PDF for .NET&#58; Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [How to Append PDF Files Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [How to Repair PDF Files – Complete C# Guide with Aspose.Pdf](/pdf/nl/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [How to Merge PDF Files Using Aspose.PDF for .NET&#58; Stream Concatenation and Logical Structure Preservation](/pdf/nl/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [How to Append PDF Files Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/nl/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

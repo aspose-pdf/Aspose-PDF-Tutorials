@@ -237,6 +237,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تنفيذ التوقيعات الرقمية في .NET باستخدام Aspose.PDF: دليل شامل](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
-- [إتقان Aspose.PDF .NET: كيفية التحقق من التوقيعات الرقمية في ملفات PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [كيفية إزالة التوقيعات الرقمية من PDF باستخدام Aspose.PDF .NET | دليل كامل](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [كيفية تنفيذ التوقيعات الرقمية في .NET باستخدام Aspose.PDF: دليل شامل](/pdf/ar/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
+- [إتقان Aspose.PDF .NET: كيفية التحقق من التوقيعات الرقمية في ملفات PDF](/pdf/ar/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [كيفية إزالة التوقيعات الرقمية من PDF باستخدام Aspose.PDF .NET | دليل كامل](/pdf/ar/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

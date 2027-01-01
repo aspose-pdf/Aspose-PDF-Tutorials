@@ -238,6 +238,6 @@ Kodları kendi iş akışınıza göre uyarlamaktan ve gerekirse diğer PDF küt
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.PDF ile .NET'te Dijital İmzaları Nasıl Uygularsınız: Kapsamlı Rehber](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
-- [Aspose.PDF .NET'de Ustalık: PDF Dosyalarında Dijital İmzaları Nasıl Doğrularsınız](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Aspose.PDF .NET Kullanarak PDF Dijital İmzalarını Nasıl Kaldırırsınız | Tam Rehber](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [Aspose.PDF ile .NET'te Dijital İmzaları Nasıl Uygularsınız: Kapsamlı Rehber](/pdf/tr/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
+- [Aspose.PDF .NET'de Ustalık: PDF Dosyalarında Dijital İmzaları Nasıl Doğrularsınız](/pdf/tr/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Aspose.PDF .NET Kullanarak PDF Dijital İmzalarını Nasıl Kaldırırsınız | Tam Rehber](/pdf/tr/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

@@ -233,6 +233,6 @@ Chaque page affichera alors `2023-CASE-00123`, `2023-CASE-00124`, etc. Cela mont
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment ajouter et personnaliser les numéros de page dans les PDF avec Aspose.PDF pour .NET | Guide de manipulation de documents](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Comment ajouter des tampons de numéro de page dans les PDF avec Aspose.PDF pour .NET | Filigranes & arrière‑plans](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET : Ajouter des numéros de page aux PDF en utilisant FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [Comment ajouter et personnaliser les numéros de page dans les PDF avec Aspose.PDF pour .NET | Guide de manipulation de documents](/pdf/fr/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Comment ajouter des tampons de numéro de page dans les PDF avec Aspose.PDF pour .NET | Filigranes & arrière‑plans](/pdf/fr/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET : Ajouter des numéros de page aux PDF en utilisant FloatingBox](/pdf/fr/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

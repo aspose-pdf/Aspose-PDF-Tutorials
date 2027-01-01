@@ -208,6 +208,6 @@ class TaggedPdfEditor
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создавать помеченные PDF с изображениями в .NET с помощью Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [Как создавать помеченные PDF с Aspose.PDF для .NET: продвинутый гид](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Как создавать помеченные PDF с Aspose.PDF для .NET: улучшение доступности](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Как создавать помеченные PDF с изображениями в .NET с помощью Aspose.PDF](/pdf/ru/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [Как создавать помеченные PDF с Aspose.PDF для .NET: продвинутый гид](/pdf/ru/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Как создавать помеченные PDF с Aspose.PDF для .NET: улучшение доступности](/pdf/ru/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

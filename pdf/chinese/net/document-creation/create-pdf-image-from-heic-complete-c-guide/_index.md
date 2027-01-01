@@ -276,6 +276,6 @@ namespace HeicToPdfDemo
 
 以下教程涵盖与本指南技术密切相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像页眉&#58; 步骤指南](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像水印&#58; 步骤指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [使用 Aspose.PDF .NET 为 PDF 页脚添加图像水印&#58; 步骤指南](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像页眉&#58; 步骤指南](/pdf/zh/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像水印&#58; 步骤指南](/pdf/zh/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [使用 Aspose.PDF .NET 为 PDF 页脚添加图像水印&#58; 步骤指南](/pdf/zh/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

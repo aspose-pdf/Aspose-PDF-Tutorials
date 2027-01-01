@@ -220,5 +220,5 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إضافة وتخصيص أرقام الصفحات في PDFs باستخدام Aspose.PDF لـ .NET \| دليل معالجة المستندات](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [كيفية تحويل حجم صفحة PDF إلى A4 باستخدام Aspose.PDF .NET \| دليل معالجة المستندات](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [كيفية إضافة وتخصيص أرقام الصفحات في PDFs باستخدام Aspose.PDF لـ .NET \| دليل معالجة المستندات](/pdf/ar/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [كيفية تحويل حجم صفحة PDF إلى A4 باستخدام Aspose.PDF .NET \| دليل معالجة المستندات](/pdf/ar/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)

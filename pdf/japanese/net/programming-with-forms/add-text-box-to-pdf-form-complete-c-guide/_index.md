@@ -258,6 +258,6 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれ、追加のAPI機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF for .NET を使用したPDFへのテキストボックスフィールドの追加方法：ステップバイステップガイド](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Aspose.PDF for .NET を使用したPDFフォームフィールドの追加と抽出方法：包括的ガイド](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-- [Aspose.PDF for .NET (Forms & Annotations) を使用したPDFテキストへのツールチップ追加方法](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
+- [Aspose.PDF for .NET を使用したPDFへのテキストボックスフィールドの追加方法：ステップバイステップガイド](/pdf/ja/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Aspose.PDF for .NET を使用したPDFフォームフィールドの追加と抽出方法：包括的ガイド](/pdf/ja/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Aspose.PDF for .NET (Forms & Annotations) を使用したPDFテキストへのツールチップ追加方法](/pdf/ja/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)

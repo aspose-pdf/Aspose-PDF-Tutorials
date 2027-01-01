@@ -247,5 +247,5 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 以下教程与本指南紧密相关，进一步扩展了本篇所示技术。每篇资源都包含完整的可运行代码示例以及逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.PDF for .NET 在 PDF 中创建虚线 – 步骤指南](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [使用 Aspose.PDF for .NET 在 PDF 中创建并填充矩形 – 步骤指南](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [使用 Aspose.PDF for .NET 在 PDF 中创建虚线 – 步骤指南](/pdf/zh/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [使用 Aspose.PDF for .NET 在 PDF 中创建并填充矩形 – 步骤指南](/pdf/zh/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

@@ -171,6 +171,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в собственных проектах.
 
-- [Создать PDF‑документ с Aspose.PDF – добавить страницу, форму и сохранить](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Как создать PDF в C# – добавить страницу, нарисовать прямоугольник и сохранить](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Как добавить пустую страницу в конец PDF с помощью Aspose.PDF for .NET | Пошаговое руководство](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Создать PDF‑документ с Aspose.PDF – добавить страницу, форму и сохранить](/pdf/ru/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Как создать PDF в C# – добавить страницу, нарисовать прямоугольник и сохранить](/pdf/ru/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Как добавить пустую страницу в конец PDF с помощью Aspose.PDF for .NET | Пошаговое руководство](/pdf/ru/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

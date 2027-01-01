@@ -248,6 +248,6 @@ Open `output.pdf` in een willekeurige viewer (Adobe Reader, Foxit, enz.). Elke v
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een tekststempel aan PDF toe te voegen met Aspose.PDF .NET: Uitgebreide gids](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Hoe paginastempels toe te voegen aan PDF's met Aspose.PDF voor .NET: Een complete gids](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Hoe een lijnobject toe te voegen aan PDF met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Hoe een tekststempel aan PDF toe te voegen met Aspose.PDF .NET: Uitgebreide gids](/pdf/nl/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Hoe paginastempels toe te voegen aan PDF's met Aspose.PDF voor .NET: Een complete gids](/pdf/nl/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Hoe een lijnobject toe te voegen aan PDF met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

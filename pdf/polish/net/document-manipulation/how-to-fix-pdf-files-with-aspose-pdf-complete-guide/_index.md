@@ -202,6 +202,6 @@ Poniżej znajduje się kompletny program, który zawiera wszystkie najlepsze pra
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak naprawić pliki PDF – Kompletny przewodnik C# z Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [Jak scalać pliki PDF przy użyciu Aspose.PDF dla .NET: łączenie strumieni i zachowanie struktury logicznej](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [Jak dołączać pliki PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [Jak naprawić pliki PDF – Kompletny przewodnik C# z Aspose.Pdf](/pdf/pl/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [Jak scalać pliki PDF przy użyciu Aspose.PDF dla .NET: łączenie strumieni i zachowanie struktury logicznej](/pdf/pl/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [Jak dołączać pliki PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/pl/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

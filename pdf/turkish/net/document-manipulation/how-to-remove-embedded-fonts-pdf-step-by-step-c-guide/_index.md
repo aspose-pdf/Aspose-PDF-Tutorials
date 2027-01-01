@@ -224,6 +224,6 @@ Farklı bir kullanım senaryonuz mu var? Belki bazı yazı tiplerini tutup diğe
 
 ## İlgili Öğreticiler
 
-- [Aspose.PDF for .NET&#58; Dosya Boyutunu Azaltma ve Performansı Artırma](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [Aspose.PDF for .NET ile PDF'lerde Yazı Tiplerini Gömme ve Alt Kümeleme - Kapsamlı Rehber](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [Aspose.PDF .NET&#58; PDF'den Tüm Ekleri Kaldırma - Kapsamlı Rehber](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET&#58; Dosya Boyutunu Azaltma ve Performansı Artırma](/pdf/tr/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [Aspose.PDF for .NET ile PDF'lerde Yazı Tiplerini Gömme ve Alt Kümeleme - Kapsamlı Rehber](/pdf/tr/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [Aspose.PDF .NET&#58; PDF'den Tüm Ekleri Kaldırma - Kapsamlı Rehber](/pdf/tr/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

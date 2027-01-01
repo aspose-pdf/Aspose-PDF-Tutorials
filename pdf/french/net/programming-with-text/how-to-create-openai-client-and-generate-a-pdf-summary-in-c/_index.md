@@ -246,5 +246,5 @@ N’hésitez pas à expérimenter avec la température, les paramètres max‑to
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment convertir un PDF en résumé avec Aspose.Pdf.AI en C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [Comment créer un livret PDF avec Aspose.PDF .NET : guide complet](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
+- [Comment convertir un PDF en résumé avec Aspose.Pdf.AI en C#](/pdf/fr/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Comment créer un livret PDF avec Aspose.PDF .NET : guide complet](/pdf/fr/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)

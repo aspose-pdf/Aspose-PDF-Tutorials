@@ -217,6 +217,6 @@ Lycka till med kodningen!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Skapa PDF-dokument med Aspose.PDF – Lägg till sida, form & spara](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Hur man lägger till en tom sida i slutet av en PDF med Aspose.PDF för .NET | Steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Hur man lägger till en textstämpel i PDF med Aspose.PDF .NET&#58; Omfattande guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Skapa PDF-dokument med Aspose.PDF – Lägg till sida, form & spara](/pdf/sv/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Hur man lägger till en tom sida i slutet av en PDF med Aspose.PDF för .NET | Steg‑för‑steg‑guide](/pdf/sv/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Hur man lägger till en textstämpel i PDF med Aspose.PDF .NET&#58; Omfattande guide](/pdf/sv/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

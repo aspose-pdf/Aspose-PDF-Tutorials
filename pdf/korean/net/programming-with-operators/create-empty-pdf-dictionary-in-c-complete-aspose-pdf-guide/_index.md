@@ -248,5 +248,5 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 깊이 있게 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.PDF for .NET을 사용해 PDF에서 점선 만들기: 단계별 가이드](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Aspose.PDF for .NET을 사용해 PDF에 사각형 만들기 및 채우기: 단계별 가이드](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Aspose.PDF for .NET을 사용해 PDF에서 점선 만들기: 단계별 가이드](/pdf/ko/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Aspose.PDF for .NET을 사용해 PDF에 사각형 만들기 및 채우기: 단계별 가이드](/pdf/ko/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

@@ -242,6 +242,6 @@ Aspose.PDF for C# を使用した **PDF の画像トリミング** の全プロ�
 
 ## 次に学ぶべきことは？
 
-- [Aspose.PDF for .NET を使用して PDF の画像サイズを設定する方法](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET を使用して PDF に画像スタンプを追加する方法：包括的ガイド](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET を使用して PDF から画像情報を抽出する方法](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Aspose.PDF for .NET を使用して PDF の画像サイズを設定する方法](/pdf/ja/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET を使用して PDF に画像スタンプを追加する方法：包括的ガイド](/pdf/ja/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET を使用して PDF から画像情報を抽出する方法](/pdf/ja/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

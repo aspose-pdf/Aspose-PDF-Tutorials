@@ -251,6 +251,6 @@ Menjalankan program menghasilkan `tagged_out.pdf`, sebuah PDF yang kini berisi t
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Buat PDF Ber-Tag dengan Aspose.PDF untuk .NET: Panduan Lengkap untuk Meningkatkan Aksesibilitas dan Struktur Dokumen](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Buat dan Kelola PDF Ber-Tag dengan Aspose.PDF untuk .NET: Tingkatkan Aksesibilitas dan SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Meningkatkan Aksesibilitas PDF melalui Penandaan](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [Buat PDF Ber-Tag dengan Aspose.PDF untuk .NET: Panduan Lengkap untuk Meningkatkan Aksesibilitas dan Struktur Dokumen](/pdf/id/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [Buat dan Kelola PDF Ber-Tag dengan Aspose.PDF untuk .NET: Tingkatkan Aksesibilitas dan SEO](/pdf/id/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Meningkatkan Aksesibilitas PDF melalui Penandaan](/pdf/id/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

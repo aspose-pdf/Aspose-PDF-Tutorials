@@ -169,6 +169,6 @@ Farklı sayfa indeksleri, grafik şekilleri ve stil seçenekleriyle denemeler ya
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF ile PDF Belgesi Oluşturma – Sayfa Ekle, Şekil & Kaydet](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [C# ile PDF Oluşturma – Sayfa Ekle, Dikdörtgen Çiz & Kaydet](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Aspose.PDF for .NET Kullanarak PDF'nin Sonuna Boş Sayfa Ekleme | Adım Adım Kılavuz](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Aspose.PDF ile PDF Belgesi Oluşturma – Sayfa Ekle, Şekil & Kaydet](/pdf/tr/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [C# ile PDF Oluşturma – Sayfa Ekle, Dikdörtgen Çiz & Kaydet](/pdf/tr/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Aspose.PDF for .NET Kullanarak PDF'nin Sonuna Boş Sayfa Ekleme | Adım Adım Kılavuz](/pdf/tr/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

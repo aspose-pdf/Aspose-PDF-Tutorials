@@ -253,6 +253,6 @@ A program futtatása létrehozza a `tagged_out.pdf` fájlt, egy PDF-et, amely mo
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Címkézett PDF-ek létrehozása az Aspose.PDF for .NET használatával: Teljes útmutató a hozzáférhetőség és a dokumentumszerkezet javításához](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Címkézett PDF-ek létrehozása és kezelése az Aspose.PDF for .NET használatával: Hozzáférhetőség és SEO javítása](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: PDF hozzáférhetőség javítása címkézésen keresztül](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [Címkézett PDF-ek létrehozása az Aspose.PDF for .NET használatával: Teljes útmutató a hozzáférhetőség és a dokumentumszerkezet javításához](/pdf/hu/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [Címkézett PDF-ek létrehozása és kezelése az Aspose.PDF for .NET használatával: Hozzáférhetőség és SEO javítása](/pdf/hu/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: PDF hozzáférhetőség javítása címkézésen keresztül](/pdf/hu/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

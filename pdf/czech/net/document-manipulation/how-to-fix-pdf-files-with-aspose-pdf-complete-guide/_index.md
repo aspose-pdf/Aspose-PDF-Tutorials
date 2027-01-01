@@ -202,6 +202,6 @@ Níže je kompletní program, který zahrnuje všechny osvědčené postupy, o k
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak opravit PDF soubory – Kompletní C# průvodce s Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [Jak sloučit PDF soubory pomocí Aspose.PDF pro .NET: Spojování streamů a zachování logické struktury](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [Jak připojit PDF soubory pomocí Aspose.PDF pro .NET: Komplexní průvodce](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [Jak opravit PDF soubory – Kompletní C# průvodce s Aspose.Pdf](/pdf/cs/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [Jak sloučit PDF soubory pomocí Aspose.PDF pro .NET: Spojování streamů a zachování logické struktury](/pdf/cs/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [Jak připojit PDF soubory pomocí Aspose.PDF pro .NET: Komplexní průvodce](/pdf/cs/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

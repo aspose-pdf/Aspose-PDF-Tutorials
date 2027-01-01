@@ -213,5 +213,5 @@ Heb je meer vragen over PDF‑conversie, of liep je tegen een randgeval aan dat 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF’s te converteren naar PDF/X‑4 met Aspose.PDF for .NET: Stapsgewijze gids](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Hoe PDF‑pagina’s naar afbeeldingen te converteren met Aspose.PDF for .NET (Stap‑voor‑stap gids)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Hoe PDF’s te converteren naar PDF/X‑4 met Aspose.PDF for .NET: Stapsgewijze gids](/pdf/nl/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Hoe PDF‑pagina’s naar afbeeldingen te converteren met Aspose.PDF for .NET (Stap‑voor‑stap gids)](/pdf/nl/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

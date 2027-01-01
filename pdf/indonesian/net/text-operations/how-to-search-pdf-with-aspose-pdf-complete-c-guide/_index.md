@@ -261,6 +261,6 @@ Punya skenario PDF rumit yang sedang Anda hadapi? Tinggalkan komentar di bawah, 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengekstrak Teks dari Wilayah Spesifik dalam PDF Menggunakan Aspose.PDF untuk .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [Cara Mengekstrak Teks yang Disorot dari PDF Menggunakan Aspose.PDF untuk .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [Cara Mengekstrak Metadata PDF Menggunakan Aspose.PDF untuk .NET (Tutorial C#)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [Cara Mengekstrak Teks dari Wilayah Spesifik dalam PDF Menggunakan Aspose.PDF untuk .NET](/pdf/id/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [Cara Mengekstrak Teks yang Disorot dari PDF Menggunakan Aspose.PDF untuk .NET](/pdf/id/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [Cara Mengekstrak Metadata PDF Menggunakan Aspose.PDF untuk .NET (Tutorial C#)](/pdf/id/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

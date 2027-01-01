@@ -205,6 +205,6 @@ Az alábbi program teljes, másolás‑beillesztés‑kész kód. .NET 6+ és 
 
 ## Kapcsolódó oktatóanyagok
 
-- [Create Interactive PDF Forms with Aspose.PDF Java: A Comprehensive Guide](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
+- [Create Interactive PDF Forms with Aspose.PDF Java: A Comprehensive Guide](/pdf/hu/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Create Custom Pdf Stamps Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Create Custom Tables In Pdfs Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)

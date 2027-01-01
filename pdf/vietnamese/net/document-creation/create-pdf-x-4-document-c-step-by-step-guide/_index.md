@@ -273,5 +273,5 @@ Hãy tự do thử nghiệm với mã, điều chỉnh các giá trị trạng t
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có mã nguồn đầy đủ, ví dụ hoạt động và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo PDF có thẻ với Aspose.PDF cho .NET: Hướng dẫn đầy đủ để nâng cao khả năng truy cập và cấu trúc tài liệu](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Cách chuyển đổi kích thước trang PDF sang A4 bằng Aspose.PDF .NET | Hướng dẫn thao tác tài liệu](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Tạo PDF có thẻ với Aspose.PDF cho .NET: Hướng dẫn đầy đủ để nâng cao khả năng truy cập và cấu trúc tài liệu](/pdf/vi/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [Cách chuyển đổi kích thước trang PDF sang A4 bằng Aspose.PDF .NET | Hướng dẫn thao tác tài liệu](/pdf/vi/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)

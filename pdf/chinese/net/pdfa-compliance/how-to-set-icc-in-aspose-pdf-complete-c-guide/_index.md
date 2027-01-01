@@ -242,6 +242,6 @@ A: 将 `PdfFormat.PDF_X_1A` 替换为 `PdfFormat.PDF_A_1B`（或其他 PDF/A 级
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您在此基础上进一步学习。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何在 .NET 中通过嵌入资源设置 Aspose.PDF 许可证](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
-- [如何使用 Aspose.PDF for .NET 跟踪 PDF 转换进度：分步指南](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-- [如何在 PDF 中使用 Aspose.PDF 设置 XMP 元数据](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
+- [如何在 .NET 中通过嵌入资源设置 Aspose.PDF 许可证](/pdf/zh/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
+- [如何使用 Aspose.PDF for .NET 跟踪 PDF 转换进度：分步指南](/pdf/zh/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [如何在 PDF 中使用 Aspose.PDF 设置 XMP 元数据](/pdf/zh/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)

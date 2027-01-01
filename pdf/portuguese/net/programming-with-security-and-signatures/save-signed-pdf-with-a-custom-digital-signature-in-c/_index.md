@@ -203,6 +203,6 @@ Pronto para proteger seus PDFs? Implemente o código, substitua a lógica placeh
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Verificar Assinatura em PDF usando C# – Guia Completo da Aspose](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [Como Extrair Informações de Assinatura de PDF Usando Aspose.PDF .NET: Um Guia Passo a Passo](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Validar Assinatura Digital PDF em C# – Guia Completo Aspose-Pdf](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [Como Verificar Assinatura em PDF usando C# – Guia Completo da Aspose](/pdf/pt/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [Como Extrair Informações de Assinatura de PDF Usando Aspose.PDF .NET: Um Guia Passo a Passo](/pdf/pt/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Validar Assinatura Digital PDF em C# – Guia Completo Aspose-Pdf](/pdf/pt/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

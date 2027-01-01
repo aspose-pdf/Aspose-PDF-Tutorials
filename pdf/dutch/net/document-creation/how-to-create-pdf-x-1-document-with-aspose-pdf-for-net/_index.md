@@ -193,6 +193,6 @@ Veel programmeerplezier, en geniet van het vertrouwen dat je PDF‑bestanden nu 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF‑bestanden naar PDF/X‑4 converteren met Aspose.PDF voor .NET: Stapsgewijze handleiding](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Hoe PDF naar XML converteren met Aspose.PDF voor .NET: Een stapsgewijze handleiding](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Hoe PDF‑pagina’s naar afbeeldingen converteren met Aspose.PDF voor .NET (stapsgewijze handleiding)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Hoe PDF‑bestanden naar PDF/X‑4 converteren met Aspose.PDF voor .NET: Stapsgewijze handleiding](/pdf/nl/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Hoe PDF naar XML converteren met Aspose.PDF voor .NET: Een stapsgewijze handleiding](/pdf/nl/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Hoe PDF‑pagina’s naar afbeeldingen converteren met Aspose.PDF voor .NET (stapsgewijze handleiding)](/pdf/nl/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

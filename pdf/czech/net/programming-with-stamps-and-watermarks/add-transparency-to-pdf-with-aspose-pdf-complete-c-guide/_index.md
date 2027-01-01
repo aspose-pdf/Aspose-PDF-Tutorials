@@ -248,6 +248,6 @@ Otevřete `output.pdf` v libovolném prohlížeči (Adobe Reader, Foxit atd.). J
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, abyste si osvojili další funkce API a prozkoumali alternativní implementační přístupy ve svých projektech.
 
-- [Jak přidat textový razítko do PDF pomocí Aspose.PDF .NET : Kompletní průvodce](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Jak přidat razítko stránky v PDF pomocí Aspose.PDF pro .NET : Kompletní průvodce](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Jak přidat čáru do PDF pomocí Aspose.PDF pro .NET : Krok‑za‑krokem](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Jak přidat textový razítko do PDF pomocí Aspose.PDF .NET : Kompletní průvodce](/pdf/cs/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Jak přidat razítko stránky v PDF pomocí Aspose.PDF pro .NET : Kompletní průvodce](/pdf/cs/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Jak přidat čáru do PDF pomocí Aspose.PDF pro .NET : Krok‑za‑krokem](/pdf/cs/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

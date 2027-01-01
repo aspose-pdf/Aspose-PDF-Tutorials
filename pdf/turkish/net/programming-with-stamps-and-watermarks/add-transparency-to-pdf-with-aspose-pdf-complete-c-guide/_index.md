@@ -249,6 +249,6 @@ using (var pdfDocument = new Document(inputPath))
 
 Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF .NET Kullanarak PDF'ye Metin Damgası Ekleme&#58; Kapsamlı Rehber](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Damgaları Ekleme&#58; Tam Kılavuz](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Aspose.PDF for .NET Kullanarak PDF'ye Çizgi Nesnesi Ekleme&#58; Adım Adım Kılavuz](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Aspose.PDF .NET Kullanarak PDF'ye Metin Damgası Ekleme&#58; Kapsamlı Rehber](/pdf/tr/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF'lerde Sayfa Damgaları Ekleme&#58; Tam Kılavuz](/pdf/tr/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Aspose.PDF for .NET Kullanarak PDF'ye Çizgi Nesnesi Ekleme&#58; Adım Adım Kılavuz](/pdf/tr/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

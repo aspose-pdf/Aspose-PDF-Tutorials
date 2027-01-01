@@ -260,6 +260,6 @@ Document pdfDocument = new Document("input.pdf");
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Προσθέσετε και να Προσαρμόσετε Αριθμούς Σελίδων σε PDF χρησιμοποιώντας το Aspose.PDF για .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Πώς να Προσθέσετε μια Κενή Σελίδα στο Τέλος ενός PDF χρησιμοποιώντας το Aspose.PDF για .NET | Οδηγός Βήμα‑Βήμα](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Δημιουργία Εγγράφου PDF με Aspose.PDF – Προσθήκη Σελίδας, Σχήματος & Αποθήκευση](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Πώς να Προσθέσετε και να Προσαρμόσετε Αριθμούς Σελίδων σε PDF χρησιμοποιώντας το Aspose.PDF για .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/el/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Πώς να Προσθέσετε μια Κενή Σελίδα στο Τέλος ενός PDF χρησιμοποιώντας το Aspose.PDF για .NET | Οδηγός Βήμα‑Βήμα](/pdf/el/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Δημιουργία Εγγράφου PDF με Aspose.PDF – Προσθήκη Σελίδας, Σχήματος & Αποθήκευση](/pdf/el/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

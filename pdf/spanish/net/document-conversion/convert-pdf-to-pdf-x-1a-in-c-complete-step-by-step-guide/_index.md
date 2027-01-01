@@ -280,6 +280,6 @@ PDF/X‑1A prohíbe la transparencia. La bandera `ConvertErrorAction.Delete` apl
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir el tamaño de página PDF a A4 usando Aspose.PDF .NET | Guía de manipulación de documentos](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [Cómo convertir PDF a XPS usando Aspose.PDF para .NET: Guía del desarrollador](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [Cómo convertir páginas PDF a imágenes usando Aspose.PDF para .NET (Guía paso a paso)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Cómo convertir el tamaño de página PDF a A4 usando Aspose.PDF .NET | Guía de manipulación de documentos](/pdf/es/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Cómo convertir PDF a XPS usando Aspose.PDF para .NET: Guía del desarrollador](/pdf/es/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [Cómo convertir páginas PDF a imágenes usando Aspose.PDF para .NET (Guía paso a paso)](/pdf/es/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

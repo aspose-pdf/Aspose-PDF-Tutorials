@@ -260,6 +260,6 @@ Alla dessa bygger på samma grundkoncept som vi gick igenom, så du är väl fö
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man lägger till TextBox‑fält i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Hur man lägger till och extraherar PDF‑formulärfält med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-- [Hur man lägger till verktygstips i PDF‑text med Aspose.PDF för .NET (Formulär & Annotationer)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
+- [Hur man lägger till TextBox‑fält i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Hur man lägger till och extraherar PDF‑formulärfält med Aspose.PDF för .NET: En omfattande guide](/pdf/sv/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Hur man lägger till verktygstips i PDF‑text med Aspose.PDF för .NET (Formulär & Annotationer)](/pdf/sv/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)

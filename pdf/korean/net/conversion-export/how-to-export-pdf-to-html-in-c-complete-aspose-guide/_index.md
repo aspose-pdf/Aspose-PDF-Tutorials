@@ -281,6 +281,6 @@ A: Yes—Aspose also offers `SvgSaveOptions`. The workflow mirrors the HTML exam
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 확장하거나 대체 구현 방식을 탐색하는 데 도움이 되는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 적용하기 쉽습니다.
 
-- [Convert PDF to HTML Using Aspose.PDF for .NET: Stream Output Guide](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Convert PDF to HTML with Aspose.PDF for .NET: Preserve Fonts in TTF and WOFF Formats](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
-- [Convert HTML to PDF in C# using Aspose.PDF: A Complete Guide](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Convert PDF to HTML Using Aspose.PDF for .NET: Stream Output Guide](/pdf/ko/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Convert PDF to HTML with Aspose.PDF for .NET: Preserve Fonts in TTF and WOFF Formats](/pdf/ko/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
+- [Convert HTML to PDF in C# using Aspose.PDF: A Complete Guide](/pdf/ko/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)

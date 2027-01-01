@@ -254,6 +254,6 @@ class PdfSummarizer
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何在 C# 中创建 PDF – 添加页面、绘制矩形并保存](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [学习如何使用 Aspose.PDF for .NET 生成 PDF 文档](/pdf/english/net/document-creation/)
-- [如何使用 Aspose.PDF for .NET 创建标签 PDF – 提升可访问性](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [如何在 C# 中创建 PDF – 添加页面、绘制矩形并保存](/pdf/zh/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [学习如何使用 Aspose.PDF for .NET 生成 PDF 文档](/pdf/zh/net/document-creation/)
+- [如何使用 Aspose.PDF for .NET 创建标签 PDF – 提升可访问性](/pdf/zh/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

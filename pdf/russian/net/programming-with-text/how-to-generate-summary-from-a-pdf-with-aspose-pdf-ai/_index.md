@@ -236,4 +236,4 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как преобразовать PDF в резюме с помощью Aspose.Pdf.AI на C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Как преобразовать PDF в резюме с помощью Aspose.Pdf.AI на C#](/pdf/ru/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

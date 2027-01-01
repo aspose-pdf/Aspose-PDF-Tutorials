@@ -246,5 +246,5 @@ Känn dig fri att experimentera med temperatur, max‑token‑inställningar och
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar PDF till sammanfattning med Aspose.Pdf.AI i C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [Hur man skapar en PDF‑broschyr med Aspose.PDF .NET: En omfattande guide](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
+- [Hur man konverterar PDF till sammanfattning med Aspose.Pdf.AI i C#](/pdf/sv/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Hur man skapar en PDF‑broschyr med Aspose.PDF .NET: En omfattande guide](/pdf/sv/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)

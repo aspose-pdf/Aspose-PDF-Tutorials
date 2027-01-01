@@ -250,6 +250,6 @@ Vous avez d’autres scénarios en tête ? Laissez un commentaire, et bon coda
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment définir la taille d’une image dans un PDF avec Aspose.PDF pour .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Comment ajouter un tampon d’image à un PDF avec Aspose.PDF pour .NET : guide complet](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Comment extraire les informations d’image des PDF avec Aspose.PDF pour .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Comment définir la taille d’une image dans un PDF avec Aspose.PDF pour .NET](/pdf/fr/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Comment ajouter un tampon d’image à un PDF avec Aspose.PDF pour .NET : guide complet](/pdf/fr/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Comment extraire les informations d’image des PDF avec Aspose.PDF pour .NET](/pdf/fr/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

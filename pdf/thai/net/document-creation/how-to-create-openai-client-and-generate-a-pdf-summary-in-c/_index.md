@@ -255,6 +255,6 @@ class PdfSummarizer
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [วิธีสร้าง PDF ใน C# – เพิ่มหน้า, วาดสี่เหลี่ยม & บันทึก](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [เรียนรู้วิธีสร้างเอกสาร PDF ด้วย Aspose.PDF สำหรับ .NET](/pdf/english/net/document-creation/)
-- [วิธีสร้าง Tagged PDFs ด้วย Aspose.PDF สำหรับ .NET – ปรับปรุงการเข้าถึง](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [วิธีสร้าง PDF ใน C# – เพิ่มหน้า, วาดสี่เหลี่ยม & บันทึก](/pdf/th/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [เรียนรู้วิธีสร้างเอกสาร PDF ด้วย Aspose.PDF สำหรับ .NET](/pdf/th/net/document-creation/)
+- [วิธีสร้าง Tagged PDFs ด้วย Aspose.PDF สำหรับ .NET – ปรับปรุงการเข้าถึง](/pdf/th/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

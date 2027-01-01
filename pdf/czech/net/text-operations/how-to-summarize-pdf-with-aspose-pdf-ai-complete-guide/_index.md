@@ -260,6 +260,6 @@ Experimentujte s různými hodnotami teploty, návrhem promptů a vlastním post
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak extrahovat vlastnosti stránek PDF pomocí Aspose.PDF .NET: krok za krokem](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [Jak extrahovat obrázky z PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [Jak extrahovat hypertextové odkazy z PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [Jak extrahovat vlastnosti stránek PDF pomocí Aspose.PDF .NET: krok za krokem](/pdf/cs/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [Jak extrahovat obrázky z PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/cs/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [Jak extrahovat hypertextové odkazy z PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/cs/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

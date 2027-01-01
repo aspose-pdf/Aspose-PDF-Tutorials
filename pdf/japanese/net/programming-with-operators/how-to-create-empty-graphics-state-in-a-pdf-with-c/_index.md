@@ -234,6 +234,6 @@ PDF ハッキングを楽しんでください。また、**Aspose PDF グラフ
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose.PDF for .NET を使用して PDF に破線を作成する方法：ステップバイステップ ガイド](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Aspose.PDF .NET を使用して PDF からグラフィックスを削除する方法：完全ガイド](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Aspose.PDF for .NET を使用して PDF に矩形を作成・塗りつぶす方法：ステップバイステップ ガイド](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Aspose.PDF for .NET を使用して PDF に破線を作成する方法：ステップバイステップ ガイド](/pdf/ja/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Aspose.PDF .NET を使用して PDF からグラフィックスを削除する方法：完全ガイド](/pdf/ja/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Aspose.PDF for .NET を使用して PDF に矩形を作成・塗りつぶす方法：ステップバイステップ ガイド](/pdf/ja/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

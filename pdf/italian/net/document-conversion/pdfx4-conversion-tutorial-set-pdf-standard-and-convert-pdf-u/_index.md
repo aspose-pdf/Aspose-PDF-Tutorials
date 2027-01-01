@@ -213,6 +213,6 @@ Buon coding, e goditi la sicurezza che deriva da un output conforme a PDF/X‑4!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti PDF/A in PDF standard usando Aspose.PDF .NET : Guida completa](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
-- [Come impostare una data di scadenza sui PDF usando Aspose.PDF per .NET (Tutorial C#)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
-- [Guida completa: Converti PDF in TIFF usando Aspose.PDF .NET per una conversione documenti senza interruzioni](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
+- [Converti PDF/A in PDF standard usando Aspose.PDF .NET : Guida completa](/pdf/it/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
+- [Come impostare una data di scadenza sui PDF usando Aspose.PDF per .NET (Tutorial C#)](/pdf/it/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
+- [Guida completa: Converti PDF in TIFF usando Aspose.PDF .NET per una conversione documenti senza interruzioni](/pdf/it/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)

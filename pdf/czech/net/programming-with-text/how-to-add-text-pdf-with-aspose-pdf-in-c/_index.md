@@ -201,6 +201,6 @@ Jste připraveni objevovat dál? Zkuste přidat obrázky, kreslit tvary nebo vyt
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak přidat textový razítko do PDF pomocí Aspose.PDF .NET: komplexní průvodce](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Jak otočit text v PDF pomocí Aspose.PDF pro .NET: krok za krokem průvodce](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Přidávat, upravovat a extrahovat text pomocí Aspose.PDF pro .NET](/pdf/english/net/programming-with-text/)
+- [Jak přidat textový razítko do PDF pomocí Aspose.PDF .NET: komplexní průvodce](/pdf/cs/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Jak otočit text v PDF pomocí Aspose.PDF pro .NET: krok za krokem průvodce](/pdf/cs/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Přidávat, upravovat a extrahovat text pomocí Aspose.PDF pro .NET](/pdf/cs/net/programming-with-text/)

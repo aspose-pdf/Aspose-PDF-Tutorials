@@ -177,5 +177,5 @@ Feliz codificação!
 
 ## Tutoriais Relacionados
 
-- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Create Tagged PDFs with Aspose.PDF for .NET: A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
+- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/pt/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Create Tagged PDFs with Aspose.PDF for .NET: A Complete Guide to Enhancing Accessibility and Document Structure](/pdf/pt/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)

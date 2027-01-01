@@ -238,6 +238,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
-- [วิธีการทำ Digital Signatures ใน .NET ด้วย Aspose.PDF: คู่มือครบวงจร](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
-- [เชี่ยวชาญ Aspose.PDF .NET: วิธีตรวจสอบ Digital Signatures ในไฟล์ PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [วิธีลบ PDF Digital Signatures ด้วย Aspose.PDF .NET | คู่มือเต็ม](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [วิธีการทำ Digital Signatures ใน .NET ด้วย Aspose.PDF: คู่มือครบวงจร](/pdf/th/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
+- [เชี่ยวชาญ Aspose.PDF .NET: วิธีตรวจสอบ Digital Signatures ในไฟล์ PDF](/pdf/th/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [วิธีลบ PDF Digital Signatures ด้วย Aspose.PDF .NET | คู่มือเต็ม](/pdf/th/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

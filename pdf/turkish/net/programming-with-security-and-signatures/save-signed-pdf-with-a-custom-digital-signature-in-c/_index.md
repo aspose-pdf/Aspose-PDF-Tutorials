@@ -202,6 +202,6 @@ PDF'lerinizi güvence altına almaya hazır mısınız? Kodu uygulayın, yer tut
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [C# kullanarak PDF'de İmzayı Doğrulama – Tam Aspose Kılavuzu](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [Aspose.PDF .NET ile PDF İmza Bilgilerini Çıkarma – Adım Adım Kılavuz](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [C#'ta Dijital İmza PDF'sini Doğrulama – Tam Aspose-Pdf Kılavuzu](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [C# kullanarak PDF'de İmzayı Doğrulama – Tam Aspose Kılavuzu](/pdf/tr/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [Aspose.PDF .NET ile PDF İmza Bilgilerini Çıkarma – Adım Adım Kılavuz](/pdf/tr/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [C#'ta Dijital İmza PDF'sini Doğrulama – Tam Aspose-Pdf Kılavuzu](/pdf/tr/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

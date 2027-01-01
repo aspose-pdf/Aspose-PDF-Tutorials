@@ -237,6 +237,6 @@ Pokud narazíte na jakékoli
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidat vrstvy do PDF souboru](/pdf/english/net/programming-with-document/addlayers/)
-- [Přidat barevné čárové vrstvy do PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [Jak vytvořit vrstvy PDF pomocí Aspose.PDF pro Java – krok za krokem](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Přidat vrstvy do PDF souboru](/pdf/cs/net/programming-with-document/addlayers/)
+- [Přidat barevné čárové vrstvy do PDF pomocí Aspose.PDF pro .NET: Komplexní průvodce](/pdf/cs/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [Jak vytvořit vrstvy PDF pomocí Aspose.PDF pro Java – krok za krokem](/pdf/cs/java/advanced-features/create-pdf-layers-aspose-java/)

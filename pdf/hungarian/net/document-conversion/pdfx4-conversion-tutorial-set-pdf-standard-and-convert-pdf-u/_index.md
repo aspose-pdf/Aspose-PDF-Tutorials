@@ -215,6 +215,6 @@ Boldog kódolást, és élvezd a PDF/X‑4 kompatibilis kimenet nyújtotta bizto
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF/A konvertálása szabványos PDF-re az Aspose.PDF .NET segítségével: Átfogó útmutató](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
-- [Hogyan állíts be lejárati dátumot a PDF-eken az Aspose.PDF for .NET (C#) útmutatóval](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
-- [Átfogó útmutató: PDF konvertálása TIFF-re az Aspose.PDF .NET segítségével a zökkenőmentes dokumentumkonverzióért](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
+- [PDF/A konvertálása szabványos PDF-re az Aspose.PDF .NET segítségével: Átfogó útmutató](/pdf/hu/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
+- [Hogyan állíts be lejárati dátumot a PDF-eken az Aspose.PDF for .NET (C#) útmutatóval](/pdf/hu/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
+- [Átfogó útmutató: PDF konvertálása TIFF-re az Aspose.PDF .NET segítségével a zökkenőmentes dokumentumkonverzióért](/pdf/hu/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)

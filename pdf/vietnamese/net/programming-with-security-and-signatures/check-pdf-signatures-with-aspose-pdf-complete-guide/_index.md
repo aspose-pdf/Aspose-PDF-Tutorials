@@ -239,5 +239,5 @@ Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn không bị gi
 
 ## Các Hướng Dẫn Liên Quan
 
-- [xác thực chữ ký pdf trong C# – Hướng dẫn đầy đủ để xác thực chữ ký số PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Làm chủ Aspose.PDF .NET: Cách xác thực chữ ký số trong tệp PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [xác thực chữ ký pdf trong C# – Hướng dẫn đầy đủ để xác thực chữ ký số PDF](/pdf/vi/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Làm chủ Aspose.PDF .NET: Cách xác thực chữ ký số trong tệp PDF](/pdf/vi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

@@ -249,6 +249,6 @@ Masz więcej scenariuszy, które Cię ciekawią? zostaw komentarz i powodzenia w
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [How to Set Image Size in a PDF Using Aspose.PDF for .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [How to Extract Image Information from PDFs Using Aspose.PDF for .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [How to Set Image Size in a PDF Using Aspose.PDF for .NET](/pdf/pl/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/pl/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [How to Extract Image Information from PDFs Using Aspose.PDF for .NET](/pdf/pl/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

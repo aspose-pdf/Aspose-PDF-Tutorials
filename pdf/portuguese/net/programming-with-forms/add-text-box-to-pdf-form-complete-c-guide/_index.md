@@ -260,6 +260,6 @@ Todos esses se baseiam nos mesmos conceitos centrais que abordamos, então você
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Adicionar Campos TextBox em PDFs Usando Aspose.PDF para .NET&#58; Um Guia Passo a Passo](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Como Adicionar e Extrair Campos de Formulário PDF Usando Aspose.PDF para .NET&#58; Um Guia Abrangente](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-- [Como Adicionar Dicas de Ferramentas ao Texto PDF Usando Aspose.PDF para .NET (Formulários & Anotações)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
+- [Como Adicionar Campos TextBox em PDFs Usando Aspose.PDF para .NET&#58; Um Guia Passo a Passo](/pdf/pt/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Como Adicionar e Extrair Campos de Formulário PDF Usando Aspose.PDF para .NET&#58; Um Guia Abrangente](/pdf/pt/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Como Adicionar Dicas de Ferramentas ao Texto PDF Usando Aspose.PDF para .NET (Formulários & Anotações)](/pdf/pt/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)

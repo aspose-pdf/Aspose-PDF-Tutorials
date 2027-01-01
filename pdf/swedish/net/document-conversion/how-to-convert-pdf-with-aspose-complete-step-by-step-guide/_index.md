@@ -201,6 +201,6 @@ Lycka till med kodningen, och må dina PDF‑filer alltid vara i enlighet!
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar PDF‑filer till XML med Aspose.PDF för Java&#58; Steg‑för‑steg‑guide](/pdf/english/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-- [Hur man konverterar PDF till Excel med Aspose.PDF för Java | Steg‑för‑steg‑guide](/pdf/english/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
-- [Hur man konverterar PDF till EMF med Aspose.PDF för Java: En omfattande guide](/pdf/english/java/conversion-export/convert-pdf-to-emf-aspose-java/)
+- [Hur man konverterar PDF‑filer till XML med Aspose.PDF för Java&#58; Steg‑för‑steg‑guide](/pdf/sv/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
+- [Hur man konverterar PDF till Excel med Aspose.PDF för Java | Steg‑för‑steg‑guide](/pdf/sv/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
+- [Hur man konverterar PDF till EMF med Aspose.PDF för Java: En omfattande guide](/pdf/sv/java/conversion-export/convert-pdf-to-emf-aspose-java/)

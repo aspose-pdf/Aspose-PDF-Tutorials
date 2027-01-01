@@ -239,5 +239,5 @@ Sırada ne? `PdfFormat.PDF_X_4` yerine PDF/A‑2B gibi diğer standartları dene
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.PDF for .NET Kullanarak PDF'yi XML'e Dönüştürme: Adım Adım Kılavuz](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Aspose.PDF for .NET ile PDF Dönüşüm İlerlemesini İzleme: Adım Adım Kılavuz](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF'yi XML'e Dönüştürme: Adım Adım Kılavuz](/pdf/tr/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Aspose.PDF for .NET ile PDF Dönüşüm İlerlemesini İzleme: Adım Adım Kılavuz](/pdf/tr/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

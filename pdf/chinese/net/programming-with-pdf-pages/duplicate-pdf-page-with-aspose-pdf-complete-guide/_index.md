@@ -217,6 +217,6 @@ PDF manipulation completed. Check YOUR_DIRECTORY/updated.pdf
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行深入。每篇资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose.PDF .NET 在 PDF 中插入空白页&#58; 全面指南](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
-- [如何使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页 | 步骤指南](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [使用 Aspose.PDF for .NET 在 PDF 中添加分页符&#58; 完整指南](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [使用 Aspose.PDF .NET 在 PDF 中插入空白页&#58; 全面指南](/pdf/zh/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
+- [如何使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页 | 步骤指南](/pdf/zh/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [使用 Aspose.PDF for .NET 在 PDF 中添加分页符&#58; 完整指南](/pdf/zh/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)

@@ -278,6 +278,6 @@ namespace HeicToPdfDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как добавить заголовок‑изображение в PDF с помощью Aspose.PDF для .NET&#58; пошаговое руководство](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET&#58; пошаговое руководство](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Как добавить штамп‑изображение в нижний колонтитул PDF с помощью Aspose.PDF .NET&#58; пошаговое руководство](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Как добавить заголовок‑изображение в PDF с помощью Aspose.PDF для .NET&#58; пошаговое руководство](/pdf/ru/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET&#58; пошаговое руководство](/pdf/ru/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Как добавить штамп‑изображение в нижний колонтитул PDF с помощью Aspose.PDF .NET&#58; пошаговое руководство](/pdf/ru/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

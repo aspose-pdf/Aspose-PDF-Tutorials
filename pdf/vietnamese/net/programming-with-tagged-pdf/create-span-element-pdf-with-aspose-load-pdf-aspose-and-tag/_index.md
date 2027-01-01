@@ -235,6 +235,6 @@ Có ý tưởng nào bạn đang thử nghiệm? Hãy chia sẻ trong phần bì
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo PDF Được Gắn Thẻ với Aspose.PDF cho .NET: Nâng Cao Khả Năng Truy Cập](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-- [Tạo và Quản Lý PDF Được Gắn Thẻ với Aspose.PDF cho .NET: Nâng Cao Khả Năng Truy Cập và SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Tạo & Xác Thực PDF Được Gắn Thẻ cho Khả Năng Truy Cập với Aspose.PDF cho .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
+- [Cách Tạo PDF Được Gắn Thẻ với Aspose.PDF cho .NET: Nâng Cao Khả Năng Truy Cập](/pdf/vi/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Tạo và Quản Lý PDF Được Gắn Thẻ với Aspose.PDF cho .NET: Nâng Cao Khả Năng Truy Cập và SEO](/pdf/vi/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Tạo & Xác Thực PDF Được Gắn Thẻ cho Khả Năng Truy Cập với Aspose.PDF cho .NET](/pdf/vi/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)

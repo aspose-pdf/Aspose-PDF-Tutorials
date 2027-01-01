@@ -208,5 +208,5 @@ Jste připraveni automatizovat svůj právní dokumentační workflow? Přidejte
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření PDF dokumentu C# – Přidání Bates číslování](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [Přidání Bates číslování PDF – Průvodce krok za krokem číslování PDF stránek](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [Vytvoření PDF dokumentu C# – Přidání Bates číslování](/pdf/cs/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [Přidání Bates číslování PDF – Průvodce krok za krokem číslování PDF stránek](/pdf/cs/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

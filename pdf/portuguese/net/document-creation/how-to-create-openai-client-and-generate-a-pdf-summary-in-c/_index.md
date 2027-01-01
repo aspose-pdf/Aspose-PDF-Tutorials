@@ -255,6 +255,6 @@ Se o resumo parecer incompleto:
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar PDF em C# – Adicionar página, desenhar retângulo e salvar](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Aprenda a gerar documentos PDF com Aspose.PDF para .NET](/pdf/english/net/document-creation/)
-- [Como criar PDFs marcados com Aspose.PDF para .NET – Melhorar acessibilidade](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Como criar PDF em C# – Adicionar página, desenhar retângulo e salvar](/pdf/pt/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Aprenda a gerar documentos PDF com Aspose.PDF para .NET](/pdf/pt/net/document-creation/)
+- [Como criar PDFs marcados com Aspose.PDF para .NET – Melhorar acessibilidade](/pdf/pt/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

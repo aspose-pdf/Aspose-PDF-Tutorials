@@ -192,6 +192,6 @@ Har du ett eget knep du vill dela? Lämna en kommentar, eller starta ett nytt pr
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man lägger till en textstämpel i PDF‑filer med Aspose.PDF för .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Hur man lägger till och justerar textstämplar i PDF‑filer med Aspose.PDF för .NET | Vattenstämplar & bakgrunder](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Hur man lägger till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Hur man lägger till en textstämpel i PDF‑filer med Aspose.PDF för .NET](/pdf/sv/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Hur man lägger till och justerar textstämplar i PDF‑filer med Aspose.PDF för .NET | Vattenstämplar & bakgrunder](/pdf/sv/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Hur man lägger till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](/pdf/sv/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

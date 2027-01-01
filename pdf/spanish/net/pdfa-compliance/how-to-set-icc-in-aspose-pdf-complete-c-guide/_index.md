@@ -246,6 +246,6 @@ Hemos cubierto **cómo establecer icc** para una conversión a PDF/X‑1A usando
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo configurar la licencia de Aspose.PDF mediante recurso incrustado en .NET](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
-- [Cómo rastrear el progreso de conversión de PDF con Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-- [Cómo configurar metadatos XMP en un PDF usando Aspose.PDF](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
+- [Cómo configurar la licencia de Aspose.PDF mediante recurso incrustado en .NET](/pdf/es/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
+- [Cómo rastrear el progreso de conversión de PDF con Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Cómo configurar metadatos XMP en un PDF usando Aspose.PDF](/pdf/es/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)

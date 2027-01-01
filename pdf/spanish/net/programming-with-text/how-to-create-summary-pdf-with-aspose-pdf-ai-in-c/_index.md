@@ -271,5 +271,5 @@ A partir de aquí puedes explorar funciones avanzadas como resumen multilingüe,
 
 ## ¿Qué deberías aprender a continuación?
 
-- [Cómo crear PDFs etiquetados con Aspose.PDF para .NET&#58; Guía avanzada](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Cómo crear una cartera de PDFs usando Aspose.PDF para .NET&#58; Guía completa](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [Cómo crear PDFs etiquetados con Aspose.PDF para .NET&#58; Guía avanzada](/pdf/es/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Cómo crear una cartera de PDFs usando Aspose.PDF para .NET&#58; Guía completa](/pdf/es/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

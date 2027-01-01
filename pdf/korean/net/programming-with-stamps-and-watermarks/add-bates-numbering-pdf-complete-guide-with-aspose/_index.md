@@ -231,6 +231,6 @@ bates.Separator = "-";
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 포함하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Aspose.PDF for .NET을 사용하여 PDF에 페이지 번호 추가 및 사용자 지정 방법 | 문서 조작 가이드](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Aspose.PDF for .NET을 사용하여 PDF에 페이지 번호 스탬프 추가 방법 | 워터마크 및 배경](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: FloatingBox를 사용하여 PDF에 페이지 번호 추가](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [Aspose.PDF for .NET을 사용하여 PDF에 페이지 번호 추가 및 사용자 지정 방법 | 문서 조작 가이드](/pdf/ko/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Aspose.PDF for .NET을 사용하여 PDF에 페이지 번호 스탬프 추가 방법 | 워터마크 및 배경](/pdf/ko/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: FloatingBox를 사용하여 PDF에 페이지 번호 추가](/pdf/ko/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

@@ -248,6 +248,6 @@ namespace CropImageInPdfDemo
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 的其他功能，并探索在项目中实现的不同方案。每篇资源都提供完整可运行的代码示例和逐步说明。
 
-- [如何使用 Aspose.PDF for .NET 设置 PDF 中的图像大小](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像水印：全面指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [如何使用 Aspose.PDF for .NET 从 PDF 中提取图像信息](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [如何使用 Aspose.PDF for .NET 设置 PDF 中的图像大小](/pdf/zh/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像水印：全面指南](/pdf/zh/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 从 PDF 中提取图像信息](/pdf/zh/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

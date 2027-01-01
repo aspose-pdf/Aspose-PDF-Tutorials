@@ -247,5 +247,5 @@ Silakan bereksperimen dengan pengaturan temperature, max‑token, dan opsi OCR u
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [How to Create a PDF Booklet Using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/id/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [How to Create a PDF Booklet Using Aspose.PDF .NET: A Comprehensive Guide](/pdf/id/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)

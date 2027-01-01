@@ -200,6 +200,6 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，基于其中展示的技术。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [如何使用 Aspose.PDF for .NET 向 PDF 添加图像水印：完整指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [如何使用 Aspose.PDF for .NET 向 PDF 添加图像页眉：分步指南](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/zh/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [如何使用 Aspose.PDF for .NET 向 PDF 添加图像水印：完整指南](/pdf/zh/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 向 PDF 添加图像页眉：分步指南](/pdf/zh/net/images-graphics/add-image-header-pdf-aspose-dotnet/)

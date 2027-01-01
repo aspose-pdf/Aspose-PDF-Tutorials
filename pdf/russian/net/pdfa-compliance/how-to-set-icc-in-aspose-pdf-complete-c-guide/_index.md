@@ -246,6 +246,6 @@ Aspose допускает только один output intent в файле PDF/
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как настроить лицензию Aspose.PDF через Embedded Resource в .NET](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
-- [Как отслеживать прогресс конвертации PDF с Aspose.PDF для .NET: пошаговое руководство](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-- [Как установить XMP‑метаданные в PDF с помощью Aspose.PDF](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
+- [Как настроить лицензию Aspose.PDF через Embedded Resource в .NET](/pdf/ru/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
+- [Как отслеживать прогресс конвертации PDF с Aspose.PDF для .NET: пошаговое руководство](/pdf/ru/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Как установить XMP‑метаданные в PDF с помощью Aspose.PDF](/pdf/ru/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)

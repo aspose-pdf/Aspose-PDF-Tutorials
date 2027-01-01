@@ -243,6 +243,6 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose.PDF for .NET를 사용한 PDF 디지털 서명 방법: 종합 가이드](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [Aspose.PDF .NET를 사용한 타임스탬프가 포함된 PDF 디지털 서명 방법 | 보안 및 권한 가이드](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [Aspose.PDF for .NET를 사용한 맞춤형 외관 PDF 디지털 서명: 단계별 가이드](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [Aspose.PDF for .NET를 사용한 PDF 디지털 서명 방법: 종합 가이드](/pdf/ko/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [Aspose.PDF .NET를 사용한 타임스탬프가 포함된 PDF 디지털 서명 방법 | 보안 및 권한 가이드](/pdf/ko/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [Aspose.PDF for .NET를 사용한 맞춤형 외관 PDF 디지털 서명: 단계별 가이드](/pdf/ko/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

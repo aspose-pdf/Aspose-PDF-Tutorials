@@ -247,5 +247,5 @@ Feel free to experiment with temperature, max‑token settings, and OCR options 
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [How to Create a PDF Booklet Using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [How to Create a PDF Booklet Using Aspose.PDF .NET: A Comprehensive Guide](/pdf/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)

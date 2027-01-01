@@ -216,6 +216,6 @@ class Program
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并在项目中尝试不同实现方式。
 
-- [使用 Aspose.PDF for .NET 创建并填充 PDF 矩形：分步指南](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [使用 Aspose.PDF for .NET 创建虚线：分步指南](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页：分步指南](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [使用 Aspose.PDF for .NET 创建并填充 PDF 矩形：分步指南](/pdf/zh/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [使用 Aspose.PDF for .NET 创建虚线：分步指南](/pdf/zh/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页：分步指南](/pdf/zh/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

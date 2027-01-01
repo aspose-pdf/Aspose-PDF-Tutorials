@@ -241,6 +241,6 @@ Prova dessa idéer, justera rektangelkoordinaterna, eller byt den svarta ramen m
 
 ## Relaterade handledningar
 
-- [Hur man lägger till ett linjeobjekt i PDF med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-- [Hur man lägger till sidstämplar i PDF‑filer med Aspose.PDF för .NET: En komplett guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Hur man lägger till en textstämpfot i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [Hur man lägger till ett linjeobjekt i PDF med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Hur man lägger till sidstämplar i PDF‑filer med Aspose.PDF för .NET: En komplett guide](/pdf/sv/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Hur man lägger till en textstämpfot i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

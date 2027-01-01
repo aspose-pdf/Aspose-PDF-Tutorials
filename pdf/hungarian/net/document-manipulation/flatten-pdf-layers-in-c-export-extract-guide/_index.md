@@ -239,6 +239,6 @@ Ha bármilyen problémába ütközöl
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Rétegek hozzáadása PDF fájlhoz](/pdf/english/net/programming-with-document/addlayers/)
-- [Színes vonal rétegek hozzáadása PDF‑ekhez az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [PDF rétegek létrehozása Aspose.PDF for Java‑val – Lépésről‑lépésre útmutató](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Rétegek hozzáadása PDF fájlhoz](/pdf/hu/net/programming-with-document/addlayers/)
+- [Színes vonal rétegek hozzáadása PDF‑ekhez az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/hu/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [PDF rétegek létrehozása Aspose.PDF for Java‑val – Lépésről‑lépésre útmutató](/pdf/hu/java/advanced-features/create-pdf-layers-aspose-java/)

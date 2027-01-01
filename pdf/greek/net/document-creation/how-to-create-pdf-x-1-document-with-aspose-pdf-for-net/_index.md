@@ -194,6 +194,6 @@ foreach (string file in Directory.GetFiles(dataDir, "*.pdf"))
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε PDFs σε PDF/X-4 Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα-Βήμα](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Πώς να Μετατρέψετε PDF σε XML Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα-Βήμα](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Πώς να Μετατρέψετε Σελίδες PDF σε Εικόνες Χρησιμοποιώντας το Aspose.PDF για .NET (Οδηγός Βήμα-Βήμα)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Πώς να Μετατρέψετε PDFs σε PDF/X-4 Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα-Βήμα](/pdf/el/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Πώς να Μετατρέψετε PDF σε XML Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα-Βήμα](/pdf/el/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Πώς να Μετατρέψετε Σελίδες PDF σε Εικόνες Χρησιμοποιώντας το Aspose.PDF για .NET (Οδηγός Βήμα-Βήμα)](/pdf/el/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

@@ -255,6 +255,6 @@ Om sammanfattningen verkar ofullständig:
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar PDF i C# – Lägg till sida, rita rektangel & spara](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Lär dig hur man genererar PDF‑dokument med Aspose.PDF för .NET](/pdf/english/net/document-creation/)
-- [Hur man skapar taggade PDF‑filer med Aspose.PDF för .NET – Förbättra tillgänglighet](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Hur man skapar PDF i C# – Lägg till sida, rita rektangel & spara](/pdf/sv/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Lär dig hur man genererar PDF‑dokument med Aspose.PDF för .NET](/pdf/sv/net/document-creation/)
+- [Hur man skapar taggade PDF‑filer med Aspose.PDF för .NET – Förbättra tillgänglighet](/pdf/sv/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

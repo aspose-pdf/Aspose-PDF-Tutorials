@@ -249,6 +249,6 @@ Any conversion errors are logged in: YOUR_DIRECTORY\log.xml
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
-- [Как конвертировать PDF в XML с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Как конвертировать страницы PDF в изображения с помощью Aspose.PDF for .NET (пошаговое руководство)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [Как конвертировать PDF в TIFF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [Как конвертировать PDF в XML с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/ru/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Как конвертировать страницы PDF в изображения с помощью Aspose.PDF for .NET (пошаговое руководство)](/pdf/ru/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Как конвертировать PDF в TIFF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/ru/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

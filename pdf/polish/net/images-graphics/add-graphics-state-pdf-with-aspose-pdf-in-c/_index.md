@@ -236,5 +236,5 @@ class Program
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj przezroczystość do PDF przy użyciu Aspose PDF w C# – przewodnik krok po kroku](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Jak dodać znak wodny obrazu do PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Dodaj przezroczystość do PDF przy użyciu Aspose PDF w C# – przewodnik krok po kroku](/pdf/pl/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Jak dodać znak wodny obrazu do PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/pl/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

@@ -259,6 +259,6 @@ Tüm bunlar, burada ele aldığımız aynı temel kavramlar üzerine inşa edild
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF for .NET Kullanarak PDF'lere TextBox Alanı Ekleme: Adım Adım Rehber](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Aspose.PDF for .NET Kullanarak PDF Form Alanları Ekleme ve Çıkarma: Kapsamlı Rehber](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-- [Aspose.PDF for .NET (Forms & Annotations) Kullanarak PDF Metnine Araç İpuçları Ekleme](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
+- [Aspose.PDF for .NET Kullanarak PDF'lere TextBox Alanı Ekleme: Adım Adım Rehber](/pdf/tr/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Aspose.PDF for .NET Kullanarak PDF Form Alanları Ekleme ve Çıkarma: Kapsamlı Rehber](/pdf/tr/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Aspose.PDF for .NET (Forms & Annotations) Kullanarak PDF Metnine Araç İpuçları Ekleme](/pdf/tr/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)

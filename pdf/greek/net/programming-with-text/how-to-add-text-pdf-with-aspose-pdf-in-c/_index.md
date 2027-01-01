@@ -201,6 +201,6 @@ namespace PdfTextAdder
 
 Οι παρακάτω εκπαιδευτικές ενότητες καλύπτουν στενά συνδεδεμένα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [Πώς να προσθέσετε σήμα κειμένου σε PDF χρησιμοποιώντας Aspose.PDF .NET: Αναλυτικός Οδηγός](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Πώς να περιστρέψετε κείμενο σε PDFs χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός βήμα-βήμα](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Προσθήκη, Επεξεργασία και Εξαγωγή κειμένου χρησιμοποιώντας Aspose.PDF για .NET](/pdf/english/net/programming-with-text/)
+- [Πώς να προσθέσετε σήμα κειμένου σε PDF χρησιμοποιώντας Aspose.PDF .NET: Αναλυτικός Οδηγός](/pdf/el/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Πώς να περιστρέψετε κείμενο σε PDFs χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός βήμα-βήμα](/pdf/el/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Προσθήκη, Επεξεργασία και Εξαγωγή κειμένου χρησιμοποιώντας Aspose.PDF για .NET](/pdf/el/net/programming-with-text/)

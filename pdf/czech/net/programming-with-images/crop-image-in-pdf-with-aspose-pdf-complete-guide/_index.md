@@ -232,6 +232,6 @@ Máte další scénáře, o které máte zájem? Zanechte komentář a šťastn�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak nastavit velikost obrázku v PDF pomocí Aspose.PDF pro .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Jak přidat obrázkový razítko do PDF pomocí Aspose.PDF pro .NET&#58; Kompletní průvodce](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Jak extrahovat informace o obrázcích z PDF pomocí Aspose.PDF pro .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Jak nastavit velikost obrázku v PDF pomocí Aspose.PDF pro .NET](/pdf/cs/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Jak přidat obrázkový razítko do PDF pomocí Aspose.PDF pro .NET&#58; Kompletní průvodce](/pdf/cs/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Jak extrahovat informace o obrázcích z PDF pomocí Aspose.PDF pro .NET](/pdf/cs/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

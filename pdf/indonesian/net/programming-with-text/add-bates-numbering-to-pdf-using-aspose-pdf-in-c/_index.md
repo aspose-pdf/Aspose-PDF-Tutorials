@@ -209,5 +209,5 @@ Siap mengotomatisasi alur kerja dokumen hukum Anda? Tambahkan kode ke pipeline b
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Buat Dokumen PDF C# – Tambahkan Penomoran Bates](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [Tambahkan Penomoran Bates PDF – Panduan Langkah‑per‑Langkah untuk Menomori Halaman PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [Buat Dokumen PDF C# – Tambahkan Penomoran Bates](/pdf/id/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [Tambahkan Penomoran Bates PDF – Panduan Langkah‑per‑Langkah untuk Menomori Halaman PDF](/pdf/id/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

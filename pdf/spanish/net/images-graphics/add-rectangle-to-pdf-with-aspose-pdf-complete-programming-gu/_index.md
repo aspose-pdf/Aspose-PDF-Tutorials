@@ -241,6 +241,6 @@ Prueba esas ideas, ajusta las coordenadas del rectángulo o cambia el borde negr
 
 ## Tutoriales relacionados
 
-- [Cómo añadir un objeto línea en PDF usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-- [Cómo añadir marcas de página en PDFs usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Cómo añadir un pie de página con sello de texto en PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [Cómo añadir un objeto línea en PDF usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Cómo añadir marcas de página en PDFs usando Aspose.PDF para .NET: Guía completa](/pdf/es/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Cómo añadir un pie de página con sello de texto en PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

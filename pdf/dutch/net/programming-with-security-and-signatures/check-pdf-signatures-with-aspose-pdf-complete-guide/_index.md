@@ -241,5 +241,5 @@ Happy coding, en moge je PDF’s tamper‑free blijven!
 
 ## Gerelateerde tutorials
 
-- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/nl/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/nl/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

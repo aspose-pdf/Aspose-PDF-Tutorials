@@ -261,6 +261,6 @@ var options = OpenAISummaryCopilotOptions.Create()
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方法。
 
-- [如何使用 Aspose.PDF .NET 提取 PDF 页面属性：分步指南](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [如何使用 Aspose.PDF for .NET 提取 PDF 中的图像：分步指南](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [如何使用 Aspose.PDF for .NET 提取 PDF 超链接：分步指南](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [如何使用 Aspose.PDF .NET 提取 PDF 页面属性：分步指南](/pdf/zh/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 提取 PDF 中的图像：分步指南](/pdf/zh/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [如何使用 Aspose.PDF for .NET 提取 PDF 超链接：分步指南](/pdf/zh/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

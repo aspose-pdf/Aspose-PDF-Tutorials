@@ -275,5 +275,5 @@ Lycka till med kodningen, och njut av att förvandla skrymmande PDF‑filer till
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar taggade PDF‑filer med Aspose.PDF för .NET: En avancerad guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Hur man skapar en PDF‑portfölj med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [Hur man skapar taggade PDF‑filer med Aspose.PDF för .NET: En avancerad guide](/pdf/sv/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Hur man skapar en PDF‑portfölj med Aspose.PDF för .NET: En omfattande guide](/pdf/sv/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

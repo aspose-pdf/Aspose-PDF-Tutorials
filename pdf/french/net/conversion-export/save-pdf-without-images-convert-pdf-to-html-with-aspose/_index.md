@@ -236,6 +236,6 @@ Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez des
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Conversion PDF en HTML avec Aspose.PDF .NET : Enregistrer les images en PNG externes](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Convertir un PDF en HTML dans .NET avec des chemins d’image personnalisés en utilisant Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-- [Guide complet : Convertir un PDF en HTML avec Aspose.PDF .NET avec des stratégies personnalisées](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
+- [Conversion PDF en HTML avec Aspose.PDF .NET : Enregistrer les images en PNG externes](/pdf/fr/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
+- [Convertir un PDF en HTML dans .NET avec des chemins d’image personnalisés en utilisant Aspose.PDF](/pdf/fr/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Guide complet : Convertir un PDF en HTML avec Aspose.PDF .NET avec des stratégies personnalisées](/pdf/fr/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)

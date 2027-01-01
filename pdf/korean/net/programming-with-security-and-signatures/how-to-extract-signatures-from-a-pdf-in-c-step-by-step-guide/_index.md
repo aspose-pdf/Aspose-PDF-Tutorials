@@ -236,6 +236,6 @@ class Program
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [.NET에서 Aspose.PDF를 사용한 디지털 서명 구현 방법: 종합 가이드](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
-- [Aspose.PDF .NET 마스터하기: PDF 파일에서 디지털 서명 검증 방법](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Aspose.PDF .NET을 사용하여 PDF 디지털 서명 제거하기 | 완전 가이드](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [.NET에서 Aspose.PDF를 사용한 디지털 서명 구현 방법: 종합 가이드](/pdf/ko/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
+- [Aspose.PDF .NET 마스터하기: PDF 파일에서 디지털 서명 검증 방법](/pdf/ko/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Aspose.PDF .NET을 사용하여 PDF 디지털 서명 제거하기 | 완전 가이드](/pdf/ko/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

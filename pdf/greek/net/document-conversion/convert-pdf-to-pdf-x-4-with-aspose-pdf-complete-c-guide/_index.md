@@ -249,6 +249,6 @@ class ConvertToPdfX4
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Μετατρέψετε PDF σε PDF/X-4 Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα-Βήμα](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Πώς να Μετατρέψετε PDF σε Πολυ-Σελίδα TIFF Χρησιμοποιώντας Aspose.PDF .NET - Οδηγός Βήμα-Βήμα](/pdf/english/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
-- [Πώς να Μετατρέψετε Σελίδες PDF σε Εικόνες Χρησιμοποιώντας Aspose.PDF για .NET (Οδηγός Βήμα-Βήμα)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Πώς να Μετατρέψετε PDF σε PDF/X-4 Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα-Βήμα](/pdf/el/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Πώς να Μετατρέψετε PDF σε Πολυ-Σελίδα TIFF Χρησιμοποιώντας Aspose.PDF .NET - Οδηγός Βήμα-Βήμα](/pdf/el/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
+- [Πώς να Μετατρέψετε Σελίδες PDF σε Εικόνες Χρησιμοποιώντας Aspose.PDF για .NET (Οδηγός Βήμα-Βήμα)](/pdf/el/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

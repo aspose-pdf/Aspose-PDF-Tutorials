@@ -222,6 +222,6 @@ Kodu dilediğiniz gibi düzenlemekten, yorumlarda soru sormaktan veya kendi vary
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.PDF .NET ile PDF'e Boş Sayfa Ekleme&#58; Kapsamlı Kılavuz](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
-- [Aspose.PDF for .NET Kullanarak PDF'in Sonuna Boş Sayfa Ekleme&#58; Adım Adım Kılavuz](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Aspose.PDF for .NET ile PDF'e Sayfa Sonları Ekleme&#58; Tam Kılavuz](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Aspose.PDF .NET ile PDF'e Boş Sayfa Ekleme&#58; Kapsamlı Kılavuz](/pdf/tr/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
+- [Aspose.PDF for .NET Kullanarak PDF'in Sonuna Boş Sayfa Ekleme&#58; Adım Adım Kılavuz](/pdf/tr/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Aspose.PDF for .NET ile PDF'e Sayfa Sonları Ekleme&#58; Tam Kılavuz](/pdf/tr/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)

@@ -239,5 +239,5 @@ Boldog kódolást, és legyenek a PDF‑jeid mindig manipulációtól mentesek!
 
 ## Kapcsolódó útmutatók
 
-- [pdf aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás PDF validálásához](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Az Aspose.PDF .NET mesterfogásai: Digitális aláírások ellenőrzése PDF fájlokban](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [pdf aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás PDF validálásához](/pdf/hu/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Az Aspose.PDF .NET mesterfogásai: Digitális aláírások ellenőrzése PDF fájlokban](/pdf/hu/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

@@ -239,6 +239,6 @@ class PdfToHtmlWithoutImages
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Μετατροπή PDF σε HTML χρησιμοποιώντας Aspose.PDF .NET&#58; Αποθήκευση Εικόνων ως Εξωτερικά PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Μετατροπή PDF σε HTML σε .NET με Προσαρμοσμένες Διαδρομές Εικόνων Χρησιμοποιώντας Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-- [Ολοκληρωμένος Οδηγός&#58; Μετατροπή PDF σε HTML χρησιμοποιώντας Aspose.PDF .NET με Προσαρμοσμένες Στρατηγικές](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
+- [Μετατροπή PDF σε HTML χρησιμοποιώντας Aspose.PDF .NET&#58; Αποθήκευση Εικόνων ως Εξωτερικά PNGs](/pdf/el/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
+- [Μετατροπή PDF σε HTML σε .NET με Προσαρμοσμένες Διαδρομές Εικόνων Χρησιμοποιώντας Aspose.PDF](/pdf/el/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Ολοκληρωμένος Οδηγός&#58; Μετατροπή PDF σε HTML χρησιμοποιώντας Aspose.PDF .NET με Προσαρμοσμένες Στρατηγικές](/pdf/el/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)

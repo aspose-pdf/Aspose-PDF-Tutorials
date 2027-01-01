@@ -206,6 +206,6 @@ Neváhejte experimentovat—vyměňte zdrojový PDF, změňte názvy polí nebo 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak importovat XFDF data do PDF pomocí Aspose.PDF .NET: Komplexní průvodce](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
-- [Jak importovat data PDF formuláře pomocí C# a Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
-- [Export dat PDF do FDF pomocí Aspose.PDF pro Java: Komplexní průvodce](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
+- [Jak importovat XFDF data do PDF pomocí Aspose.PDF .NET: Komplexní průvodce](/pdf/cs/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
+- [Jak importovat data PDF formuláře pomocí C# a Aspose.PDF pro .NET: Kompletní průvodce](/pdf/cs/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
+- [Export dat PDF do FDF pomocí Aspose.PDF pro Java: Komplexní průvodce](/pdf/cs/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)

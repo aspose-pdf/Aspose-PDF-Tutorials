@@ -258,6 +258,6 @@ Als je deze gids nuttig vond, deel hem, laat een reactie achter, of bekijk onze 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe paginastempels toe te voegen in PDF's met Aspose.PDF voor .NET: Een volledige gids](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Hoe paginanummerstempels toe te voegen in PDF's met Aspose.PDF voor .NET | Watermerken & Achtergronden](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Hoe paginanummers toe te voegen en aan te passen in PDF's met Aspose.PDF voor .NET | Documentmanipulatiegids](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Hoe paginastempels toe te voegen in PDF's met Aspose.PDF voor .NET: Een volledige gids](/pdf/nl/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Hoe paginanummerstempels toe te voegen in PDF's met Aspose.PDF voor .NET | Watermerken & Achtergronden](/pdf/nl/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Hoe paginanummers toe te voegen en aan te passen in PDF's met Aspose.PDF voor .NET | Documentmanipulatiegids](/pdf/nl/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

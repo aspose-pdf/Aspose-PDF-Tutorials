@@ -242,6 +242,6 @@ Probieren Sie diese Ideen aus, passen Sie die Rechteckkoordinaten an oder ersetz
 
 ## Verwandte Tutorials
 
-- [Wie man ein Linienobjekt in PDF mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-- [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET hinzufügt: Ein vollständiger Leitfaden](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Wie man eine Textstempel‑Fußzeile in PDFs mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [Wie man ein Linienobjekt in PDF mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET hinzufügt: Ein vollständiger Leitfaden](/pdf/de/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Wie man eine Textstempel‑Fußzeile in PDFs mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

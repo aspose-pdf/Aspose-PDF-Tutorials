@@ -260,6 +260,6 @@ Semua ini dibangun di atas konsep inti yang telah kami bahas, sehingga Anda bera
 
 Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menambahkan Bidang TextBox dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Cara Menambahkan dan Mengekstrak Bidang Form PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-- [Cara Menambahkan Tooltip ke Teks PDF Menggunakan Aspose.PDF untuk .NET (Form & Anotasi)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
+- [Cara Menambahkan Bidang TextBox dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/id/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Cara Menambahkan dan Mengekstrak Bidang Form PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/id/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Cara Menambahkan Tooltip ke Teks PDF Menggunakan Aspose.PDF untuk .NET (Form & Anotasi)](/pdf/id/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)

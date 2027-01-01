@@ -204,6 +204,6 @@ class TaggedPdfEditor
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.PDF を使用した .NET で画像付きタグ付き PDF の作成方法](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [Aspose.PDF for .NET を使用したタグ付き PDF の作成: 上級ガイド](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET を使用したタグ付き PDF の作成: アクセシビリティ強化](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Aspose.PDF を使用した .NET で画像付きタグ付き PDF の作成方法](/pdf/ja/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [Aspose.PDF for .NET を使用したタグ付き PDF の作成: 上級ガイド](/pdf/ja/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET を使用したタグ付き PDF の作成: アクセシビリティ強化](/pdf/ja/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

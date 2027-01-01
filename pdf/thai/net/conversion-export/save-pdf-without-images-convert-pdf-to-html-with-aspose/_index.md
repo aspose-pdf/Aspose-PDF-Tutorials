@@ -235,6 +235,6 @@ class PdfToHtmlWithoutImages
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [การแปลง PDF เป็น HTML ด้วย Aspose.PDF .NET&#58; บันทึกรูปภาพเป็น PNG ภายนอก](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [แปลง PDF เป็น HTML ใน .NET พร้อมเส้นทางรูปภาพที่กำหนดเองโดยใช้ Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-- [คู่มือฉบับสมบูรณ์&#58; แปลง PDF เป็น HTML ด้วย Aspose.PDF .NET พร้อมกลยุทธ์กำหนดเอง](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
+- [การแปลง PDF เป็น HTML ด้วย Aspose.PDF .NET&#58; บันทึกรูปภาพเป็น PNG ภายนอก](/pdf/th/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
+- [แปลง PDF เป็น HTML ใน .NET พร้อมเส้นทางรูปภาพที่กำหนดเองโดยใช้ Aspose.PDF](/pdf/th/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [คู่มือฉบับสมบูรณ์&#58; แปลง PDF เป็น HTML ด้วย Aspose.PDF .NET พร้อมกลยุทธ์กำหนดเอง](/pdf/th/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)

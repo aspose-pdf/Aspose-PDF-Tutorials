@@ -268,5 +268,5 @@ Diese Erweiterungen ermöglichen den Aufbau von End‑to‑End‑Document‑Inte
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [How to create OpenAI client and generate a PDF summary in C#](/pdf/de/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/de/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

@@ -199,6 +199,6 @@ namespace PdfTextAdder
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.PDF .NET을 사용하여 PDF에 텍스트 스탬프 추가하기: 종합 가이드](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET을 사용하여 PDF에서 텍스트 회전하기: 단계별 가이드](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Aspose.PDF for .NET을 사용하여 텍스트 추가, 편집 및 추출](/pdf/english/net/programming-with-text/)
+- [Aspose.PDF .NET을 사용하여 PDF에 텍스트 스탬프 추가하기: 종합 가이드](/pdf/ko/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET을 사용하여 PDF에서 텍스트 회전하기: 단계별 가이드](/pdf/ko/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Aspose.PDF for .NET을 사용하여 텍스트 추가, 편집 및 추출](/pdf/ko/net/programming-with-text/)

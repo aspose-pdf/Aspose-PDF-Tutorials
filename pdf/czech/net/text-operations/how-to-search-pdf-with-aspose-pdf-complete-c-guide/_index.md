@@ -261,6 +261,6 @@ Máte složitý PDF scénář, se kterým bojujete? Zanechte komentář níže a
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak extrahovat text ze specifických oblastí v PDF pomocí Aspose.PDF pro .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [Jak extrahovat zvýrazněný text z PDF pomocí Aspose.PDF pro .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [Jak extrahovat metadata PDF pomocí Aspose.PDF pro .NET (C# tutoriál)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [Jak extrahovat text ze specifických oblastí v PDF pomocí Aspose.PDF pro .NET](/pdf/cs/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [Jak extrahovat zvýrazněný text z PDF pomocí Aspose.PDF pro .NET](/pdf/cs/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [Jak extrahovat metadata PDF pomocí Aspose.PDF pro .NET (C# tutoriál)](/pdf/cs/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

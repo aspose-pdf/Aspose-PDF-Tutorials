@@ -209,5 +209,5 @@ Prêt à automatiser votre flux de travail de documents juridiques ? Ajoutez l
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un document PDF C# – Ajouter une numérotation Bates](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [Ajouter une numérotation Bates PDF – Guide étape par étape pour numéroter les pages PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [Créer un document PDF C# – Ajouter une numérotation Bates](/pdf/fr/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [Ajouter une numérotation Bates PDF – Guide étape par étape pour numéroter les pages PDF](/pdf/fr/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

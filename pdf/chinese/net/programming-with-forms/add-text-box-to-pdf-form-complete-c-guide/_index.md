@@ -257,6 +257,6 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.PDF for .NET 在 PDF 中添加 TextBox 字段：一步一步指南](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [如何使用 Aspose.PDF for .NET 添加和提取 PDF 表单字段：综合指南](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-- [如何使用 Aspose.PDF for .NET 为 PDF 文本添加工具提示（表单与注释）](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
+- [如何使用 Aspose.PDF for .NET 在 PDF 中添加 TextBox 字段：一步一步指南](/pdf/zh/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [如何使用 Aspose.PDF for .NET 添加和提取 PDF 表单字段：综合指南](/pdf/zh/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 为 PDF 文本添加工具提示（表单与注释）](/pdf/zh/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)

@@ -237,6 +237,6 @@ Viel Spaß beim Coden, und hinterlassen Sie gerne einen Kommentar, falls Sie auf
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF‑zu‑HTML‑Konvertierung mit Aspose.PDF .NET: Bilder als externe PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [PDF in HTML in .NET mit benutzerdefinierten Bildpfaden konvertieren mit Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-- [Umfassender Leitfaden: PDF mit Aspose.PDF .NET unter Verwendung benutzerdefinierter Strategien in HTML konvertieren](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
+- [PDF‑zu‑HTML‑Konvertierung mit Aspose.PDF .NET: Bilder als externe PNGs](/pdf/de/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
+- [PDF in HTML in .NET mit benutzerdefinierten Bildpfaden konvertieren mit Aspose.PDF](/pdf/de/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Umfassender Leitfaden: PDF mit Aspose.PDF .NET unter Verwendung benutzerdefinierter Strategien in HTML konvertieren](/pdf/de/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)

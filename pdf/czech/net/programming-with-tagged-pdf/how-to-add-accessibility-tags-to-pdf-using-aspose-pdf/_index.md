@@ -254,6 +254,6 @@ Spuštěním programu vznikne `tagged_out.pdf`, PDF, které nyní obsahuje znač
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořte označená PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce zlepšováním přístupnosti a struktury dokumentu](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Vytvořte a spravujte označená PDF pomocí Aspose.PDF pro .NET: Zlepšete přístupnost a SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Zlepšování přístupnosti PDF pomocí tagování](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [Vytvořte označená PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce zlepšováním přístupnosti a struktury dokumentu](/pdf/cs/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [Vytvořte a spravujte označená PDF pomocí Aspose.PDF pro .NET: Zlepšete přístupnost a SEO](/pdf/cs/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Zlepšování přístupnosti PDF pomocí tagování](/pdf/cs/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

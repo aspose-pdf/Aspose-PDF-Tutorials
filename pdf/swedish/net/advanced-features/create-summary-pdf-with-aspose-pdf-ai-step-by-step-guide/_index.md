@@ -267,5 +267,5 @@ Dessa tillägg låter dig bygga end‑to‑end‑dokument‑intelligens‑pipeli
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar OpenAI‑klient och genererar en PDF‑sammanfattning i C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Hur man konverterar PDF till sammanfattning med Aspose.Pdf.AI i C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Hur man skapar OpenAI‑klient och genererar en PDF‑sammanfattning i C#](/pdf/sv/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Hur man konverterar PDF till sammanfattning med Aspose.Pdf.AI i C#](/pdf/sv/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

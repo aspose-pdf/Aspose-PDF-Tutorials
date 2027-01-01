@@ -206,6 +206,6 @@ Chúc lập trình vui! 🚀
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách nhập dữ liệu XFDF vào PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
-- [Cách nhập dữ liệu form PDF bằng C# và Aspose.PDF for .NET: Hướng dẫn đầy đủ](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
-- [Xuất dữ liệu PDF sang FDF bằng Aspose.PDF for Java: Hướng dẫn toàn diện](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
+- [Cách nhập dữ liệu XFDF vào PDF bằng Aspose.PDF .NET: Hướng dẫn toàn diện](/pdf/vi/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
+- [Cách nhập dữ liệu form PDF bằng C# và Aspose.PDF for .NET: Hướng dẫn đầy đủ](/pdf/vi/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
+- [Xuất dữ liệu PDF sang FDF bằng Aspose.PDF for Java: Hướng dẫn toàn diện](/pdf/vi/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)

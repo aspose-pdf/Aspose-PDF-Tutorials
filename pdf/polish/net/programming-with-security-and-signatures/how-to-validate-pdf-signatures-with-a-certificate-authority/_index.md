@@ -250,4 +250,4 @@ W tym przewodniku omówiliśmy **how to validate pdf** pliki zawierające podpis
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to Verify PDF Signature in C# – Complete Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
+- [How to Verify PDF Signature in C# – Complete Guide](/pdf/pl/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)

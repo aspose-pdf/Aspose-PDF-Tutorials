@@ -237,6 +237,6 @@ Har du en variant du testar? Dela den i kommentarerna, och lycka till med kodand
 
 Följande handledningar behandlar närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Hur man skapar taggade PDF‑filer med Aspose.PDF för .NET&#58; Förbättra tillgänglighet](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-- [Skapa och hantera taggade PDF‑filer med Aspose.PDF för .NET&#58; Förbättra tillgänglighet och SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Skapa & validera taggade PDF‑filer för tillgänglighet med Aspose.PDF för .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
+- [Hur man skapar taggade PDF‑filer med Aspose.PDF för .NET&#58; Förbättra tillgänglighet](/pdf/sv/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Skapa och hantera taggade PDF‑filer med Aspose.PDF för .NET&#58; Förbättra tillgänglighet och SEO](/pdf/sv/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Skapa & validera taggade PDF‑filer för tillgänglighet med Aspose.PDF för .NET](/pdf/sv/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)

@@ -277,6 +277,6 @@ namespace HeicToPdfDemo
 
 このガイドで示した手法を基に、以下のチュートリアルでは密接に関連するトピックを取り上げています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Aspose.PDF for .NET を使用して PDF に画像ヘッダーを追加する方法：ステップバイステップガイド](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET を使用して PDF に画像スタンプを追加する方法：ステップバイステップガイド](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Aspose.PDF .NET を使用して PDF フッターに画像スタンプを追加する方法：ステップバイステップガイド](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Aspose.PDF for .NET を使用して PDF に画像ヘッダーを追加する方法：ステップバイステップガイド](/pdf/ja/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET を使用して PDF に画像スタンプを追加する方法：ステップバイステップガイド](/pdf/ja/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF .NET を使用して PDF フッターに画像スタンプを追加する方法：ステップバイステップガイド](/pdf/ja/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

@@ -179,5 +179,5 @@ using (var doc = new Document())
 
 ## Похожие руководства
 
-- [Создание PDF‑документа с Aspose.PDF – Добавление страницы, фигуры и сохранение](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Создание тегированных PDF с Aspose.PDF для .NET: Полное руководство по улучшению доступности и структуры документа](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
+- [Создание PDF‑документа с Aspose.PDF – Добавление страницы, фигуры и сохранение](/pdf/ru/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Создание тегированных PDF с Aspose.PDF для .NET: Полное руководство по улучшению доступности и структуры документа](/pdf/ru/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)

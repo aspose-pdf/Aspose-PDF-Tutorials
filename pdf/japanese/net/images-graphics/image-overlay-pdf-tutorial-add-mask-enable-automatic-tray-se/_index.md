@@ -266,6 +266,6 @@ Aspose.Pdf や PDF 印刷に関するさらに詳しい質問がありますか�
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能をマスターしたり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.PDF for .NET を使用して PDF に画像スタンプを追加する完全ガイド](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET を使用して PDF に画像ヘッダーを追加するステップバイステップガイド](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Aspose.PDF .NET で C# を使い PDF に画像フッターを追加する方法](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [Aspose.PDF for .NET を使用して PDF に画像スタンプを追加する完全ガイド](/pdf/ja/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET を使用して PDF に画像ヘッダーを追加するステップバイステップガイド](/pdf/ja/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Aspose.PDF .NET で C# を使い PDF に画像フッターを追加する方法](/pdf/ja/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

@@ -209,5 +209,5 @@ Yasal belge iş akışınızı otomatikleştirmeye hazır mısınız? Kodu derle
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [PDF Belgesi Oluştur C# – Bates Numaralandırması Ekle](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [Bates Numaralandırması PDF – PDF Sayfalarını Numaralandırma Adım Adım Kılavuzu](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [PDF Belgesi Oluştur C# – Bates Numaralandırması Ekle](/pdf/tr/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [Bates Numaralandırması PDF – PDF Sayfalarını Numaralandırma Adım Adım Kılavuzu](/pdf/tr/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

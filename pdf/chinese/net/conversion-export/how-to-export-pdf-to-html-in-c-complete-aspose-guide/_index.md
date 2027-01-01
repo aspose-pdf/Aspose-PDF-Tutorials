@@ -281,6 +281,6 @@ class PdfToHtmlExporter
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索替代实现方案：
 
-- [使用 Aspose.PDF for .NET 将 PDF 转换为 HTML：流输出指南](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [使用 Aspose.PDF for .NET 将 PDF 转换为 HTML：在 TTF 与 WOFF 格式中保留字体](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
-- [使用 Aspose.PDF 将 HTML 转换为 PDF（C# 完整指南）](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [使用 Aspose.PDF for .NET 将 PDF 转换为 HTML：流输出指南](/pdf/zh/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [使用 Aspose.PDF for .NET 将 PDF 转换为 HTML：在 TTF 与 WOFF 格式中保留字体](/pdf/zh/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
+- [使用 Aspose.PDF 将 HTML 转换为 PDF（C# 完整指南）](/pdf/zh/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)

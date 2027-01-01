@@ -227,6 +227,6 @@ Con este conocimiento puedes reducir PDFs al vuelo, mejorar los tiempos de desca
 
 ## Tutoriales relacionados
 
-- [Desincrustar fuentes en PDFs usando Aspose.PDF para .NET&#58; reducir tamaño de archivo y mejorar rendimiento](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [Cómo incrustar y subestablecer fuentes en PDFs usando Aspose.PDF para .NET - Guía completa](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [Cómo eliminar todos los archivos adjuntos de un PDF usando Aspose.PDF .NET&#58; Guía completa](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Desincrustar fuentes en PDFs usando Aspose.PDF para .NET&#58; reducir tamaño de archivo y mejorar rendimiento](/pdf/es/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [Cómo incrustar y subestablecer fuentes en PDFs usando Aspose.PDF para .NET - Guía completa](/pdf/es/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [Cómo eliminar todos los archivos adjuntos de un PDF usando Aspose.PDF .NET&#58; Guía completa](/pdf/es/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

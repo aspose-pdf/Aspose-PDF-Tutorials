@@ -262,5 +262,5 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C# で OpenAI クライアントを作成し PDF 要約を生成する方法](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [C# で Aspose.Pdf.AI を使用して PDF を要約に変換する方法](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [C# で OpenAI クライアントを作成し PDF 要約を生成する方法](/pdf/ja/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [C# で Aspose.Pdf.AI を使用して PDF を要約に変換する方法](/pdf/ja/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
