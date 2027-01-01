@@ -223,4 +223,4 @@ Van egy saját ötleted, amit meg szeretnél osztani? Írj egy megjegyzést alá
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan adjunk hozzá és nyerjünk ki PDF űrlapmezőket az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Hogyan adjunk hozzá és nyerjünk ki PDF űrlapmezőket az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/hu/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)

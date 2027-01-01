@@ -239,5 +239,5 @@ Si tienes curiosidad por otras tareas relacionadas con PDF—como extraer archiv
 
 ## Tutoriales relacionados
 
-- [verificar firma PDF en C# – Guía completa para validar firma digital PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Domina Aspose.PDF .NET: Cómo verificar firmas digitales en archivos PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [verificar firma PDF en C# – Guía completa para validar firma digital PDF](/pdf/es/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Domina Aspose.PDF .NET: Cómo verificar firmas digitales en archivos PDF](/pdf/es/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

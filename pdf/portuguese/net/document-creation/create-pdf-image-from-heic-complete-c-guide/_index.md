@@ -274,6 +274,6 @@ Sinta‑se à vontade para experimentar, compartilhar suas descobertas ou fazer 
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Adicionar um Cabeçalho de Imagem a PDFs Usando Aspose.PDF para .NET: Um Guia Passo a Passo](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Como Adicionar um Carimbo de Imagem a um PDF Usando Aspose.PDF para .NET: Um Guia Passo a Passo](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Adicionar Carimbo de Imagem ao Rodapé de PDF Usando Aspose.PDF .NET: Um Guia Passo a Passo](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Como Adicionar um Cabeçalho de Imagem a PDFs Usando Aspose.PDF para .NET: Um Guia Passo a Passo](/pdf/pt/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Como Adicionar um Carimbo de Imagem a um PDF Usando Aspose.PDF para .NET: Um Guia Passo a Passo](/pdf/pt/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Adicionar Carimbo de Imagem ao Rodapé de PDF Usando Aspose.PDF .NET: Um Guia Passo a Passo](/pdf/pt/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

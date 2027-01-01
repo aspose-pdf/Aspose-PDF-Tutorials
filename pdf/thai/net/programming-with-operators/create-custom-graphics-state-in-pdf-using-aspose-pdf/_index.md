@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: สร้างสถานะกราฟิกแบบกำหนดเองใน PDF ด้วย Aspose.Pdf เรียนรู้วิธีแก้ไขทรัพยากร
   PDF และเพิ่มความโปร่งใสให้ PDF เพียงไม่กี่ขั้นตอน.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -238,5 +238,5 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
-- [วิธีสร้างตารางแบบกำหนดเองใน PDF ด้วย Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [วิธีสร้างตารางแบบกำหนดเองใน PDF ด้วย Aspose.PDF .NET](/pdf/th/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [สร้างตรา PDF แบบกำหนดเอง Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

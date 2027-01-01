@@ -201,6 +201,6 @@ Dưới đây là chương trình hoàn chỉnh, sẵn sàng sao chép‑dán. N
 
 ## Các Hướng Dẫn Liên Quan
 
-- [Tạo Form PDF Tương Tác với Aspose.PDF Java: Hướng Dẫn Toàn Diện](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
+- [Tạo Form PDF Tương Tác với Aspose.PDF Java: Hướng Dẫn Toàn Diện](/pdf/vi/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Tạo Dấu Ấn PDF Tùy Chỉnh Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Tạo Bảng Tùy Chỉnh Trong PDF Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)

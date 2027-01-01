@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Aspose.PDF for .NET을 사용하여 PDF를 효율적으로 관리하는 방법을 알아보세요. 이 자세한 가이드를 통해 PDF 파일을 원활하게 추가, 추출, 분할하는 방법을 알아보세요."
 "title": "Aspose.PDF를 사용하여 .NET에서 PDF 조작을 마스터하는 포괄적인 가이드"

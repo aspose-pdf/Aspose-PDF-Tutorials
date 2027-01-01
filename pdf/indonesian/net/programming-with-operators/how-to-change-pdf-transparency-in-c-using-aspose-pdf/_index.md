@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: Pelajari cara mengubah transparansi PDF di C# dengan Aspose.Pdf. Panduan
   langkah demi langkah ini mencakup opasitas PDF, mode perpaduan, dan penyuntingan
   keadaan grafis.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -157,4 +157,4 @@ Berikut adalah program lengkap yang dapat Anda salin‑tempel ke proyek Console 
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ubah Opacity PDF dengan Aspose.PDF – Panduan C# Lengkap](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
+- [Ubah Opacity PDF dengan Aspose.PDF – Panduan C# Lengkap](/pdf/id/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)

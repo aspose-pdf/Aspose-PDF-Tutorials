@@ -217,6 +217,6 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [สร้างและเติมสี่เหลี่ยมใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [วิธีสร้างเส้นประใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [วิธีเพิ่มหน้าว่างที่ส่วนท้ายของ PDF ด้วย Aspose.PDF for .NET | คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [สร้างและเติมสี่เหลี่ยมใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/th/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [วิธีสร้างเส้นประใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/th/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [วิธีเพิ่มหน้าว่างที่ส่วนท้ายของ PDF ด้วย Aspose.PDF for .NET | คู่มือขั้นตอนโดยละเอียด](/pdf/th/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

@@ -233,6 +233,6 @@ You
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετικά θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή HTML σε PDF σε C# χρησιμοποιώντας Aspose.PDF: Πλήρης Οδηγός](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-- [Μετατροπή PDF σε HTML χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Εξόδου Ροής](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Μετατροπή PDF σε HTML σε .NET με Προσαρμοσμένες Διαδρομές Εικόνων Χρησιμοποιώντας Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Μετατροπή HTML σε PDF σε C# χρησιμοποιώντας Aspose.PDF: Πλήρης Οδηγός](/pdf/el/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Μετατροπή PDF σε HTML χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Εξόδου Ροής](/pdf/el/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Μετατροπή PDF σε HTML σε .NET με Προσαρμοσμένες Διαδρομές Εικόνων Χρησιμοποιώντας Aspose.PDF](/pdf/el/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)

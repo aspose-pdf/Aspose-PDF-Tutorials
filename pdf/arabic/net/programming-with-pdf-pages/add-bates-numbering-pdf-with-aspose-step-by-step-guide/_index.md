@@ -258,6 +258,6 @@ Document pdfDocument = new Document("input.pdf");
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إضافة وتخصيص أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | دليل معالجة المستندات](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [كيفية إضافة صفحة فارغة في نهاية ملف PDF باستخدام Aspose.PDF لـ .NET | دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [كيفية إضافة وتخصيص أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | دليل معالجة المستندات](/pdf/ar/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [كيفية إضافة صفحة فارغة في نهاية ملف PDF باستخدام Aspose.PDF لـ .NET | دليل خطوة بخطوة](/pdf/ar/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/ar/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

@@ -248,5 +248,5 @@ Neváhejte experimentovat s více podpisy, vlastní logikou validace nebo altern
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [ověřit PDF podpis v C# – Kompletní průvodce validací digitálního podpisu PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [ověřit PDF podpis v C# – Kompletní průvodce validací digitálního podpisu PDF](/pdf/cs/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Ověřit digitální podpis](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

@@ -232,6 +232,6 @@ Właśnie odkryłeś **how to redact PDF** przy użyciu Aspose.Pdf, dowiedziałe
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak usunąć adnotacje PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [Jak usunąć określone metadane z PDF przy użyciu Aspose.PDF dla Java: Kompletny przewodnik](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [Jak usunąć wszystkie załączniki z PDF przy użyciu Aspose.PDF .NET: Kompletny przewodnik](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Jak usunąć adnotacje PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/pl/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [Jak usunąć określone metadane z PDF przy użyciu Aspose.PDF dla Java: Kompletny przewodnik](/pdf/pl/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [Jak usunąć wszystkie załączniki z PDF przy użyciu Aspose.PDF .NET: Kompletny przewodnik](/pdf/pl/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

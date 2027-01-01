@@ -203,6 +203,6 @@ Pruébalo en tu propio proyecto—cambia las rutas de archivo, ajusta el formato
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir PDFs a XML usando Aspose.PDF para Java: Guía paso a paso](/pdf/english/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-- [Cómo convertir PDF a Excel usando Aspose.PDF para Java | Guía paso a paso](/pdf/english/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
-- [Cómo convertir PDF a EMF usando Aspose.PDF para Java: Guía completa](/pdf/english/java/conversion-export/convert-pdf-to-emf-aspose-java/)
+- [Cómo convertir PDFs a XML usando Aspose.PDF para Java: Guía paso a paso](/pdf/es/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
+- [Cómo convertir PDF a Excel usando Aspose.PDF para Java | Guía paso a paso](/pdf/es/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
+- [Cómo convertir PDF a EMF usando Aspose.PDF para Java: Guía completa](/pdf/es/java/conversion-export/convert-pdf-to-emf-aspose-java/)

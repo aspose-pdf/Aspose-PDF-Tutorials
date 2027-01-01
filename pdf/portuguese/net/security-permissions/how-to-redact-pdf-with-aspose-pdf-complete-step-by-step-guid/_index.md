@@ -232,6 +232,6 @@ Sinta‑se à vontade para experimentar, ajustar os tamanhos dos retângulos ou 
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como Remover Anotações de PDF Usando Aspose.PDF para .NET&#58; Um Guia Completo](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [Como Remover Metadados Específicos de PDFs Usando Aspose.PDF para Java&#58; Um Guia Abrangente](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [Como Remover Todos os Anexos de um PDF Usando Aspose.PDF .NET&#58; Um Guia Abrangente](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Como Remover Anotações de PDF Usando Aspose.PDF para .NET&#58; Um Guia Completo](/pdf/pt/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [Como Remover Metadados Específicos de PDFs Usando Aspose.PDF para Java&#58; Um Guia Abrangente](/pdf/pt/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [Como Remover Todos os Anexos de um PDF Usando Aspose.PDF .NET&#58; Um Guia Abrangente](/pdf/pt/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

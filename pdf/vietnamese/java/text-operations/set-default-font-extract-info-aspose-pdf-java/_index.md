@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thiết lập phông chữ mặc định và trích xuất siêu dữ liệu như số trang từ PDF bằng Aspose.PDF cho Java. Nâng cao khả năng xử lý tài liệu của bạn bằng các giải pháp tự động này."
 "title": "Đặt Phông chữ Mặc định & Trích xuất Thông tin PDF Sử dụng Aspose.PDF Java"

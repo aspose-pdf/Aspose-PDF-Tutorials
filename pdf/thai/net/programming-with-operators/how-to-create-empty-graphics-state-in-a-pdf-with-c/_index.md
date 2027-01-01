@@ -232,6 +232,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [วิธีสร้างเส้นประใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [วิธีลบกราฟิกจาก PDF ด้วย Aspose.PDF .NET: คู่มือเต็ม](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [สร้างและเติมสี่เหลี่ยมใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [วิธีสร้างเส้นประใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/th/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [วิธีลบกราฟิกจาก PDF ด้วย Aspose.PDF .NET: คู่มือเต็ม](/pdf/th/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [สร้างและเติมสี่เหลี่ยมใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/th/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

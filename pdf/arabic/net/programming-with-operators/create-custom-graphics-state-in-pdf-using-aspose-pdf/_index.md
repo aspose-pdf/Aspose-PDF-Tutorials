@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: إنشاء حالة رسومات مخصصة في PDF باستخدام Aspose.Pdf. تعلم كيفية تعديل
   موارد PDF وإضافة شفافية إلى PDF في بضع خطوات فقط.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -238,5 +238,5 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء جداول مخصصة في PDFs باستخدام Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [كيفية إنشاء جداول مخصصة في PDFs باستخدام Aspose.PDF .NET](/pdf/ar/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [إنشاء طوابع PDF مخصصة Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

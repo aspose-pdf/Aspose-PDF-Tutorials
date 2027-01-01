@@ -278,6 +278,6 @@ Denemekten çekinmeyin, bulgularınızı paylaşın veya yorumlarda sorular soru
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.PDF for .NET Kullanarak PDF'lere Görüntü Başlığı Ekleme: Adım Adım Kılavuz](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET Kullanarak PDF'ye Görüntü Damgası Ekleme: Adım Adım Kılavuz](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Aspose.PDF .NET Kullanarak PDF Altbilgiye Görüntü Damgası Ekleme: Adım Adım Kılavuz](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF'lere Görüntü Başlığı Ekleme: Adım Adım Kılavuz](/pdf/tr/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF'ye Görüntü Damgası Ekleme: Adım Adım Kılavuz](/pdf/tr/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF .NET Kullanarak PDF Altbilgiye Görüntü Damgası Ekleme: Adım Adım Kılavuz](/pdf/tr/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

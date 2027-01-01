@@ -201,6 +201,6 @@ Summary saved to Summary_out.pdf
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Извлечение и конвертация регионов PDF в изображения с Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Извлечение и конвертация регионов PDF Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Извлечение и конвертация регионов PDF Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Извлечение и конвертация регионов PDF в изображения с Aspose.PDF](/pdf/ru/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Извлечение и конвертация регионов PDF Aspose Net](/pdf/ru/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Извлечение и конвертация регионов PDF Aspose Net](/pdf/ru/net/images-graphics/extract-convert-pdf-regions-aspose-net/)

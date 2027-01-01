@@ -215,6 +215,6 @@ Happy coding!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
 
-- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/ja/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/ja/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [How to Add a Text Stamp to PDF Using Aspose.PDF .NET&#58; Comprehensive Guide](/pdf/ja/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Aggiungi trasparenza al PDF con Aspose.PDF per .NET, modifica le risorse
   PDF e salva i file PDF modificati in un unico esempio eseguibile.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -191,6 +191,6 @@ Apri `output.pdf` in qualsiasi visualizzatore PDF (Adobe Reader, Chrome, ecc.) e
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Aggiungere trasparenza a PDF con Aspose.PDF – Guida completa C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
-- [Come aggiungere timbri di pagina nei PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Come aggiungere immagini ai PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
+- [Aggiungere trasparenza a PDF con Aspose.PDF – Guida completa C#](/pdf/it/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
+- [Come aggiungere timbri di pagina nei PDF usando Aspose.PDF per .NET: Guida completa](/pdf/it/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Come aggiungere immagini ai PDF usando Aspose.PDF per .NET: Guida completa](/pdf/it/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)

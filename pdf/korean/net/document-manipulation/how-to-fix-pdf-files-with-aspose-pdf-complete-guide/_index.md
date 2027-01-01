@@ -202,6 +202,6 @@ IsPdfValid(outputPath);
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to Repair PDF Files – Complete C# Guide with Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [How to Merge PDF Files Using Aspose.PDF for .NET&#58; Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [How to Append PDF Files Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [How to Repair PDF Files – Complete C# Guide with Aspose.Pdf](/pdf/ko/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [How to Merge PDF Files Using Aspose.PDF for .NET&#58; Stream Concatenation and Logical Structure Preservation](/pdf/ko/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [How to Append PDF Files Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/ko/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

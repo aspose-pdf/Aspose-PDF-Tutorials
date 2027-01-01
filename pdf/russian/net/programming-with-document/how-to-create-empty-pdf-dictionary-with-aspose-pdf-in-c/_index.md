@@ -217,6 +217,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создание и заполнение прямоугольников в PDF с помощью Aspose.PDF для .NET: пошаговое руководство](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [Как создать пунктирные линии в PDF с помощью Aspose.PDF для .NET: пошаговое руководство](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Как добавить пустую страницу в конец PDF с помощью Aspose.PDF для .NET | пошаговое руководство](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Создание и заполнение прямоугольников в PDF с помощью Aspose.PDF для .NET: пошаговое руководство](/pdf/ru/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Как создать пунктирные линии в PDF с помощью Aspose.PDF для .NET: пошаговое руководство](/pdf/ru/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Как добавить пустую страницу в конец PDF с помощью Aspose.PDF для .NET | пошаговое руководство](/pdf/ru/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

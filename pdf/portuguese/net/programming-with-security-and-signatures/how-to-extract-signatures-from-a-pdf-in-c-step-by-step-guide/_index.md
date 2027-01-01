@@ -238,6 +238,6 @@ Sinta‑se à vontade para adaptar o código ao seu fluxo de trabalho específic
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como implementar assinaturas digitais em .NET com Aspose.PDF: Um guia abrangente](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
-- [Dominando Aspose.PDF .NET: Como verificar assinaturas digitais em arquivos PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Como remover assinaturas digitais de PDF usando Aspose.PDF .NET | Guia completo](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [Como implementar assinaturas digitais em .NET com Aspose.PDF: Um guia abrangente](/pdf/pt/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
+- [Dominando Aspose.PDF .NET: Como verificar assinaturas digitais em arquivos PDF](/pdf/pt/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Como remover assinaturas digitais de PDF usando Aspose.PDF .NET | Guia completo](/pdf/pt/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

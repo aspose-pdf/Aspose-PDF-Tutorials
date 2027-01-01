@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 PDF에서 기본 글꼴을 설정하고 페이지 수와 같은 메타데이터를 추출하는 방법을 알아보세요. 이러한 자동화 솔루션으로 문서 처리 성능을 향상시키세요."
 "title": "Aspose.PDF Java를 사용하여 기본 글꼴 설정 및 PDF 정보 추출"

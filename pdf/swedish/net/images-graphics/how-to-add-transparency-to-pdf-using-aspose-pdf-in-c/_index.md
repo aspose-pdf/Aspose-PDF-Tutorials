@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Lägg till transparens i PDF med Aspose.PDF för .NET, redigera PDF‑resurser
   och spara modifierade PDF‑filer i ett enda körbart exempel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -191,6 +191,6 @@ Slutligen skriver du det ändrade dokumentet till en ny fil. `Save`‑metoden ha
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till transparens i PDF med Aspose.PDF – Komplett C#‑guide](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
-- [Hur man lägger till sidstämplar i PDF‑filer med Aspose.PDF för .NET: En komplett guide](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Hur man lägger till bilder i PDF‑filer med Aspose.PDF för .NET: En komplett guide](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
+- [Lägg till transparens i PDF med Aspose.PDF – Komplett C#‑guide](/pdf/sv/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
+- [Hur man lägger till sidstämplar i PDF‑filer med Aspose.PDF för .NET: En komplett guide](/pdf/sv/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Hur man lägger till bilder i PDF‑filer med Aspose.PDF för .NET: En komplett guide](/pdf/sv/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)

@@ -249,6 +249,6 @@ Selamat coding, dan jangan ragu meninggalkan komentar jika Anda mengalami kendal
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengonversi PDF ke XML Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Cara Mengonversi Halaman PDF ke Gambar Menggunakan Aspose.PDF untuk .NET (Panduan Langkah demi Langkah)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [Cara Mengonversi PDF ke TIFF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [Cara Mengonversi PDF ke XML Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/id/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Cara Mengonversi Halaman PDF ke Gambar Menggunakan Aspose.PDF untuk .NET (Panduan Langkah demi Langkah)](/pdf/id/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Cara Mengonversi PDF ke TIFF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/id/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Pelajari cara mengatur ulang beberapa halaman PDF ke dalam tata letak baru secara efisien menggunakan metode MakeNUp Aspose.PDF .NET. Ideal untuk buletin, brosur, dan laporan."
 "title": "Kuasai Metode MakeNUp Aspose.PDF .NET untuk Tata Letak PDF yang Efisien"

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: إنشاء مستند PDF في C# مع دليل خطوة بخطوة. تعلم كيفية إضافة صفحات إلى
   PDF، وكيفية ربط الحقول، وحفظ PDF باستخدام C# دون عناء.
-draft: false
 keywords:
 - create pdf document
 - add pages to pdf

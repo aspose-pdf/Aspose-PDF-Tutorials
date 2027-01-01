@@ -232,6 +232,6 @@ namespace PdfRedactionDemo
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [How to Remove PDF Annotations Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [How to Remove Specific Metadata from PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [How to Remove PDF Annotations Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/th/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [How to Remove Specific Metadata from PDFs Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/th/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [How to Remove All Attachments from a PDF Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/th/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

@@ -233,6 +233,6 @@ Chúc bạn vui vẻ khi làm việc với PDF, và hãy tự do khám phá các
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo đường nét đứt trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Cách xóa đồ họa khỏi PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Tạo và tô hình chữ nhật trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Cách tạo đường nét đứt trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/vi/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Cách xóa đồ họa khỏi PDF bằng Aspose.PDF .NET: Hướng dẫn đầy đủ](/pdf/vi/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Tạo và tô hình chữ nhật trong PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/vi/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

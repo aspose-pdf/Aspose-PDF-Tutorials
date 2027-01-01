@@ -207,5 +207,5 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [สร้างเอกสาร PDF C# – เพิ่มหมายเลขบาเตส](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [เพิ่มหมายเลขบาเตส PDF – คู่มือขั้นตอนต่อขั้นตอนในการใส่หมายเลขหน้า PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [สร้างเอกสาร PDF C# – เพิ่มหมายเลขบาเตส](/pdf/th/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [เพิ่มหมายเลขบาเตส PDF – คู่มือขั้นตอนต่อขั้นตอนในการใส่หมายเลขหน้า PDF](/pdf/th/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

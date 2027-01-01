@@ -238,5 +238,5 @@ Sonraki meydan okumaya hazır mısınız? Bu tekniği **Aspose.Pdf opacity** ile
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose.PDF ile PDF Saydamlığını Değiştirme – Tam C# Rehberi](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-- [C# ile Aspose.Pdf kullanarak PDF şeffaflığını nasıl değiştirebilirsiniz](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
+- [Aspose.PDF ile PDF Saydamlığını Değiştirme – Tam C# Rehberi](/pdf/tr/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
+- C# ile Aspose.Pdf kullanarak PDF şeffaflığını nasıl değiştirebilirsiniz

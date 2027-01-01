@@ -234,6 +234,6 @@ Máte vlastní nápad, který zkoušíte? Podělte se o něj v komentářích a 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit označené PDF pomocí Aspose.PDF pro .NET: Zlepšení přístupnosti](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-- [Vytváření a správa označených PDF pomocí Aspose.PDF pro .NET: Zlepšení přístupnosti a SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Vytvoření a validace označených PDF pro přístupnost pomocí Aspose.PDF pro .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
+- [Jak vytvořit označené PDF pomocí Aspose.PDF pro .NET: Zlepšení přístupnosti](/pdf/cs/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Vytváření a správa označených PDF pomocí Aspose.PDF pro .NET: Zlepšení přístupnosti a SEO](/pdf/cs/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Vytvoření a validace označených PDF pro přístupnost pomocí Aspose.PDF pro .NET](/pdf/cs/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)

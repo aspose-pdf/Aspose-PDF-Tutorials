@@ -191,6 +191,6 @@ Feel free to experiment with different opacity values, blend modes, and resource
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.Pdf를 사용하여 PDF에 스탬프 추가하기 – 단계별 가이드](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Aspose.PDF for .NET를 사용하여 PDF에 이미지 추가하기: 단계별 가이드](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Aspose.PDF .NET를 사용하여 PDF에서 그래픽 제거하기: 완전 가이드](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Aspose.Pdf를 사용하여 PDF에 스탬프 추가하기 – 단계별 가이드](/pdf/ko/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Aspose.PDF for .NET를 사용하여 PDF에 이미지 추가하기: 단계별 가이드](/pdf/ko/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Aspose.PDF .NET를 사용하여 PDF에서 그래픽 제거하기: 완전 가이드](/pdf/ko/net/images-graphics/remove-graphics-aspose-pdf-net/)

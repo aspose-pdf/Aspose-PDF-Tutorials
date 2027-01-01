@@ -249,4 +249,4 @@ Tem perguntas sobre um caso de borda específico, ou quer ver como **verify digi
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Aspose Pdf Net Verificar Assinatura Digital](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Aspose Pdf Net Verificar Assinatura Digital](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Aspose Pdf Net Verificar Assinatura Digital](/pdf/pt/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

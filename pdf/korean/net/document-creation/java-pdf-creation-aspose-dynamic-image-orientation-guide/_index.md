@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET을 사용하여 Java 기반 PDF 생성을 자동화하고 치수에 따라 이미지 방향을 동적으로 조정하는 방법을 알아보세요."
 "title": ".NET 개발자를 위한 Aspose의 동적 이미지 방향 가이드를 활용한 Java PDF 생성"

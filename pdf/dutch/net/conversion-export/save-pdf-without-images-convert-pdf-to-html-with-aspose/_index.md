@@ -237,6 +237,6 @@ Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [PDF naar HTML-conversie met Aspose.PDF .NET: afbeeldingen opslaan als externe PNG's](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [PDF naar HTML converteren in .NET met aangepaste afbeeldingspaden met Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-- [Uitgebreide gids: PDF naar HTML converteren met Aspose.PDF .NET met aangepaste strategieën](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
+- [PDF naar HTML-conversie met Aspose.PDF .NET: afbeeldingen opslaan als externe PNG's](/pdf/nl/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
+- [PDF naar HTML converteren in .NET met aangepaste afbeeldingspaden met Aspose.PDF](/pdf/nl/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Uitgebreide gids: PDF naar HTML converteren met Aspose.PDF .NET met aangepaste strategieën](/pdf/nl/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)

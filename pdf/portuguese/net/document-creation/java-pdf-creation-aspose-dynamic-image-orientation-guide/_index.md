@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-10"
 "description": "Aprenda a automatizar a criação de PDF baseada em Java usando o Aspose.PDF para .NET, ajustando dinamicamente a orientação da imagem com base nas dimensões."
 "title": "Guia de criação de PDF em Java com orientação dinâmica de imagem Aspose para desenvolvedores .NET"

@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Buat PDF ringkasan menggunakan Aspose.Pdf.AI dan OpenAI dalam C#. Pelajari
   cara mengatur kunci API OpenAI, menghasilkan ringkasan PDF, dan menyesuaikan opsi.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,5 +249,5 @@ class Program
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat klien OpenAI dan menghasilkan ringkasan PDF dalam C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Hasilkan PDF ringkasan dengan Aspose.Pdf.AI API dalam C# – panduan langkah demi langkah](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
+- [Cara membuat klien OpenAI dan menghasilkan ringkasan PDF dalam C#](/pdf/id/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Hasilkan PDF ringkasan dengan Aspose.Pdf.AI API dalam C# – panduan langkah demi langkah](/pdf/id/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

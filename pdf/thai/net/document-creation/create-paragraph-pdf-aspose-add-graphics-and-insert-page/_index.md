@@ -169,6 +169,6 @@ graphic state ช่วยให้คุณควบคุมคุณสมบ
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า, รูปร่าง & บันทึก](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [วิธีสร้าง PDF ใน C# – เพิ่มหน้า, วาดสี่เหลี่ยม & บันทึก](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [วิธีเพิ่มหน้าว่างที่ท้าย PDF ด้วย Aspose.PDF for .NET | คู่มือขั้นตอน](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า, รูปร่าง & บันทึก](/pdf/th/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [วิธีสร้าง PDF ใน C# – เพิ่มหน้า, วาดสี่เหลี่ยม & บันทึก](/pdf/th/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [วิธีเพิ่มหน้าว่างที่ท้าย PDF ด้วย Aspose.PDF for .NET | คู่มือขั้นตอน](/pdf/th/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

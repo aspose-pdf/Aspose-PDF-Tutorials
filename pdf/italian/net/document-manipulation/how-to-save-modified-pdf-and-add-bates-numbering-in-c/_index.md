@@ -241,5 +241,5 @@ Sentiti libero di sperimentare con prefissi, numeri di partenza o geometrie dell
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Come aggiungere una forma a PDF con Aspose.PDF in C# – Guida passo‑passo](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Creare documento PDF con Aspose.PDF – Aggiungere pagina, forma e salvare](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Come aggiungere una forma a PDF con Aspose.PDF in C# – Guida passo‑passo](/pdf/it/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Creare documento PDF con Aspose.PDF – Aggiungere pagina, forma e salvare](/pdf/it/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

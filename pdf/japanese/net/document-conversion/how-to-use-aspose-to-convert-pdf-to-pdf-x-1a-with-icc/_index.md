@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Aspose を使用して ICC プロファイルを指定しながら PDF を PDF/X‑1A に変換する方法。PDF 変換オプション、ICC
   の追加方法、C# での Aspose PDF の読み込みについて学びます。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -141,6 +141,6 @@ Putting the three steps together yields a self‑contained program you can copy�
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose PDF 変換で ICC を設定する方法 – 完全ガイド](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
-- [Aspose.PDF for Java を使用した PDF を PDF/A に変換する方法 – ステップバイステップガイド](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Aspose.PDF for .NET で PDF 変換の進行状況を追跡する方法 – ステップバイステップガイド](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Aspose PDF 変換で ICC を設定する方法 – 完全ガイド](/pdf/ja/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
+- [Aspose.PDF for Java を使用した PDF を PDF/A に変換する方法 – ステップバイステップガイド](/pdf/ja/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
+- [Aspose.PDF for .NET で PDF 変換の進行状況を追跡する方法 – ステップバイステップガイド](/pdf/ja/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

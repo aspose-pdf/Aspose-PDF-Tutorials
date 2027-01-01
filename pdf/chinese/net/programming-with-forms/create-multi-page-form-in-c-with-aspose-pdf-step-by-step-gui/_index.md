@@ -220,4 +220,4 @@ class Program
 
 以下教程与本指南紧密相关，基于相同技术实现，提供完整代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [How to Add and Extract PDF Form Fields Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/zh/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)

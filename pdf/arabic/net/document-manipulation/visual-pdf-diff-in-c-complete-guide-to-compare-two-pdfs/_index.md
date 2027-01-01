@@ -240,5 +240,5 @@ class VisualPdfDiffDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تمييز النص في ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
-- [تشفير وفك تشفير ملفات PDF باستخدام Aspose.PDF for .NET: احمِ مستنداتك بسهولة](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
+- [كيفية تمييز النص في ملفات PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/ar/net/text-operations/highlight-text-aspose-pdf-net/)
+- [تشفير وفك تشفير ملفات PDF باستخدام Aspose.PDF for .NET: احمِ مستنداتك بسهولة](/pdf/ar/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)

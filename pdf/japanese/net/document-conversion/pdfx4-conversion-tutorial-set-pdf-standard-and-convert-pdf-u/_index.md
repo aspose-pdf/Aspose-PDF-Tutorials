@@ -212,6 +212,6 @@ Happy coding, and enjoy the confidence that comes with PDF/X‑4 compliant outpu
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Convert PDF/A to Standard PDF Using Aspose.PDF .NET : A Comprehensive Guide](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
-- [How to Set an Expiry Date on PDFs Using Aspose.PDF for .NET (C# Tutorial)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
-- [Comprehensive Guide&#58; Convert PDF to TIFF Using Aspose.PDF .NET for Seamless Document Conversion](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
+- [Convert PDF/A to Standard PDF Using Aspose.PDF .NET : A Comprehensive Guide](/pdf/ja/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
+- [How to Set an Expiry Date on PDFs Using Aspose.PDF for .NET (C# Tutorial)](/pdf/ja/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
+- [Comprehensive Guide&#58; Convert PDF to TIFF Using Aspose.PDF .NET for Seamless Document Conversion](/pdf/ja/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)

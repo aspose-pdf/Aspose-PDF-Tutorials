@@ -258,6 +258,6 @@ class Program
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je gestippelde lijnen maakt in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Hoe je graphics verwijdert uit PDF's met Aspose.PDF .NET: Een complete gids](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Hoe je multi‑layer PDF's maakt met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Hoe je gestippelde lijnen maakt in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Hoe je graphics verwijdert uit PDF's met Aspose.PDF .NET: Een complete gids](/pdf/nl/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Hoe je multi‑layer PDF's maakt met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/nl/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)

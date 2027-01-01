@@ -202,6 +202,6 @@ Summary saved to Summary_out.pdf
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα επεξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/el/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Extract Convert Pdf Regions Aspose Net](/pdf/el/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Extract Convert Pdf Regions Aspose Net](/pdf/el/net/images-graphics/extract-convert-pdf-regions-aspose-net/)

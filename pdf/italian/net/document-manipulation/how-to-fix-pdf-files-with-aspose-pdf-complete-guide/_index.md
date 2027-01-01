@@ -202,6 +202,6 @@ Di seguito trovi il programma completo che incorpora tutte le migliori pratiche 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come riparare i file PDF – Guida completa C# con Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [Come unire i file PDF usando Aspose.PDF per .NET: concatenazione di stream e preservazione della struttura logica](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [Come aggiungere file PDF usando Aspose.PDF per .NET: guida completa](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [Come riparare i file PDF – Guida completa C# con Aspose.Pdf](/pdf/it/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [Come unire i file PDF usando Aspose.PDF per .NET: concatenazione di stream e preservazione della struttura logica](/pdf/it/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [Come aggiungere file PDF usando Aspose.PDF per .NET: guida completa](/pdf/it/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

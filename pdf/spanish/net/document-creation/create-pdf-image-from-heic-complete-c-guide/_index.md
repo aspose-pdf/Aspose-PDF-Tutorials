@@ -274,6 +274,6 @@ A continuación, intenta ampliar el script: genera un PDF multipágina donde cad
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo añadir un encabezado de imagen a PDFs usando Aspose.PDF para .NET&#58; Guía paso a paso](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Cómo añadir un sello de imagen a un PDF usando Aspose.PDF para .NET&#58; Guía paso a paso](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Añadir sello de imagen al pie de página PDF usando Aspose.PDF .NET&#58; Guía paso a paso](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Cómo añadir un encabezado de imagen a PDFs usando Aspose.PDF para .NET&#58; Guía paso a paso](/pdf/es/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Cómo añadir un sello de imagen a un PDF usando Aspose.PDF para .NET&#58; Guía paso a paso](/pdf/es/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Añadir sello de imagen al pie de página PDF usando Aspose.PDF .NET&#58; Guía paso a paso](/pdf/es/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

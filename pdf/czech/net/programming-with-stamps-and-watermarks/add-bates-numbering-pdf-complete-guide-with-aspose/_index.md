@@ -233,6 +233,6 @@ Nyní každá stránka bude obsahovat `2023-CASE-00123`, `2023-CASE-00124` atd. 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přidat a přizpůsobit čísla stránek v PDF pomocí Aspose.PDF pro .NET \| Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Jak přidat razítka s čísly stránek v PDF pomocí Aspose.PDF pro .NET \| Vodoznaky a pozadí](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Přidání čísel stránek do PDF pomocí FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [Jak přidat a přizpůsobit čísla stránek v PDF pomocí Aspose.PDF pro .NET \| Průvodce manipulací s dokumenty](/pdf/cs/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Jak přidat razítka s čísly stránek v PDF pomocí Aspose.PDF pro .NET \| Vodoznaky a pozadí](/pdf/cs/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Přidání čísel stránek do PDF pomocí FloatingBox](/pdf/cs/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

@@ -248,6 +248,6 @@ Har du fler scenarier du är nyfiken på? Lämna en kommentar, och lycka till me
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man ställer in bildstorlek i en PDF med Aspose.PDF för .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Hur man lägger till en bildstämpel i en PDF med Aspose.PDF för .NET&#58; En omfattande guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Hur man extraherar bildinformation från PDF:er med Aspose.PDF för .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Hur man ställer in bildstorlek i en PDF med Aspose.PDF för .NET](/pdf/sv/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Hur man lägger till en bildstämpel i en PDF med Aspose.PDF för .NET&#58; En omfattande guide](/pdf/sv/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Hur man extraherar bildinformation från PDF:er med Aspose.PDF för .NET](/pdf/sv/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

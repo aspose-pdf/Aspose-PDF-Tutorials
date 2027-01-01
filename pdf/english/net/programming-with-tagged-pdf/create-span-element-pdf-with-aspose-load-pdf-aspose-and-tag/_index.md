@@ -236,6 +236,6 @@ Got a twist you’re trying out? Share it in the comments, and happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-- [Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility](/pdf/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO](/pdf/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET](/pdf/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)

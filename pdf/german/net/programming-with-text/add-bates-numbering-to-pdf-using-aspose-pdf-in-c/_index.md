@@ -209,5 +209,5 @@ Bereit, Ihren juristischen Dokumenten‑Workflow zu automatisieren? Fügen Sie d
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF-Dokument in C# erstellen – Bates-Nummerierung hinzufügen](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [Bates-Nummerierung zu PDF hinzufügen – Schritt‑für‑Schritt‑Leitfaden zum Nummerieren von PDF‑Seiten](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [PDF-Dokument in C# erstellen – Bates-Nummerierung hinzufügen](/pdf/de/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [Bates-Nummerierung zu PDF hinzufügen – Schritt‑für‑Schritt‑Leitfaden zum Nummerieren von PDF‑Seiten](/pdf/de/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

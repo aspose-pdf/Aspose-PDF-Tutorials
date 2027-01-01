@@ -235,6 +235,6 @@ If you hit any
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [PDF ファイルにレイヤーを追加](/pdf/english/net/programming-with-document/addlayers/)
-- [Aspose.PDF for .NET を使用した PDF へのカラフルなラインレイヤー追加: 包括的ガイド](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [Aspose.PDF for Java で PDF レイヤーを作成する方法 – ステップバイステップガイド](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [PDF ファイルにレイヤーを追加](/pdf/ja/net/programming-with-document/addlayers/)
+- [Aspose.PDF for .NET を使用した PDF へのカラフルなラインレイヤー追加: 包括的ガイド](/pdf/ja/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [Aspose.PDF for Java で PDF レイヤーを作成する方法 – ステップバイステップガイド](/pdf/ja/java/advanced-features/create-pdf-layers-aspose-java/)

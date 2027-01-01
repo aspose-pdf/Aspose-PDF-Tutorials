@@ -330,5 +330,5 @@ Got questions or run into a snag? Drop a comment below, and happy coding!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
-- [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [How to Verify PDF Signatures Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
+- [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

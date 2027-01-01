@@ -246,6 +246,6 @@ catch (FileNotFoundException ex)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [How to Set Up Aspose.PDF License via Embedded Resource in .NET](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
-- [How to Track PDF Conversion Progress with Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-- [How to Set Up XMP Metadata in a PDF Using Aspose.PDF](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
+- [How to Set Up Aspose.PDF License via Embedded Resource in .NET](/pdf/ar/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
+- [How to Track PDF Conversion Progress with Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/ar/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [How to Set Up XMP Metadata in a PDF Using Aspose.PDF](/pdf/ar/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)

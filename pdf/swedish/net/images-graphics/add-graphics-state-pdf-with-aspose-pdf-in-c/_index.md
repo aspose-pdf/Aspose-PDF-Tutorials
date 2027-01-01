@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Lägg till grafikstatus i PDF med Aspose.Pdf i C# för att ändra PDF‑transparensen.
   Följ den här steg‑för‑steg‑guiden för att bädda in anpassade grafikstatusar och
   kontrollera opaciteten.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -235,5 +235,5 @@ class Program
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till transparens i PDF med Aspose PDF i C# – Steg‑för‑steg‑guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Hur man lägger till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Lägg till transparens i PDF med Aspose PDF i C# – Steg‑för‑steg‑guide](/pdf/sv/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Hur man lägger till en bildstämpel i en PDF med Aspose.PDF för .NET: En omfattande guide](/pdf/sv/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

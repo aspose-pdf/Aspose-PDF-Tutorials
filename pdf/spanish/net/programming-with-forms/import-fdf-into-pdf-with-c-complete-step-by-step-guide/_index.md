@@ -206,6 +206,6 @@ Siéntete libre de experimentar—cambia el PDF fuente, modifica nombres de camp
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Import XFDF Data into PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
-- [How to Import PDF Form Data Using C# and Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
-- [Export PDF Data to FDF Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
+- [How to Import XFDF Data into PDFs Using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/es/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
+- [How to Import PDF Form Data Using C# and Aspose.PDF for .NET&#58; A Complete Guide](/pdf/es/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
+- [Export PDF Data to FDF Using Aspose.PDF for Java&#58; A Comprehensive Guide](/pdf/es/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)

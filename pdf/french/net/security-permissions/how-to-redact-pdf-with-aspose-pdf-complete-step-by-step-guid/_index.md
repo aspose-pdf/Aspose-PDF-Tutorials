@@ -232,6 +232,6 @@ N’hésitez pas à expérimenter, ajuster les tailles des rectangles, ou combin
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment supprimer les annotations PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [Comment supprimer des métadonnées spécifiques des PDFs avec Aspose.PDF pour Java : Guide complet](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [Comment supprimer toutes les pièces jointes d’un PDF avec Aspose.PDF .NET : Guide complet](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Comment supprimer les annotations PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/fr/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [Comment supprimer des métadonnées spécifiques des PDFs avec Aspose.PDF pour Java : Guide complet](/pdf/fr/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [Comment supprimer toutes les pièces jointes d’un PDF avec Aspose.PDF .NET : Guide complet](/pdf/fr/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

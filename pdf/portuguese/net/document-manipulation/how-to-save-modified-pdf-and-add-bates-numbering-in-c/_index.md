@@ -241,5 +241,5 @@ Sinta‑se à vontade para experimentar diferentes prefixos, números iniciais o
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [How to Add Shape to PDF with Aspose.PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [How to Add Shape to PDF with Aspose.PDF in C# – Step‑by‑Step Guide](/pdf/pt/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/pt/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

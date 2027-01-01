@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Crie um estado gráfico personalizado em PDF com Aspose.Pdf. Aprenda como
   editar recursos de PDF e adicionar transparência ao PDF em apenas alguns passos.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -240,5 +240,5 @@ class Program
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como criar tabelas personalizadas em PDFs usando Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [Como criar tabelas personalizadas em PDFs usando Aspose.PDF .NET](/pdf/pt/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Criar carimbos PDF personalizados Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

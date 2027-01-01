@@ -196,5 +196,5 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как инициализировать клиент OpenAI API в C# с Aspose.Pdf.AI и создать резюме PDF с помощью ИИ](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Как преобразовать PDF в резюме с Aspose.Pdf.AI в C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Как инициализировать клиент OpenAI API в C# с Aspose.Pdf.AI и создать резюме PDF с помощью ИИ](/pdf/ru/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Как преобразовать PDF в резюме с Aspose.Pdf.AI в C#](/pdf/ru/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

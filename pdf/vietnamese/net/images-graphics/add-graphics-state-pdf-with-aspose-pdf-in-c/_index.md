@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Thêm trạng thái đồ họa PDF bằng Aspose.Pdf trong C# để thay đổi độ trong
   suốt của PDF. Hãy làm theo hướng dẫn từng bước này để nhúng các trạng thái đồ họa
   tùy chỉnh và kiểm soát độ mờ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,5 +237,5 @@ class Program
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm Độ trong suốt vào PDF với Aspose PDF trong C# – Hướng dẫn từng bước](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Cách Thêm Ấn Hình ảnh vào PDF Sử dụng Aspose.PDF cho .NET: Hướng dẫn Toàn diện](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Thêm Độ trong suốt vào PDF với Aspose PDF trong C# – Hướng dẫn từng bước](/pdf/vi/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Cách Thêm Ấn Hình ảnh vào PDF Sử dụng Aspose.PDF cho .NET: Hướng dẫn Toàn diện](/pdf/vi/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

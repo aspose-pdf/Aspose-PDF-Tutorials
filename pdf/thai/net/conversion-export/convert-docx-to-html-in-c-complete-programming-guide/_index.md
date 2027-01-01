@@ -231,6 +231,6 @@ You
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
-- [แปลง HTML เป็น PDF ด้วย C# ใช้ Aspose.PDF: คู่มือเต็ม](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-- [แปลง PDF เป็น HTML ด้วย Aspose.PDF for .NET: คู่มือการส่งออกเป็นสตรีม](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [แปลง PDF เป็น HTML ใน .NET ด้วยเส้นทางรูปภาพกำหนดเองโดยใช้ Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [แปลง HTML เป็น PDF ด้วย C# ใช้ Aspose.PDF: คู่มือเต็ม](/pdf/th/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [แปลง PDF เป็น HTML ด้วย Aspose.PDF for .NET: คู่มือการส่งออกเป็นสตรีม](/pdf/th/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [แปลง PDF เป็น HTML ใน .NET ด้วยเส้นทางรูปภาพกำหนดเองโดยใช้ Aspose.PDF](/pdf/th/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)

@@ -203,4 +203,4 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы реализации в собственных проектах.
 
-- [Как создать пустое графическое состояние в PDF с C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
+- [Как создать пустое графическое состояние в PDF с C#](/pdf/ru/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

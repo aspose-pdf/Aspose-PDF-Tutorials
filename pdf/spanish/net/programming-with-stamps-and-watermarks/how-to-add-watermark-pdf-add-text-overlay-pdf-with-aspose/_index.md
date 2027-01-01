@@ -279,6 +279,6 @@ Luego agrega `customStamp` a las páginas deseadas como antes. Esta flexibilidad
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
-- [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/es/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [How to Add a Rotating Image Watermark to PDFs Using Aspose.PDF for .NET](/pdf/es/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
+- [How to Add a Text Stamp to PDF Using Aspose.PDF .NET: Comprehensive Guide](/pdf/es/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

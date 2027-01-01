@@ -204,4 +204,4 @@ Passen Sie den Code gern für mehrseitige Dokumente, andere Deckkraft‑Werte od
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man leeren Grafikzustand in einem PDF mit C# erstellt](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
+- [Wie man leeren Grafikzustand in einem PDF mit C# erstellt](/pdf/de/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

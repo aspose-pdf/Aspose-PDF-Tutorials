@@ -171,6 +171,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία εγγράφου PDF με Aspose.PDF – Προσθήκη Σελίδας, Σχήματος & Αποθήκευση](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Πώς να δημιουργήσετε PDF σε C# – Προσθήκη Σελίδας, Σχεδίαση Ορθογωνίου & Αποθήκευση](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Πώς να προσθέσετε μια κενή σελίδα στο τέλος ενός PDF χρησιμοποιώντας Aspose.PDF for .NET | Οδηγός βήμα‑βήμα](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Δημιουργία εγγράφου PDF με Aspose.PDF – Προσθήκη Σελίδας, Σχήματος & Αποθήκευση](/pdf/el/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Πώς να δημιουργήσετε PDF σε C# – Προσθήκη Σελίδας, Σχεδίαση Ορθογωνίου & Αποθήκευση](/pdf/el/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Πώς να προσθέσετε μια κενή σελίδα στο τέλος ενός PDF χρησιμοποιώντας Aspose.PDF for .NET | Οδηγός βήμα‑βήμα](/pdf/el/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

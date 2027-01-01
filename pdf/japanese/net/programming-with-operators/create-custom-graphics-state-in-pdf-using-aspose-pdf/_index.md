@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Pdf を使用して PDF にカスタム グラフィックス状態を作成します。PDF のリソースを編集し、数ステップで透過 PDF
   を追加する方法を学びましょう。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -195,5 +195,5 @@ Aspose.Pdf は `DictionaryEditor` ヘルパーを提供し、リソース辞書�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF .NET を使用して PDF にカスタムテーブルを作成する方法](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [Aspose.PDF .NET を使用して PDF にカスタムテーブルを作成する方法](/pdf/ja/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Aspose Pdf Net でカスタム PDF スタンプを作成する](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

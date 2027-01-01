@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Átlátszóság hozzáadása PDF-hez az Aspose.PDF for .NET segítségével, PDF-erőforrások
   szerkesztése, és a módosított PDF-fájlok mentése egyetlen, futtatható példában.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -191,6 +191,6 @@ Nyissa meg az `output.pdf`-t bármely PDF megjelenítőben (Adobe Reader, Chrome
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Átlátszóság hozzáadása PDF-hez az Aspose.PDF‑vel – Teljes C# útmutató](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
-- [Oldalbélyegek hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával: Teljes útmutató](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Képek hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával: Teljes útmutató](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
+- [Átlátszóság hozzáadása PDF-hez az Aspose.PDF‑vel – Teljes C# útmutató](/pdf/hu/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
+- [Oldalbélyegek hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával: Teljes útmutató](/pdf/hu/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Képek hozzáadása PDF-ekhez az Aspose.PDF for .NET használatával: Teljes útmutató](/pdf/hu/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)

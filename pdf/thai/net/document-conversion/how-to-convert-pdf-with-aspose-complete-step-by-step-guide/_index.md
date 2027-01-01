@@ -199,6 +199,6 @@ Happy coding, and may your PDFs always be compliant!
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
-- [How to Convert PDFs to XML Using Aspose.PDF for Java&#58; Step-by-Step Guide](/pdf/english/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-- [How to Convert PDF to Excel Using Aspose.PDF for Java | Step-by-Step Guide](/pdf/english/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
-- [How to Convert PDF to EMF Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/english/java/conversion-export/convert-pdf-to-emf-aspose-java/)
+- [How to Convert PDFs to XML Using Aspose.PDF for Java&#58; Step-by-Step Guide](/pdf/th/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
+- [How to Convert PDF to Excel Using Aspose.PDF for Java | Step-by-Step Guide](/pdf/th/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
+- [How to Convert PDF to EMF Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/th/java/conversion-export/convert-pdf-to-emf-aspose-java/)

@@ -317,6 +317,6 @@ Signature verified successfully.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να αλλάξετε τη γλώσσα υπογραφής PDF με το Aspose.PDF για .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
-- [Tutorial ψηφιακής υπογραφής Aspose Pdf Net](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-- [Tutorial ψηφιακής υπογραφής Aspose Pdf Net](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Πώς να αλλάξετε τη γλώσσα υπογραφής PDF με το Aspose.PDF για .NET](/pdf/el/net/digital-signatures/change-pdf-signature-language-aspose-net/)
+- [Tutorial ψηφιακής υπογραφής Aspose Pdf Net](/pdf/el/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Tutorial ψηφιακής υπογραφής Aspose Pdf Net](/pdf/el/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

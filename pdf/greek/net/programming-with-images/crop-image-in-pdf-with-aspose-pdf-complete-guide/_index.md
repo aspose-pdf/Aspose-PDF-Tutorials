@@ -250,6 +250,6 @@ namespace CropImageInPdfDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Ορίσετε το Μέγεθος Εικόνας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Πώς να Προσθέσετε Σφραγίδα Εικόνας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET&#58; Ένας Πλήρης Οδηγός](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Πώς να Εξάγετε Πληροφορίες Εικόνας από PDFs Χρησιμοποιώντας Aspose.PDF για .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Πώς να Ορίσετε το Μέγεθος Εικόνας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET](/pdf/el/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Πώς να Προσθέσετε Σφραγίδα Εικόνας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET&#58; Ένας Πλήρης Οδηγός](/pdf/el/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Πώς να Εξάγετε Πληροφορίες Εικόνας από PDFs Χρησιμοποιώντας Aspose.PDF για .NET](/pdf/el/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

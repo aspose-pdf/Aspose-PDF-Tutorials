@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: Vytvořte PDF dokument v C# s podrobným návodem krok za krokem. Naučte
   se, jak přidávat stránky do PDF, jak propojit pole a jak uložit PDF v C# bez problémů.
-draft: false
 keywords:
 - create pdf document
 - add pages to pdf

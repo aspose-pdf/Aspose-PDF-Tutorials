@@ -260,6 +260,6 @@ Van egy saját megoldásod? Oszd meg a kommentekben, vagy tedd fel kérdéseidet
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan címkézzünk PDF-et az Aspose.PDF for Java segítségével – Hozzáférhető PDF-ek](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
-- [Hogyan címkézzünk PDF-et Java-ban az Aspose.PDF használatával: Teljes útmutató a hozzáférhetőséghez és struktúrához](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
-- [Hogyan hozzunk létre hozzáférhető PDF-eket képekkel az Aspose.PDF for Java segítségével](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
+- [Hogyan címkézzünk PDF-et az Aspose.PDF for Java segítségével – Hozzáférhető PDF-ek](/pdf/hu/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
+- [Hogyan címkézzünk PDF-et Java-ban az Aspose.PDF használatával: Teljes útmutató a hozzáférhetőséghez és struktúrához](/pdf/hu/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
+- [Hogyan hozzunk létre hozzáférhető PDF-eket képekkel az Aspose.PDF for Java segítségével](/pdf/hu/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)

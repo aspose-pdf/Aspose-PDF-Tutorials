@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: C#에서 Aspose.Pdf.AI와 OpenAI를 사용하여 요약 PDF를 만들기. OpenAI API 키 설정 방법, PDF
   요약 생성, 옵션 맞춤 설정을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -248,5 +248,5 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 자체 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [OpenAI 클라이언트를 생성하고 C#에서 PDF 요약을 생성하는 방법](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Aspose.Pdf.AI API를 사용해 C#에서 요약 PDF 만들기 – 단계별 가이드](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
+- [OpenAI 클라이언트를 생성하고 C#에서 PDF 요약을 생성하는 방법](/pdf/ko/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Aspose.Pdf.AI API를 사용해 C#에서 요약 PDF 만들기 – 단계별 가이드](/pdf/ko/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

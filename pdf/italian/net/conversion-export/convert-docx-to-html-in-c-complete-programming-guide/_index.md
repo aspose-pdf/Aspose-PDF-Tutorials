@@ -229,6 +229,6 @@ You
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti HTML in PDF in C# usando Aspose.PDF: Guida completa](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-- [Converti PDF in HTML usando Aspose.PDF per .NET: Guida all'output stream](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Converti PDF in HTML in .NET con percorsi immagine personalizzati usando Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Converti HTML in PDF in C# usando Aspose.PDF: Guida completa](/pdf/it/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Converti PDF in HTML usando Aspose.PDF per .NET: Guida all'output stream](/pdf/it/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Converti PDF in HTML in .NET con percorsi immagine personalizzati usando Aspose.PDF](/pdf/it/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)

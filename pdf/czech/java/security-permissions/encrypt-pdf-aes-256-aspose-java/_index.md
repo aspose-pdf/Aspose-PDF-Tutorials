@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Naučte se, jak zabezpečit své PDF dokumenty pomocí šifrování AES-256 v Javě s Aspose.PDF. Postupujte podle tohoto komplexního průvodce, abyste zvýšili zabezpečení dokumentů a ochránili citlivé informace."
 "title": "Jak šifrovat PDF soubory pomocí AES-256 s Aspose.PDF pro Javu – podrobný návod"

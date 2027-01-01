@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: Erfahren Sie, wie Sie die Transparenz von PDFs in C# mit Aspose.Pdf ändern.
   Diese Schritt‑für‑Schritt‑Anleitung behandelt PDF‑Deckkraft, Mischmodus und die
   Bearbeitung des Grafikzustands.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -159,4 +159,4 @@ Unten finden Sie das komplette Programm, das Sie in ein neues Konsolen‑App‑P
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Change PDF Opacity with Aspose.PDF – Complete C# Guide](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
+- [Change PDF Opacity with Aspose.PDF – Complete C# Guide](/pdf/de/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)

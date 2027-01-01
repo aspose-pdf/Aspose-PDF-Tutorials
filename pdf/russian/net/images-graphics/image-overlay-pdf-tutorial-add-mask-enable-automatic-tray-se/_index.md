@@ -269,6 +269,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET: полное руководство](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Как добавить заголовок‑изображение в PDF с помощью Aspose.PDF для .NET: пошаговое руководство](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Как добавить нижние колонтитулы‑изображения в PDF с помощью Aspose.PDF .NET на C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET: полное руководство](/pdf/ru/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Как добавить заголовок‑изображение в PDF с помощью Aspose.PDF для .NET: пошаговое руководство](/pdf/ru/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Как добавить нижние колонтитулы‑изображения в PDF с помощью Aspose.PDF .NET на C#](/pdf/ru/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

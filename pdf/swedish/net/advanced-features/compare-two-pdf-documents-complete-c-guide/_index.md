@@ -252,6 +252,6 @@ Nästa steg du kan utforska:
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Hur du skapar flerskikts‑PDF‑filer med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-- [Hur du lägger till flera PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
-- [Hur du ändrar PDF‑lösenord med Aspose.PDF för .NET: Säkerställ dina dokument enkelt](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
+- [Hur du skapar flerskikts‑PDF‑filer med Aspose.PDF för .NET: En omfattande guide](/pdf/sv/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Hur du lägger till flera PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
+- [Hur du ändrar PDF‑lösenord med Aspose.PDF för .NET: Säkerställ dina dokument enkelt](/pdf/sv/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)

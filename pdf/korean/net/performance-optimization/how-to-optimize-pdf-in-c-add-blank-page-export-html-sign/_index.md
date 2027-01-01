@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: C#에서 무손실 이미지 압축으로 PDF를 최적화하고, 빈 페이지를 삽입하며, PDF를 HTML로 내보내고, 디지털 서명을 추가하는
   방법을 한 가이드에서 모두 배워보세요.
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

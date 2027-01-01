@@ -270,6 +270,6 @@ Vous avez d’autres questions sur Aspose.Pdf ou l’impression PDF ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment ajouter un tampon d’image à un PDF avec Aspose.PDF pour .NET : guide complet](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Comment ajouter un en‑tête d’image aux PDFs avec Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Comment ajouter des pieds‑de‑page d’image aux PDFs avec Aspose.PDF .NET en C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [Comment ajouter un tampon d’image à un PDF avec Aspose.PDF pour .NET : guide complet](/pdf/fr/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Comment ajouter un en‑tête d’image aux PDFs avec Aspose.PDF pour .NET : guide étape par étape](/pdf/fr/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Comment ajouter des pieds‑de‑page d’image aux PDFs avec Aspose.PDF .NET en C#](/pdf/fr/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

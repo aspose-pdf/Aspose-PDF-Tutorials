@@ -232,6 +232,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε διακεκομμένες γραμμές σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός βήμα‑βήμα](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Πώς να αφαιρέσετε γραφικά από PDF χρησιμοποιώντας Aspose.PDF .NET: Πλήρης οδηγός](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Δημιουργία & Συμπλήρωση ορθογωνίων σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός βήμα‑βήμα](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Πώς να δημιουργήσετε διακεκομμένες γραμμές σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός βήμα‑βήμα](/pdf/el/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Πώς να αφαιρέσετε γραφικά από PDF χρησιμοποιώντας Aspose.PDF .NET: Πλήρης οδηγός](/pdf/el/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Δημιουργία & Συμπλήρωση ορθογωνίων σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός βήμα‑βήμα](/pdf/el/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

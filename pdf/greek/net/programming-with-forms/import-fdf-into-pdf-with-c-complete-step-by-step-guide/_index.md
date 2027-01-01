@@ -208,6 +208,6 @@ Happy coding! 🚀
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εισάγετε Δεδομένα XFDF σε PDFs Χρησιμοποιώντας Aspose.PDF .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
-- [Πώς να Εισάγετε Δεδομένα Φόρμας PDF Χρησιμοποιώντας C# και Aspose.PDF for .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
-- [Εξαγωγή Δεδομένων PDF σε FDF Χρησιμοποιώντας Aspose.PDF for Java: Ένας Πλήρης Οδηγός](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
+- [Πώς να Εισάγετε Δεδομένα XFDF σε PDFs Χρησιμοποιώντας Aspose.PDF .NET: Ένας Πλήρης Οδηγός](/pdf/el/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
+- [Πώς να Εισάγετε Δεδομένα Φόρμας PDF Χρησιμοποιώντας C# και Aspose.PDF for .NET: Ένας Πλήρης Οδηγός](/pdf/el/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
+- [Εξαγωγή Δεδομένων PDF σε FDF Χρησιμοποιώντας Aspose.PDF for Java: Ένας Πλήρης Οδηγός](/pdf/el/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)

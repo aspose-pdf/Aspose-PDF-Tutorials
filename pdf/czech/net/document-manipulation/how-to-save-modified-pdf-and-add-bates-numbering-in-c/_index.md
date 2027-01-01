@@ -241,5 +241,5 @@ Neváhejte experimentovat s různými předponami, počátečními čísly nebo 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přidat tvar do PDF pomocí Aspose.PDF v C# – průvodce krok za krokem](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Vytvořit PDF dokument pomocí Aspose.PDF – přidat stránku, tvar a uložit](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Jak přidat tvar do PDF pomocí Aspose.PDF v C# – průvodce krok za krokem](/pdf/cs/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Vytvořit PDF dokument pomocí Aspose.PDF – přidat stránku, tvar a uložit](/pdf/cs/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

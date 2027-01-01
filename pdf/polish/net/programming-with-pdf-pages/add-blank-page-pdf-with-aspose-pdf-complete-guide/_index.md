@@ -175,6 +175,6 @@ Masz pytania dotyczące szczególnych przypadków lub potrzebujesz pomocy przy k
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak dodać pustą stronę na końcu PDF przy użyciu Aspose.PDF dla .NET | Przewodnik krok po kroku](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Dodaj podziały stron w PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-- [Jak dodać i dostosować numery stron w PDF przy użyciu Aspose.PDF dla .NET | Przewodnik po manipulacji dokumentem](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Jak dodać pustą stronę na końcu PDF przy użyciu Aspose.PDF dla .NET | Przewodnik krok po kroku](/pdf/pl/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Dodaj podziały stron w PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/pl/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Jak dodać i dostosować numery stron w PDF przy użyciu Aspose.PDF dla .NET | Przewodnik po manipulacji dokumentem](/pdf/pl/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

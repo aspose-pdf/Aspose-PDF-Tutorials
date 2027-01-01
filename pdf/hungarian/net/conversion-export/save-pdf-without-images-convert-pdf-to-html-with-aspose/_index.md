@@ -226,6 +226,6 @@ Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-- [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
+- [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/hu/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
+- [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/hu/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/hu/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)

@@ -243,4 +243,4 @@ Signature2 – valid? True
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [Aspose Pdf Net التحقق من التوقيع الرقمي](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Aspose Pdf Net التحقق من التوقيع الرقمي](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Aspose Pdf Net التحقق من التوقيع الرقمي](/pdf/ar/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

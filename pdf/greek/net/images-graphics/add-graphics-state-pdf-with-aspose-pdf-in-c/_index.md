@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Προσθέστε κατάσταση γραφικών PDF χρησιμοποιώντας το Aspose.Pdf σε C#
   για να τροποποιήσετε τη διαφάνεια του PDF. Ακολουθήστε αυτόν τον οδηγό βήμα-βήμα
   για να ενσωματώσετε προσαρμοσμένες καταστάσεις γραφικών και να ελέγξετε την αδιαφάνεια.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -236,5 +236,5 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/el/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/el/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

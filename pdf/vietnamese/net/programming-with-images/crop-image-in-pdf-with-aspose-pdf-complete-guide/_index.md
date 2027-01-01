@@ -248,6 +248,6 @@ Có thêm các kịch bản bạn muốn khám phá? Để lại bình luận, v
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đặt kích thước ảnh trong PDF bằng Aspose.PDF cho .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Cách thêm Image Stamp vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Cách trích xuất thông tin ảnh từ PDF bằng Aspose.PDF cho .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Cách đặt kích thước ảnh trong PDF bằng Aspose.PDF cho .NET](/pdf/vi/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Cách thêm Image Stamp vào PDF bằng Aspose.PDF cho .NET&#58; Hướng dẫn toàn diện](/pdf/vi/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Cách trích xuất thông tin ảnh từ PDF bằng Aspose.PDF cho .NET](/pdf/vi/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

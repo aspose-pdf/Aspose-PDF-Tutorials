@@ -262,6 +262,6 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
-- [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
-- [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
+- [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/ar/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
+- [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/ar/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
+- [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/ar/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)

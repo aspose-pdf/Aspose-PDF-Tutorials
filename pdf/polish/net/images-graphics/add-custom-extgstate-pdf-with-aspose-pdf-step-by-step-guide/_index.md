@@ -286,5 +286,5 @@ Następnie możesz zbadać:
 
 Poniższe poradniki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak dodać znak wodny strony do PDF przy użyciu Aspose.PDF dla Java (poradnik 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
-- [Jak dodać znak wodny tekstowy do PDF przy użyciu Aspose.PDF dla Java: Kompletny przewodnik](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
+- [Jak dodać znak wodny strony do PDF przy użyciu Aspose.PDF dla Java (poradnik 2023)](/pdf/pl/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
+- [Jak dodać znak wodny tekstowy do PDF przy użyciu Aspose.PDF dla Java: Kompletny przewodnik](/pdf/pl/java/document-manipulation/aspose-pdf-java-add-text-stamp/)

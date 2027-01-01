@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: PDF dokumentum létrehozása C#-ban lépésről‑lépésre útmutatóval. Tanulja
   meg, hogyan adjon hozzá oldalakat a PDF-hez, hogyan kapcsoljon össze mezőket, és
   hogyan mentse a PDF-et C#-ban gond nélkül.
-draft: false
 keywords:
 - create pdf document
 - add pages to pdf

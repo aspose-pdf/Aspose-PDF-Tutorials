@@ -263,6 +263,6 @@ Punya pertanyaan atau skenario rumit? Tinggalkan komentar di bawah, dan selamat 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Digitally Sign PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [How to Digitally Sign PDFs with Timestamps using Aspose.PDF .NET | Security & Permissions Guide](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [How to Digitally Sign PDFs Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/id/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [How to Digitally Sign PDFs with Timestamps using Aspose.PDF .NET | Security & Permissions Guide](/pdf/id/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [Digitally Sign a PDF with Custom Appearance Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/id/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

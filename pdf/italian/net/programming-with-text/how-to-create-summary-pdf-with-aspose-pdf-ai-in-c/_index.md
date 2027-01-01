@@ -276,5 +276,5 @@ Buon coding e divertiti a trasformare PDF voluminosi in riepiloghi concisi e con
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare PDF con tag usando Aspose.PDF per .NET: Guida avanzata](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Come creare un Portfolio PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [Come creare PDF con tag usando Aspose.PDF per .NET: Guida avanzata](/pdf/it/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Come creare un Portfolio PDF usando Aspose.PDF per .NET: Guida completa](/pdf/it/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

@@ -237,6 +237,6 @@ Happy coding, and feel free to drop a comment if you hit any snags!
 
 以下のチュートリアルは、本ガイドで示したテクニックを踏まえてさらに応用できる内容です。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
-- [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-- [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
+- [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/ja/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
+- [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/ja/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/ja/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)

@@ -249,6 +249,6 @@ Abra `output.pdf` em qualquer visualizador (Adobe Reader, Foxit, etc.). Qualquer
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Como adicionar uma marca de texto a PDF usando Aspose.PDF .NET: Guia abrangente](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Como adicionar marcas de página em PDFs usando Aspose.PDF para .NET: Guia completo](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Como adicionar um objeto linha em PDF usando Aspose.PDF para .NET: Guia passo a passo](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Como adicionar uma marca de texto a PDF usando Aspose.PDF .NET: Guia abrangente](/pdf/pt/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Como adicionar marcas de página em PDFs usando Aspose.PDF para .NET: Guia completo](/pdf/pt/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Como adicionar um objeto linha em PDF usando Aspose.PDF para .NET: Guia passo a passo](/pdf/pt/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

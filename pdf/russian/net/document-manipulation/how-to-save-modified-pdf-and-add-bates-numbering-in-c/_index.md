@@ -241,5 +241,5 @@ namespace PdfProcessingDemo
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как добавить форму в PDF с Aspose.PDF в C# – пошаговое руководство](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Создание PDF‑документа с Aspose.PDF – добавление страницы, формы и сохранение](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Как добавить форму в PDF с Aspose.PDF в C# – пошаговое руководство](/pdf/ru/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Создание PDF‑документа с Aspose.PDF – добавление страницы, формы и сохранение](/pdf/ru/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

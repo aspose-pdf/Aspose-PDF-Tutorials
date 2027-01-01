@@ -251,6 +251,6 @@ class PdfDiffDemo
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как создать многоуровневые PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-- [Как добавить несколько PDF‑файлов с помощью Aspose.PDF для .NET: Пошаговое руководство](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
-- [Как изменить пароли PDF с помощью Aspose.PDF для .NET: Защитите свои документы легко](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
+- [Как создать многоуровневые PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/ru/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Как добавить несколько PDF‑файлов с помощью Aspose.PDF для .NET: Пошаговое руководство](/pdf/ru/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
+- [Как изменить пароли PDF с помощью Aspose.PDF для .NET: Защитите свои документы легко](/pdf/ru/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)

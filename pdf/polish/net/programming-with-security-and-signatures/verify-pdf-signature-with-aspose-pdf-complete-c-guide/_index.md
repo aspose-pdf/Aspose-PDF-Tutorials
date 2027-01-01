@@ -249,4 +249,4 @@ Masz pytania dotyczące konkretnego przypadku brzegowego lub chcesz zobaczyć, j
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Aspose Pdf Net Weryfikacja cyfrowego podpisu](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Aspose Pdf Net Weryfikacja cyfrowego podpisu](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Aspose Pdf Net Weryfikacja cyfrowego podpisu](/pdf/pl/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

@@ -209,5 +209,5 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία PDF Εγγράφου C# – Προσθήκη Αρίθμησης Bates](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [Προσθήκη Αρίθμησης Bates PDF – Οδηγός Βήμα‑Βήμα για Αρίθμηση Σελίδων PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [Δημιουργία PDF Εγγράφου C# – Προσθήκη Αρίθμησης Bates](/pdf/el/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [Προσθήκη Αρίθμησης Bates PDF – Οδηγός Βήμα‑Βήμα για Αρίθμηση Σελίδων PDF](/pdf/el/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

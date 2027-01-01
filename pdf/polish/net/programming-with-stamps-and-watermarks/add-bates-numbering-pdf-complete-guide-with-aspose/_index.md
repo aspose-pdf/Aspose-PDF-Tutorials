@@ -233,6 +233,6 @@ Teraz każda strona będzie wyświetlać `2023-CASE-00123`, `2023-CASE-00124`, i
 
 Kolejne samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak dodać i dostosować numery stron w PDF przy użyciu Aspose.PDF dla .NET | Przewodnik po manipulacji dokumentami](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Jak dodać pieczątki numerów stron w PDF przy użyciu Aspose.PDF dla .NET | Znaki wodne i tła](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Dodaj numery stron do PDF przy użyciu FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [Jak dodać i dostosować numery stron w PDF przy użyciu Aspose.PDF dla .NET | Przewodnik po manipulacji dokumentami](/pdf/pl/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Jak dodać pieczątki numerów stron w PDF przy użyciu Aspose.PDF dla .NET | Znaki wodne i tła](/pdf/pl/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Dodaj numery stron do PDF przy użyciu FloatingBox](/pdf/pl/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

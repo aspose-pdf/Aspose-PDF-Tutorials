@@ -199,6 +199,6 @@ namespace PdfTextAdder
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية إضافة ختم نصي إلى PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [كيفية تدوير النص في ملفات PDF باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [إضافة، تعديل، واستخراج النص باستخدام Aspose.PDF for .NET](/pdf/english/net/programming-with-text/)
+- [كيفية إضافة ختم نصي إلى PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/ar/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [كيفية تدوير النص في ملفات PDF باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/ar/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [إضافة، تعديل، واستخراج النص باستخدام Aspose.PDF for .NET](/pdf/ar/net/programming-with-text/)

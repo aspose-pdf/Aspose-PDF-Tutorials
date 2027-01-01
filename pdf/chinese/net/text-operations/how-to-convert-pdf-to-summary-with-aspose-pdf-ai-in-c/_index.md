@@ -185,6 +185,6 @@ Summary PDF saved to: C:\Path\To\PdfSummaryDemo\summary_out.pdf
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.PDF for .NET 将 MHT 文件转换为 PDF - 步骤指南](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
-- [如何使用 Aspose.PDF for .NET 将 CGM 文件转换为 PDF](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
-- [如何使用 Aspose.PDF for .NET 将 CGM 文件转换为 PDF：开发者指南](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
+- [如何使用 Aspose.PDF for .NET 将 MHT 文件转换为 PDF - 步骤指南](/pdf/zh/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 将 CGM 文件转换为 PDF](/pdf/zh/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
+- [如何使用 Aspose.PDF for .NET 将 CGM 文件转换为 PDF：开发者指南](/pdf/zh/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)

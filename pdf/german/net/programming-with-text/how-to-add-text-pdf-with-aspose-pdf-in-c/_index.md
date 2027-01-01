@@ -201,6 +201,6 @@ Bereit, mehr zu entdecken? Versuchen Sie, Bilder hinzuzufügen, Formen zu zeichn
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Textstempel zu PDF mit Aspose.PDF .NET hinzufügt: Umfassender Leitfaden](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Wie man Text in PDFs mit Aspose.PDF für .NET dreht: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Text hinzufügen, bearbeiten und extrahieren mit Aspose.PDF für .NET](/pdf/english/net/programming-with-text/)
+- [Wie man einen Textstempel zu PDF mit Aspose.PDF .NET hinzufügt: Umfassender Leitfaden](/pdf/de/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Wie man Text in PDFs mit Aspose.PDF für .NET dreht: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Text hinzufügen, bearbeiten und extrahieren mit Aspose.PDF für .NET](/pdf/de/net/programming-with-text/)

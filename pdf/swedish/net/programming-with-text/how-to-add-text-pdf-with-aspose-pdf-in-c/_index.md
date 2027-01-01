@@ -200,6 +200,6 @@ Redo att utforska mer? Prova att lägga till bilder, rita former eller skapa tab
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man lägger till en textstämpel i PDF med Aspose.PDF .NET: Omfattande guide](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Hur man roterar text i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Lägg till, redigera och extrahera text med Aspose.PDF för .NET](/pdf/english/net/programming-with-text/)
+- [Hur man lägger till en textstämpel i PDF med Aspose.PDF .NET: Omfattande guide](/pdf/sv/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Hur man roterar text i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Lägg till, redigera och extrahera text med Aspose.PDF för .NET](/pdf/sv/net/programming-with-text/)

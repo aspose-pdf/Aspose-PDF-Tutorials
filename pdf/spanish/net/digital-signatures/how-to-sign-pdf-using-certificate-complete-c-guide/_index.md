@@ -248,6 +248,6 @@ Ahora puedes incrustar firmas confiables en cualquier PDF que generes—ya sean 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo firmar digitalmente PDFs usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [Cómo firmar digitalmente PDFs con marcas de tiempo usando Aspose.PDF .NET | Guía de seguridad y permisos](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [Firmar digitalmente un PDF con apariencia personalizada usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [Cómo firmar digitalmente PDFs usando Aspose.PDF para .NET: Guía completa](/pdf/es/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [Cómo firmar digitalmente PDFs con marcas de tiempo usando Aspose.PDF .NET | Guía de seguridad y permisos](/pdf/es/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [Firmar digitalmente un PDF con apariencia personalizada usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

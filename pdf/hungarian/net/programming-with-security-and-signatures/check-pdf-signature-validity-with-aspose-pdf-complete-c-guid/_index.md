@@ -241,5 +241,5 @@ Boldog kódolást, és legyenek a PDF‑jeid mindig biztonságosan aláírva!
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [pdf aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás PDF validálásához](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Hogyan nyerjük ki a PDF aláírás információkat Aspose.PDF .NET használatával: Lépésről‑lépésre útmutató](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [pdf aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás PDF validálásához](/pdf/hu/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Hogyan nyerjük ki a PDF aláírás információkat Aspose.PDF .NET használatával: Lépésről‑lépésre útmutató](/pdf/hu/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)

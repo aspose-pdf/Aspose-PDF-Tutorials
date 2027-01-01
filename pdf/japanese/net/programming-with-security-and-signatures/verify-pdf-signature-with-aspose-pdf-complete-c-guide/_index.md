@@ -241,4 +241,4 @@ Signature2 – valid? True
 以下のチュートリアルは本ガイドで示した手法に基づく、密接に関連したトピックを取り上げています。各リソースは完全なコード例とステップバイステップの解説を含み、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
 - [Aspose Pdf Net デジタル署名の検証](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Aspose Pdf Net デジタル署名の検証](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Aspose Pdf Net デジタル署名の検証](/pdf/ja/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

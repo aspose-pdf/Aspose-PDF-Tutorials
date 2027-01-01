@@ -209,5 +209,5 @@ A partir de aquí puedes explorar temas relacionados como **añadir marcas de ag
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Create PDF Document C# – Add Bates Numbering](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [Add Bates Numbering PDF – Step‑by‑Step Guide to Number PDF Pages](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [Create PDF Document C# – Add Bates Numbering](/pdf/es/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [Add Bates Numbering PDF – Step‑by‑Step Guide to Number PDF Pages](/pdf/es/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

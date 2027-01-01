@@ -261,6 +261,6 @@ Ahora dispones de un ejemplo sólido, de extremo a extremo, de **cómo buscar PD
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo extraer texto de regiones específicas en PDFs usando Aspose.PDF para .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [Cómo extraer texto resaltado de PDFs usando Aspose.PDF para .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [Cómo extraer metadatos PDF usando Aspose.PDF para .NET (Tutorial C#)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [Cómo extraer texto de regiones específicas en PDFs usando Aspose.PDF para .NET](/pdf/es/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [Cómo extraer texto resaltado de PDFs usando Aspose.PDF para .NET](/pdf/es/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [Cómo extraer metadatos PDF usando Aspose.PDF para .NET (Tutorial C#)](/pdf/es/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

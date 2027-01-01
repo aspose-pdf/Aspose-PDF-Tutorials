@@ -298,6 +298,6 @@ Sinta‑se à vontade para adaptar o código às suas políticas de segurança e
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/pt/net/digital-signatures/change-pdf-signature-language-aspose-net/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/pt/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/pt/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

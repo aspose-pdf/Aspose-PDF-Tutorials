@@ -219,6 +219,6 @@ Buona programmazione!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea documento PDF con Aspose.PDF – Aggiungi pagina, forma e salva](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Come aggiungere una pagina vuota alla fine di un PDF usando Aspose.PDF per .NET | Guida passo‑passo](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Come aggiungere un timbro di testo a PDF usando Aspose.PDF .NET&#58; Guida completa](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Crea documento PDF con Aspose.PDF – Aggiungi pagina, forma e salva](/pdf/it/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Come aggiungere una pagina vuota alla fine di un PDF usando Aspose.PDF per .NET | Guida passo‑passo](/pdf/it/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Come aggiungere un timbro di testo a PDF usando Aspose.PDF .NET&#58; Guida completa](/pdf/it/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

@@ -228,5 +228,5 @@ Från och med nu kan du:
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man skapar streckade linjer i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Skapa och fyll rektanglar i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Hur man skapar streckade linjer i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Skapa och fyll rektanglar i PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

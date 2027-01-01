@@ -222,4 +222,4 @@ Ada trik yang ingin Anda bagikan? Tinggalkan komentar di bawah, dan selamat codi
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menambahkan dan Mengekstrak Form Field PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Cara Menambahkan dan Mengekstrak Form Field PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/id/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)

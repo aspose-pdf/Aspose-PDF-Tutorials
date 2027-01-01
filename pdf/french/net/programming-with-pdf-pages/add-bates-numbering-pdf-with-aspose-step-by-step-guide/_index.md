@@ -260,6 +260,6 @@ Les prochaines étapes que vous pourriez explorer :
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment ajouter et personnaliser les numéros de page dans les PDF avec Aspose.PDF pour .NET | Guide de manipulation de documents](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Comment ajouter une page vide à la fin d'un PDF avec Aspose.PDF pour .NET | Guide étape par étape](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Créer un document PDF avec Aspose.PDF – Ajouter une page, une forme & Enregistrer](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Comment ajouter et personnaliser les numéros de page dans les PDF avec Aspose.PDF pour .NET | Guide de manipulation de documents](/pdf/fr/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Comment ajouter une page vide à la fin d'un PDF avec Aspose.PDF pour .NET | Guide étape par étape](/pdf/fr/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Créer un document PDF avec Aspose.PDF – Ajouter une page, une forme & Enregistrer](/pdf/fr/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Δημιουργήστε προσαρμοσμένη κατάσταση γραφικών σε PDF με το Aspose.Pdf.
   Μάθετε πώς να επεξεργάζεστε πόρους PDF και να προσθέτετε διαφάνεια σε PDF σε λίγα
   μόνο βήματα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -242,5 +242,5 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην δική σας υλοποίηση.
 
-- [How to Create Custom Tables in PDFs Using Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [How to Create Custom Tables in PDFs Using Aspose.PDF .NET](/pdf/el/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Create Custom Pdf Stamps Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

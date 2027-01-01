@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: เพิ่มความโปร่งใสให้กับ PDF ด้วย Aspose.PDF สำหรับ .NET, แก้ไขทรัพยากร
   PDF, และบันทึกไฟล์ PDF ที่แก้ไขแล้วในตัวอย่างเดียวที่สามารถรันได้
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -191,6 +191,6 @@ using (var document = new Document(pdfPath))
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [เพิ่มความโปร่งใสให้กับ PDF ด้วย Aspose.PDF – คู่มือ C# ฉบับสมบูรณ์](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
-- [วิธีเพิ่มสแตมป์หน้าใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [วิธีเพิ่มรูปภาพลงใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
+- [เพิ่มความโปร่งใสให้กับ PDF ด้วย Aspose.PDF – คู่มือ C# ฉบับสมบูรณ์](/pdf/th/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
+- [วิธีเพิ่มสแตมป์หน้าใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/th/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [วิธีเพิ่มรูปภาพลงใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/th/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)

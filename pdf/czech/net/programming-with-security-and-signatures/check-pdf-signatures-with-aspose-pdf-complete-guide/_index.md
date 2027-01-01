@@ -239,5 +239,5 @@ Pokud vás zajímají další úkoly související s PDF — jako je extrakc
 
 ## Související tutoriály
 
-- [verify pdf signature v C# – Kompletní průvodce validací digitálního PDF podpisu](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Mistrovství Aspose.PDF .NET: Jak ověřit digitální podpisy v PDF souborech](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [verify pdf signature v C# – Kompletní průvodce validací digitálního PDF podpisu](/pdf/cs/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Mistrovství Aspose.PDF .NET: Jak ověřit digitální podpisy v PDF souborech](/pdf/cs/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

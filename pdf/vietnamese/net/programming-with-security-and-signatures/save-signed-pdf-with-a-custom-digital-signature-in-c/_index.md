@@ -202,6 +202,6 @@ Sẵn sàng bảo vệ PDF của mình? Thực hiện mã, thay thế logic ký 
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách xác minh chữ ký trong PDF bằng C# – Hướng dẫn đầy đủ của Aspose](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [Cách trích xuất thông tin chữ ký PDF bằng Aspose.PDF .NET: Hướng dẫn từng bước](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Xác thực chữ ký số PDF trong C# – Hướng dẫn đầy đủ Aspose-Pdf](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [Cách xác minh chữ ký trong PDF bằng C# – Hướng dẫn đầy đủ của Aspose](/pdf/vi/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [Cách trích xuất thông tin chữ ký PDF bằng Aspose.PDF .NET: Hướng dẫn từng bước](/pdf/vi/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Xác thực chữ ký số PDF trong C# – Hướng dẫn đầy đủ Aspose-Pdf](/pdf/vi/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

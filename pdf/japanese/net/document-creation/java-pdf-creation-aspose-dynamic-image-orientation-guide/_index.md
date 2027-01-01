@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-10"
 "description": "Aspose.PDF for .NET を使用して Java ベースの PDF 作成を自動化し、寸法に基づいて画像の向きを動的に調整する方法を学習します。"
 "title": "Aspose による Java PDF 作成 - .NET 開発者向け動的画像方向ガイド"

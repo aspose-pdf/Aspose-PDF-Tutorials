@@ -249,4 +249,4 @@ A partir de aquí podrías explorar temas relacionados como **comprobar la valid
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos de implementación en tus propios proyectos.
 
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Aspose Pdf Net Verify Digital Signature](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Aspose Pdf Net Verify Digital Signature](/pdf/es/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

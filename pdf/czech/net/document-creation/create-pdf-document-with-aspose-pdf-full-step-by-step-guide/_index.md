@@ -218,5 +218,5 @@ Neváhejte experimentovat — vyměňte obdélník za kruhy, změňte barvy 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak přidat a přizpůsobit čísla stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Jak převést velikost stránky PDF na A4 pomocí Aspose.PDF .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Jak přidat a přizpůsobit čísla stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/cs/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Jak převést velikost stránky PDF na A4 pomocí Aspose.PDF .NET | Průvodce manipulací s dokumenty](/pdf/cs/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)

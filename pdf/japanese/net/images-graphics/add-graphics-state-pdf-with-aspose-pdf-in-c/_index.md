@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Aspose.Pdf を使用して C# で PDF の透明度を変更するために、グラフィックスステートを追加します。このステップバイステップガイドに従って、カスタムグラフィックスステートを埋め込み、透明度を制御してください。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -232,5 +232,5 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全に動作するコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりする際に役立ちます。
 
-- [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/ja/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/ja/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

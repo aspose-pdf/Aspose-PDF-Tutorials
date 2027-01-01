@@ -228,6 +228,6 @@ Silakan bereksperimen, sesuaikan ukuran persegi panjang, atau gabungkan ini deng
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menghapus Anotasi PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [Cara Menghapus Metadata Spesifik dari PDF Menggunakan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [Cara Menghapus Semua Lampiran dari PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Cara Menghapus Anotasi PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/id/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [Cara Menghapus Metadata Spesifik dari PDF Menggunakan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/id/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [Cara Menghapus Semua Lampiran dari PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/id/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

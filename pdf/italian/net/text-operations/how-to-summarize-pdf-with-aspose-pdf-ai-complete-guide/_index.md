@@ -264,6 +264,6 @@ Sperimenta con diversi valori di temperatura, prompt engineering e post‑proces
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come estrarre le proprietà delle pagine PDF usando Aspose.PDF .NET: Guida passo passo](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [Come estrarre immagini da PDF usando Aspose.PDF per .NET: Guida passo passo](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [Come estrarre collegamenti ipertestuali da PDF usando Aspose.PDF per .NET: Guida passo passo](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [Come estrarre le proprietà delle pagine PDF usando Aspose.PDF .NET: Guida passo passo](/pdf/it/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [Come estrarre immagini da PDF usando Aspose.PDF per .NET: Guida passo passo](/pdf/it/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [Come estrarre collegamenti ipertestuali da PDF usando Aspose.PDF per .NET: Guida passo passo](/pdf/it/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

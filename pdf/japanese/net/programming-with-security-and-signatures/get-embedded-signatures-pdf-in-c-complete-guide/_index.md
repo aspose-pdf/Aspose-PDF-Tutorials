@@ -306,5 +306,5 @@ class SignatureExtractor
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.PDF for .NET を使用した PDF 署名の検証方法&#58; 包括的ガイド](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
-- [Aspose.PDF .NET を使用した PDF デジタル署名の削除方法 | 完全ガイド](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [Aspose.PDF for .NET を使用した PDF 署名の検証方法&#58; 包括的ガイド](/pdf/ja/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
+- [Aspose.PDF .NET を使用した PDF デジタル署名の削除方法 | 完全ガイド](/pdf/ja/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: 学习如何在 C# 中使用无损图像压缩优化 PDF、插入空白页、将 PDF 导出为 HTML，并添加数字签名——全部内容尽在一份指南。
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

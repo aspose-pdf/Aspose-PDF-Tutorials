@@ -202,6 +202,6 @@ Redo att säkra dina PDF‑filer? Implementera koden, ersätt platshållar‑sig
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man verifierar signatur i PDF med C# – Komplett Aspose Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [Hur man extraherar PDF‑signaturinformation med Aspose.PDF .NET&#58; En steg‑för‑steg‑guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Validera digital signatur PDF i C# – Komplett Aspose‑Pdf Guide](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [Hur man verifierar signatur i PDF med C# – Komplett Aspose Guide](/pdf/sv/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [Hur man extraherar PDF‑signaturinformation med Aspose.PDF .NET&#58; En steg‑för‑steg‑guide](/pdf/sv/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Validera digital signatur PDF i C# – Komplett Aspose‑Pdf Guide](/pdf/sv/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

@@ -278,6 +278,6 @@ PDF/X‑1A cấm độ trong suốt. Cờ `ConvertErrorAction.Delete` tự độ
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm ví dụ code đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [How to Convert PDF to XPS Using Aspose.PDF for .NET&#58; A Developer's Guide](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET | Document Manipulation Guide](/pdf/vi/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [How to Convert PDF to XPS Using Aspose.PDF for .NET&#58; A Developer's Guide](/pdf/vi/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/vi/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

@@ -274,6 +274,6 @@ The following tutorials cover closely related topics that build on the technique
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF for .NET を使用してPDFにページ番号を追加およびカスタマイズする方法 | ドキュメント操作ガイド](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Aspose.PDF for .NET を使用してPDFにページ番号スタンプを追加する方法 | ウォーターマークと背景](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: FloatingBox を使用してPDFにページ番号を追加する方法](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [Aspose.PDF for .NET を使用してPDFにページ番号を追加およびカスタマイズする方法 | ドキュメント操作ガイド](/pdf/ja/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Aspose.PDF for .NET を使用してPDFにページ番号スタンプを追加する方法 | ウォーターマークと背景](/pdf/ja/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: FloatingBox を使用してPDFにページ番号を追加する方法](/pdf/ja/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

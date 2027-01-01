@@ -201,6 +201,6 @@ Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn tuân thủ!
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn thành thạo các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Chuyển Đổi PDF sang XML Sử Dụng Aspose.PDF cho Java: Hướng Dẫn Từng Bước](/pdf/english/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-- [Cách Chuyển Đổi PDF sang Excel Sử Dụng Aspose.PDF cho Java | Hướng Dẫn Từng Bước](/pdf/english/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
-- [Cách Chuyển Đổi PDF sang EMF Sử Dụng Aspose.PDF cho Java: Hướng Dẫn Toàn Diện](/pdf/english/java/conversion-export/convert-pdf-to-emf-aspose-java/)
+- [Cách Chuyển Đổi PDF sang XML Sử Dụng Aspose.PDF cho Java: Hướng Dẫn Từng Bước](/pdf/vi/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
+- [Cách Chuyển Đổi PDF sang Excel Sử Dụng Aspose.PDF cho Java | Hướng Dẫn Từng Bước](/pdf/vi/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
+- [Cách Chuyển Đổi PDF sang EMF Sử Dụng Aspose.PDF cho Java: Hướng Dẫn Toàn Diện](/pdf/vi/java/conversion-export/convert-pdf-to-emf-aspose-java/)

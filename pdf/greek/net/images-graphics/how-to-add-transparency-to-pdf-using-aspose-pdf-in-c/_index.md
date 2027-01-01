@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Προσθέστε διαφάνεια σε PDF με το Aspose.PDF για .NET, επεξεργαστείτε
   πόρους PDF και αποθηκεύστε τροποποιημένα αρχεία PDF σε ένα ενιαίο, εκτελέσιμο παράδειγμα.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -192,6 +192,6 @@ using (var document = new Document(pdfPath))
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσθήκη διαφάνειας σε PDF με Aspose.PDF – Πλήρης Οδηγός C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
-- [Πώς να Προσθέσετε Σφραγίδες Σελίδας σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Πλήρης Οδηγός](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Πώς να Προσθέσετε Εικόνες σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Πλήρης Οδηγός](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
+- [Προσθήκη διαφάνειας σε PDF με Aspose.PDF – Πλήρης Οδηγός C#](/pdf/el/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
+- [Πώς να Προσθέσετε Σφραγίδες Σελίδας σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Πλήρης Οδηγός](/pdf/el/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Πώς να Προσθέσετε Εικόνες σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Πλήρης Οδηγός](/pdf/el/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)

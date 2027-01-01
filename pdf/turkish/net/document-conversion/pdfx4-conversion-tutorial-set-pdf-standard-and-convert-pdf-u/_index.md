@@ -215,6 +215,6 @@ Bu **pdfx4 conversion tutorial**, PDF standardını PDF/X‑4 olarak **set pdf s
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Convert PDF/A to Standard PDF Using Aspose.PDF .NET : A Comprehensive Guide](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
-- [How to Set an Expiry Date on PDFs Using Aspose.PDF for .NET (C# Tutorial)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
-- [Comprehensive Guide&#58; Convert PDF to TIFF Using Aspose.PDF .NET for Seamless Document Conversion](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
+- [Convert PDF/A to Standard PDF Using Aspose.PDF .NET : A Comprehensive Guide](/pdf/tr/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
+- [How to Set an Expiry Date on PDFs Using Aspose.PDF for .NET (C# Tutorial)](/pdf/tr/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
+- [Comprehensive Guide&#58; Convert PDF to TIFF Using Aspose.PDF .NET for Seamless Document Conversion](/pdf/tr/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)

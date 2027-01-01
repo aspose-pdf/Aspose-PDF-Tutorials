@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: Maak een pdf‑document in C# met een stapsgewijze handleiding. Leer hoe
   je pagina’s aan een pdf toevoegt, hoe je velden koppelt en hoe je een pdf in C#
   zonder gedoe opslaat.
-draft: false
 keywords:
 - create pdf document
 - add pages to pdf

@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: C# में चरण‑दर‑चरण मार्गदर्शिका के साथ PDF दस्तावेज़ बनाएं। सीखें कि PDF
   में पृष्ठ कैसे जोड़ें, फ़ील्ड कैसे लिंक करें, और बिना किसी परेशानी के C# में PDF
   सहेजें।
-draft: false
 keywords:
 - create pdf document
 - add pages to pdf

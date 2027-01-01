@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-10"
 "description": "Ismerje meg, hogyan automatizálhatja a Java alapú PDF-készítést az Aspose.PDF for .NET használatával, dinamikusan módosítva a kép tájolását a méretek alapján."
 "title": "Java PDF-készítés Aspose® dinamikus képorientációs útmutatóval .NET fejlesztőknek"

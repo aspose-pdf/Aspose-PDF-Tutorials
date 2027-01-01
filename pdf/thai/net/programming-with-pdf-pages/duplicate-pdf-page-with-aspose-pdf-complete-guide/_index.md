@@ -236,6 +236,6 @@ PDF manipulation completed. Check YOUR_DIRECTORY/updated.pdf
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณ
 
-- [Insert an Empty Page in PDF using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
-- [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Add Page Breaks in PDF Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Insert an Empty Page in PDF using Aspose.PDF .NET: A Comprehensive Guide](/pdf/th/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
+- [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/th/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Add Page Breaks in PDF Using Aspose.PDF for .NET: A Complete Guide](/pdf/th/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)

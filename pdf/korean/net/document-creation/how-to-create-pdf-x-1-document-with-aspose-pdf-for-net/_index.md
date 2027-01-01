@@ -192,6 +192,6 @@ foreach (string file in Directory.GetFiles(dataDir, "*.pdf"))
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
-- [Aspose.PDF for .NET을 사용하여 PDF를 PDF/X-4로 변환하는 방법: 단계별 가이드](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Aspose.PDF for .NET을 사용하여 PDF를 XML로 변환하는 방법: 단계별 가이드](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Aspose.PDF for .NET을 사용하여 PDF 페이지를 이미지로 변환하는 방법 (단계별 가이드)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Aspose.PDF for .NET을 사용하여 PDF를 PDF/X-4로 변환하는 방법: 단계별 가이드](/pdf/ko/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Aspose.PDF for .NET을 사용하여 PDF를 XML로 변환하는 방법: 단계별 가이드](/pdf/ko/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Aspose.PDF for .NET을 사용하여 PDF 페이지를 이미지로 변환하는 방법 (단계별 가이드)](/pdf/ko/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

@@ -204,6 +204,6 @@ Viel Spaß beim Coden, und mögen Ihre PDFs immer scharf aussehen!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [PDF‑Dokument mit Aspose.PDF erstellen – Seite, Form hinzufügen & speichern](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Wie man einen Bildstempel zu einem PDF mit Aspose.PDF für .NET hinzufügt: Eine umfassende Anleitung](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Wie man einen Bild‑Header zu PDFs mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [PDF‑Dokument mit Aspose.PDF erstellen – Seite, Form hinzufügen & speichern](/pdf/de/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Wie man einen Bildstempel zu einem PDF mit Aspose.PDF für .NET hinzufügt: Eine umfassende Anleitung](/pdf/de/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Wie man einen Bild‑Header zu PDFs mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/images-graphics/add-image-header-pdf-aspose-dotnet/)

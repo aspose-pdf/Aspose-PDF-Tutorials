@@ -259,6 +259,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες λειτουργίες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε Διακεκομμένες Γραμμές σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Πώς να Αφαιρέσετε Γραφικά από PDF χρησιμοποιώντας το Aspose.PDF .NET: Πλήρης Οδηγός](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Πώς να Δημιουργήσετε Πολυεπίπεδα PDF χρησιμοποιώντας το Aspose.PDF για .NET: Εκτενής Οδηγός](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Πώς να Δημιουργήσετε Διακεκομμένες Γραμμές σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Πώς να Αφαιρέσετε Γραφικά από PDF χρησιμοποιώντας το Aspose.PDF .NET: Πλήρης Οδηγός](/pdf/el/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Πώς να Δημιουργήσετε Πολυεπίπεδα PDF χρησιμοποιώντας το Aspose.PDF για .NET: Εκτενής Οδηγός](/pdf/el/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)

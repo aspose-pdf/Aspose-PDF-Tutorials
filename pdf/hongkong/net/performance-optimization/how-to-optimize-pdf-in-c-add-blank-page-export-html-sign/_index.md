@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: 學習如何在 C# 中優化 PDF，使用無損圖像壓縮、插入空白頁、將 PDF 匯出為 HTML，並加入數位簽署——全部於一本指南中。
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

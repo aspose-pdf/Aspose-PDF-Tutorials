@@ -214,6 +214,6 @@ Miłego kodowania i ciesz się pewnością, jaką daje zgodny z PDF/X‑4 wynik!
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwertuj PDF/A na standardowy PDF przy użyciu Aspose.PDF .NET : Kompletny przewodnik](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
-- [Jak ustawić datę wygaśnięcia w PDF-ach przy użyciu Aspose.PDF dla .NET (samouczek C#)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
-- [Kompletny przewodnik&#58; Konwertuj PDF na TIFF przy użyciu Aspose.PDF .NET dla płynnej konwersji dokumentów](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
+- [Konwertuj PDF/A na standardowy PDF przy użyciu Aspose.PDF .NET : Kompletny przewodnik](/pdf/pl/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
+- [Jak ustawić datę wygaśnięcia w PDF-ach przy użyciu Aspose.PDF dla .NET (samouczek C#)](/pdf/pl/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
+- [Kompletny przewodnik&#58; Konwertuj PDF na TIFF przy użyciu Aspose.PDF .NET dla płynnej konwersji dokumentów](/pdf/pl/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)

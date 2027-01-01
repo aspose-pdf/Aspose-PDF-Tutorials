@@ -275,6 +275,6 @@ var customStamp = new TextStamp("Confidential – For Internal Use Only")
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF for .NET を使用して PDF にテキストスタンプを追加・配置する方法 | 透かしと背景](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET を使用して PDF に回転画像透かしを追加する方法](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
-- [Aspose.PDF .NET を使用して PDF にテキストスタンプを追加する方法：包括的ガイド](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET を使用して PDF にテキストスタンプを追加・配置する方法 | 透かしと背景](/pdf/ja/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET を使用して PDF に回転画像透かしを追加する方法](/pdf/ja/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
+- [Aspose.PDF .NET を使用して PDF にテキストスタンプを追加する方法：包括的ガイド](/pdf/ja/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

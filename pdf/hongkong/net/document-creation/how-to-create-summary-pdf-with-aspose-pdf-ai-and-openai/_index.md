@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: 使用 Aspose.Pdf.AI 與 OpenAI 在 C# 中建立摘要 PDF。了解如何設定 OpenAI API 金鑰、產生 PDF
   摘要以及自訂選項。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

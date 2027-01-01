@@ -242,6 +242,6 @@ Silakan bereksperimen, mengubah output konsol, atau mengintegrasikan logika ke d
 
 ## Tutorial Terkait
 
-- [Extract Digital Signature Info from PDFs with Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extract Digital Signature Info from PDFs with Aspose.PDF](/pdf/id/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/id/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/id/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)

@@ -203,6 +203,6 @@ Nyugodtan kísérletezz a temperature értékekkel, egyedi promptokkal vagy töb
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/english/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/hu/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Extract Convert Pdf Regions Aspose Net](/pdf/hu/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Extract Convert Pdf Regions Aspose Net](/pdf/hu/net/images-graphics/extract-convert-pdf-regions-aspose-net/)

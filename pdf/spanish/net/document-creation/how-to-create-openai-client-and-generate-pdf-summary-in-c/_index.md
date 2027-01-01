@@ -196,5 +196,5 @@ Al ejecutar el programa se imprime el resumen en texto plano en la consola y se 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/es/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/es/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

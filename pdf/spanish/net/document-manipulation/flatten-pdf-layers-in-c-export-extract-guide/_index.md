@@ -237,6 +237,6 @@ Si te encuentras con algún
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Agregar capas a un archivo PDF](/pdf/english/net/programming-with-document/addlayers/)
-- [Agregar capas de líneas coloreadas a PDFs usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [Cómo crear capas PDF con Aspose.PDF para Java – Guía paso a paso](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Agregar capas a un archivo PDF](/pdf/es/net/programming-with-document/addlayers/)
+- [Agregar capas de líneas coloreadas a PDFs usando Aspose.PDF para .NET: Guía completa](/pdf/es/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [Cómo crear capas PDF con Aspose.PDF para Java – Guía paso a paso](/pdf/es/java/advanced-features/create-pdf-layers-aspose-java/)

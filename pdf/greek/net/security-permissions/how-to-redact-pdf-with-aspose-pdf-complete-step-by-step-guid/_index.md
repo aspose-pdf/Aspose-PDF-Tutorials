@@ -227,6 +227,6 @@ namespace PdfRedactionDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Αφαιρέσετε Σχόλια PDF Χρησιμοποιώντας το Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [Πώς να Αφαιρέσετε Συγκεκριμένα Μεταδεδομένα από PDFs Χρησιμοποιώντας το Aspose.PDF για Java: Ένας Εκτενής Οδηγός](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [Πώς να Αφαιρέσετε Όλα τα Συνημμένα από ένα PDF Χρησιμοποιώντας το Aspose.PDF .NET: Ένας Εκτενής Οδηγός](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Πώς να Αφαιρέσετε Σχόλια PDF Χρησιμοποιώντας το Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/el/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [Πώς να Αφαιρέσετε Συγκεκριμένα Μεταδεδομένα από PDFs Χρησιμοποιώντας το Aspose.PDF για Java: Ένας Εκτενής Οδηγός](/pdf/el/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [Πώς να Αφαιρέσετε Όλα τα Συνημμένα από ένα PDF Χρησιμοποιώντας το Aspose.PDF .NET: Ένας Εκτενής Οδηγός](/pdf/el/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

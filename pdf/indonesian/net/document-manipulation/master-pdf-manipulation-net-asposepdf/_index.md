@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Pelajari cara mengelola PDF secara efisien dengan Aspose.PDF untuk .NET. Tambahkan, ekstrak, dan pisahkan file PDF dengan mudah dengan panduan terperinci ini."
 "title": "Kuasai Manipulasi PDF di .NET menggunakan Aspose.PDF; Panduan Lengkap"

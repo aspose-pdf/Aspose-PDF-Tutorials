@@ -276,6 +276,6 @@ Experimentieren Sie gern, teilen Sie Ihre Erkenntnisse oder stellen Sie Fragen i
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält komplette, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Bild‑Header zu PDFs mit Aspose.PDF für .NET : Ein Schritt‑für‑Schritt‑Leitfaden](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Wie man einen Bild‑Stempel zu einem PDF mit Aspose.PDF für .NET : Ein Schritt‑für‑Schritt‑Leitfaden](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Bild‑Stempel zum PDF‑Footer mit Aspose.PDF .NET : Ein Schritt‑für‑Schritt‑Leitfaden](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Wie man einen Bild‑Header zu PDFs mit Aspose.PDF für .NET : Ein Schritt‑für‑Schritt‑Leitfaden](/pdf/de/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Wie man einen Bild‑Stempel zu einem PDF mit Aspose.PDF für .NET : Ein Schritt‑für‑Schritt‑Leitfaden](/pdf/de/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Bild‑Stempel zum PDF‑Footer mit Aspose.PDF .NET : Ein Schritt‑für‑Schritt‑Leitfaden](/pdf/de/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

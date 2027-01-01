@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: Tạo tài liệu PDF trong C# với hướng dẫn từng bước. Học cách thêm trang
   vào PDF, cách liên kết các trường, và lưu PDF bằng C# một cách dễ dàng.
-draft: false
 keywords:
 - create pdf document
 - add pages to pdf

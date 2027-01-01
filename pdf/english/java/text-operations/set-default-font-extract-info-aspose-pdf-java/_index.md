@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Set Default Font & Extract PDF Info Using Aspose.PDF Java"
 description: "Learn how to set a default font and extract metadata like page count from PDFs using Aspose.PDF for Java. Enhance your document processing with these automated solutions."
 date: "2025-04-14"

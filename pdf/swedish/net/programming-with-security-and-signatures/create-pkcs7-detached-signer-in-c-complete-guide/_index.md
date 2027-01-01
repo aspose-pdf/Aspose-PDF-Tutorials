@@ -201,6 +201,6 @@ Nedan är det kompletta, kopiera‑och‑klistra‑klara programmet. Det kompile
 
 ## Relaterade handledningar
 
-- [Skapa interaktiva PDF‑formulär med Aspose.PDF Java: En omfattande guide](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
+- [Skapa interaktiva PDF‑formulär med Aspose.PDF Java: En omfattande guide](/pdf/sv/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Skapa anpassade PDF‑stämplar Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Skapa anpassade tabeller i PDF‑filer Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)

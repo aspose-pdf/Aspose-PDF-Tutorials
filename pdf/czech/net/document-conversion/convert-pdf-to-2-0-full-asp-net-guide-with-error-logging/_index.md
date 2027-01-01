@@ -249,6 +249,6 @@ Co dál? Zkuste řetězit další transformace – například přidání vodozn
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést PDF na XML pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Jak převést stránky PDF na obrázky pomocí Aspose.PDF pro .NET (průvodce krok za krokem)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [Jak převést PDF na TIFF pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [Jak převést PDF na XML pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/cs/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Jak převést stránky PDF na obrázky pomocí Aspose.PDF pro .NET (průvodce krok za krokem)](/pdf/cs/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Jak převést PDF na TIFF pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/cs/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

@@ -240,6 +240,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση.
 
-- [Πώς να Εφαρμόσετε Ψηφιακές Υπογραφές σε .NET με Aspose.PDF: Ένας Πλήρης Οδηγός](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
-- [Κατακτώντας το Aspose.PDF .NET: Πώς να Επαληθεύσετε Ψηφιακές Υπογραφές σε Αρχεία PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [Πώς να Αφαιρέσετε Ψηφιακές Υπογραφές PDF Χρησιμοποιώντας Aspose.PDF .NET | Πλήρης Οδηγός](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [Πώς να Εφαρμόσετε Ψηφιακές Υπογραφές σε .NET με Aspose.PDF: Ένας Πλήρης Οδηγός](/pdf/el/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
+- [Κατακτώντας το Aspose.PDF .NET: Πώς να Επαληθεύσετε Ψηφιακές Υπογραφές σε Αρχεία PDF](/pdf/el/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Πώς να Αφαιρέσετε Ψηφιακές Υπογραφές PDF Χρησιμοποιώντας Aspose.PDF .NET | Πλήρης Οδηγός](/pdf/el/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

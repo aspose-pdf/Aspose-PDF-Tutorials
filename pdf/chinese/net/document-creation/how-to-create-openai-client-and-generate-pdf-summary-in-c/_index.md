@@ -191,5 +191,5 @@ class Program
 
 以下教程涵盖与本指南紧密相关的主题，基于所示技术进行扩展。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [如何在 C# 中使用 Aspose.Pdf.AI 初始化 OpenAI API 客户端并使用 AI 摘要 PDF](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [如何在 C# 中使用 Aspose.Pdf.AI 将 PDF 转换为摘要](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [如何在 C# 中使用 Aspose.Pdf.AI 初始化 OpenAI API 客户端并使用 AI 摘要 PDF](/pdf/zh/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [如何在 C# 中使用 Aspose.Pdf.AI 将 PDF 转换为摘要](/pdf/zh/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

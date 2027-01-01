@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Aggiungi lo stato grafico PDF usando Aspose.Pdf in C# per modificare
   la trasparenza del PDF. Segui questa guida passo passo per incorporare stati grafici
   personalizzati e controllare l'opacità.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -186,5 +186,5 @@ Di seguito trovi il programma completo che puoi copiare‑incollare in un'applic
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Aggiungere trasparenza a PDF con Aspose PDF in C# – Guida passo‑passo](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Come aggiungere un timbro immagine a un PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aggiungere trasparenza a PDF con Aspose PDF in C# – Guida passo‑passo](/pdf/it/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Come aggiungere un timbro immagine a un PDF usando Aspose.PDF per .NET: Guida completa](/pdf/it/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

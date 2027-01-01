@@ -271,5 +271,5 @@ PDF updated successfully.
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบทางเลือกในโครงการของคุณ
 
-- [สร้าง graphics state แบบกำหนดเองใน PDF ด้วย Aspose.Pdf](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
-- [วิธีสร้าง graphics state ว่างใน PDF ด้วย C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
+- สร้าง graphics state แบบกำหนดเองใน PDF ด้วย Aspose.Pdf
+- [วิธีสร้าง graphics state ว่างใน PDF ด้วย C#](/pdf/th/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

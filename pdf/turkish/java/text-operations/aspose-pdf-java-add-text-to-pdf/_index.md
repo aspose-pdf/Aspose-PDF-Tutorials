@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Java için Aspose.PDF'yi kullanarak mevcut PDF belgelerine sorunsuz bir şekilde metin eklemeyi öğrenin. Bu kılavuz, PDF dosyalarını kolayca yüklemeyi, düzenlemeyi ve kaydetmeyi kapsar."
 "title": "Java için Aspose.PDF Kullanarak PDF'lere Metin Nasıl Eklenir? Kapsamlı Bir Kılavuz"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Erfahren Sie, wie Sie mit der MakeNUp-Methode von Aspose.PDF .NET mehrere PDF-Seiten effizient in neue Layouts umwandeln. Ideal für Newsletter, Broschüren und Berichte."
 "title": "Meistern Sie die MakeNUp-Methode von Aspose.PDF .NET für effiziente PDF-Layouts"

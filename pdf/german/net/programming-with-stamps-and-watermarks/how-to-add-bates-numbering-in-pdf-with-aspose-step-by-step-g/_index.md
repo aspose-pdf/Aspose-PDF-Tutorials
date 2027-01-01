@@ -264,6 +264,6 @@ Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn, hinterlassen Sie einen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET&#58; Ein vollständiger Leitfaden](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Wie man Seitenzahl‑Stempel in PDFs mit Aspose.PDF für .NET hinzufügt | Wasserzeichen & Hintergründe](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Wie man Seitenzahlen in PDFs anpasst und hinzufügt mit Aspose.PDF für .NET | Dokumenten‑Manipulations‑Leitfaden](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET&#58; Ein vollständiger Leitfaden](/pdf/de/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Wie man Seitenzahl‑Stempel in PDFs mit Aspose.PDF für .NET hinzufügt | Wasserzeichen & Hintergründe](/pdf/de/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Wie man Seitenzahlen in PDFs anpasst und hinzufügt mit Aspose.PDF für .NET | Dokumenten‑Manipulations‑Leitfaden](/pdf/de/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

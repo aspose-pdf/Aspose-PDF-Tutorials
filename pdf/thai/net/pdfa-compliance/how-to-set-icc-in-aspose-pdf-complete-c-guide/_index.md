@@ -244,6 +244,6 @@ A: แทนที่ `PdfFormat.PDF_X_1A` ด้วย `PdfFormat.PDF_A_1B` (�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
 
-- [วิธีตั้งค่าใบอนุญาต Aspose.PDF ผ่าน Embedded Resource ใน .NET](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
-- [วิธีติดตามความคืบหน้าแปลง PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอน](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-- [วิธีตั้งค่า XMP Metadata ใน PDF ด้วย Aspose.PDF](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
+- [วิธีตั้งค่าใบอนุญาต Aspose.PDF ผ่าน Embedded Resource ใน .NET](/pdf/th/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
+- [วิธีติดตามความคืบหน้าแปลง PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอน](/pdf/th/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [วิธีตั้งค่า XMP Metadata ใน PDF ด้วย Aspose.PDF](/pdf/th/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)

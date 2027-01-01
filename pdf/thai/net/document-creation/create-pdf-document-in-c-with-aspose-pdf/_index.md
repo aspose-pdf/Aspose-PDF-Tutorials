@@ -217,6 +217,6 @@ Happy coding!
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโครงการของคุณ
 
-- [สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า, รูปร่าง & บันทึก](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [วิธีเพิ่มหน้าว่างที่ส่วนท้ายของ PDF ด้วย Aspose.PDF for .NET | คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [วิธีเพิ่มสแตมป์ข้อความลงใน PDF ด้วย Aspose.PDF .NET&#58; คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [สร้างเอกสาร PDF ด้วย Aspose.PDF – เพิ่มหน้า, รูปร่าง & บันทึก](/pdf/th/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [วิธีเพิ่มหน้าว่างที่ส่วนท้ายของ PDF ด้วย Aspose.PDF for .NET | คู่มือขั้นตอนโดยละเอียด](/pdf/th/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [วิธีเพิ่มสแตมป์ข้อความลงใน PDF ด้วย Aspose.PDF .NET&#58; คู่มือฉบับสมบูรณ์](/pdf/th/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

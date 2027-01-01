@@ -239,6 +239,6 @@ foreach (var layer in layers.Where(l => l.Id % 2 == 0))
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Add Layers To PDF File](/pdf/english/net/programming-with-document/addlayers/)
-- [Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Add Layers To PDF File](/pdf/ru/net/programming-with-document/addlayers/)
+- [Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/ru/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/ru/java/advanced-features/create-pdf-layers-aspose-java/)

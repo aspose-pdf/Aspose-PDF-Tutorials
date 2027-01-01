@@ -243,5 +243,5 @@ Właśnie omówiliśmy niezbędne kroki, aby **compare two pdfs** i wygenerować
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak podświetlić tekst w PDF-ach przy użyciu Aspose.PDF .NET: Kompletny przewodnik](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
-- [Szyfrowanie i deszyfrowanie PDF-ów przy użyciu Aspose.PDF dla .NET: Łatwe zabezpieczanie dokumentów](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
+- [Jak podświetlić tekst w PDF-ach przy użyciu Aspose.PDF .NET: Kompletny przewodnik](/pdf/pl/net/text-operations/highlight-text-aspose-pdf-net/)
+- [Szyfrowanie i deszyfrowanie PDF-ów przy użyciu Aspose.PDF dla .NET: Łatwe zabezpieczanie dokumentów](/pdf/pl/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)

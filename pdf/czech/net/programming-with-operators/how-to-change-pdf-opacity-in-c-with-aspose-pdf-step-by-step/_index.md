@@ -239,5 +239,5 @@ Jste připraveni na další výzvu? Zkuste kombinovat tuto techniku s **Aspose.P
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Změna neprůhlednosti PDF pomocí Aspose.PDF – Kompletní C# průvodce](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-- [Jak změnit průhlednost PDF v C# pomocí Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
+- [Změna neprůhlednosti PDF pomocí Aspose.PDF – Kompletní C# průvodce](/pdf/cs/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
+- Jak změnit průhlednost PDF v C# pomocí Aspose.Pdf

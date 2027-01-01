@@ -249,5 +249,5 @@ Signature compromised
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每个资源都提供完整的可运行代码示例和逐步解释。
 
-- [在 C# 中验证 PDF 签名 – 完整的数字签名验证指南](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [在 C# 中验证 PDF 签名 – 完整的数字签名验证指南](/pdf/zh/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net 验证数字签名](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

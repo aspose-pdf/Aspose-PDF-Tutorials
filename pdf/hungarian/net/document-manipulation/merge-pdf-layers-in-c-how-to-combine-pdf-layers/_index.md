@@ -208,6 +208,6 @@ Most már egy stabil, éles környezetben is használható recepted van a **merg
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/english/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
-- [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
-- [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [Merge PDFs in .NET Using Aspose.PDF: A Comprehensive Guide](/pdf/hu/net/document-manipulation/merge-pdfs-net-aspose-pdf-tutorial/)
+- [How to Merge Multiple PDFs Efficiently Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/hu/net/document-manipulation/append-multiple-pdfs-aspose-pdf-dotnet/)
+- [How to Merge PDF Files Using Aspose.PDF for .NET: Stream Concatenation and Logical Structure Preservation](/pdf/hu/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)

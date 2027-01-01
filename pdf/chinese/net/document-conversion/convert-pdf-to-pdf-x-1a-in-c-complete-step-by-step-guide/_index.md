@@ -281,6 +281,6 @@ PDF/X‑1A 禁止透明度。`ConvertErrorAction.Delete` 标志会自动将透�
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。
 
-- [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [How to Convert PDF to XPS Using Aspose.PDF for .NET&#58; A Developer's Guide](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [How to Convert PDF Page Size to A4 Using Aspose.PDF .NET | Document Manipulation Guide](/pdf/zh/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [How to Convert PDF to XPS Using Aspose.PDF for .NET&#58; A Developer's Guide](/pdf/zh/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/zh/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

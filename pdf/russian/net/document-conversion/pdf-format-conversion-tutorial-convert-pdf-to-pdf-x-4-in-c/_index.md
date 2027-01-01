@@ -239,5 +239,5 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY\batch", "*.pdf"))
 
 Следующие учебники охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать PDF в XML с помощью Aspose.PDF for .NET&#58; Пошаговое руководство](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Как отслеживать прогресс конвертации PDF с помощью Aspose.PDF for .NET&#58; Пошаговое руководство](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Как конвертировать PDF в XML с помощью Aspose.PDF for .NET&#58; Пошаговое руководство](/pdf/ru/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Как отслеживать прогресс конвертации PDF с помощью Aspose.PDF for .NET&#58; Пошаговое руководство](/pdf/ru/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

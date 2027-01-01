@@ -257,6 +257,6 @@ class Program
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membuat Garis Putus-Putus di PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Cara Menghapus Grafik dari PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Cara Membuat PDF Multi‑Lapisan Menggunakan Aspose.PDF untuk .NET&#58; Panduan Komprehensif](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Cara Membuat Garis Putus-Putus di PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah demi Langkah](/pdf/id/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Cara Menghapus Grafik dari PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap](/pdf/id/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Cara Membuat PDF Multi‑Lapisan Menggunakan Aspose.PDF untuk .NET&#58; Panduan Komprehensif](/pdf/id/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)

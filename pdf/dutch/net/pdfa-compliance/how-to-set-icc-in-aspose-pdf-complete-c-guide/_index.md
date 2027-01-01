@@ -245,6 +245,6 @@ Veel plezier met coderen, en moge je PDF's altijd perfect afdrukken!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een Aspose.PDF‑licentie in te stellen via een embedded resource in .NET](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
-- [Hoe de voortgang van PDF‑conversie bij te houden met Aspose.PDF voor .NET: Een stap‑voor‑stap gids](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-- [Hoe XMP‑metadata in te stellen in een PDF met Aspose.PDF](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
+- [Hoe een Aspose.PDF‑licentie in te stellen via een embedded resource in .NET](/pdf/nl/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
+- [Hoe de voortgang van PDF‑conversie bij te houden met Aspose.PDF voor .NET: Een stap‑voor‑stap gids](/pdf/nl/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Hoe XMP‑metadata in te stellen in een PDF met Aspose.PDF](/pdf/nl/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)

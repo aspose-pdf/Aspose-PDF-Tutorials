@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Fügen Sie Transparenz zu PDFs mit Aspose.PDF für .NET hinzu, bearbeiten
   Sie PDF‑Ressourcen und speichern Sie modifizierte PDF‑Dateien in einem einzigen,
   ausführbaren Beispiel.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -192,6 +192,6 @@ Schließlich schreiben Sie das geänderte Dokument in eine neue Datei. Die `Save
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Transparenz zu PDF mit Aspose.PDF hinzufügen – Vollständiger C#‑Leitfaden](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
-- [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET hinzufügt: Vollständiger Leitfaden](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Wie man Bilder zu PDFs mit Aspose.PDF für .NET hinzufügt: Vollständiger Leitfaden](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
+- [Transparenz zu PDF mit Aspose.PDF hinzufügen – Vollständiger C#‑Leitfaden](/pdf/de/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
+- [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET hinzufügt: Vollständiger Leitfaden](/pdf/de/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Wie man Bilder zu PDFs mit Aspose.PDF für .NET hinzufügt: Vollständiger Leitfaden](/pdf/de/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)

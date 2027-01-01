@@ -171,6 +171,6 @@ Nyugodtan kísérletezzen különböző oldalindexekkel, grafikai alakzatokkal �
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [PDF dokumentum létrehozása Aspose.PDF‑vel – oldal hozzáadása, alakzat és mentés](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Hogyan hozzunk létre PDF‑et C#‑ban – oldal hozzáadása, téglalap rajzolása és mentés](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Üres oldal hozzáadása PDF végéhez Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [PDF dokumentum létrehozása Aspose.PDF‑vel – oldal hozzáadása, alakzat és mentés](/pdf/hu/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Hogyan hozzunk létre PDF‑et C#‑ban – oldal hozzáadása, téglalap rajzolása és mentés](/pdf/hu/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Üres oldal hozzáadása PDF végéhez Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/hu/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Master Aspose.PDF .NET's MakeNUp Method for Efficient PDF Layouts"
 description: "Learn how to efficiently rearrange multiple PDF pages into new layouts using Aspose.PDF .NET's MakeNUp method. Ideal for newsletters, brochures, and reports."
 date: "2025-04-13"

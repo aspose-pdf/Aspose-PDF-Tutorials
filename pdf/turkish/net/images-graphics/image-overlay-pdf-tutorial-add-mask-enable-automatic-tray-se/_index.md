@@ -268,6 +268,6 @@ Aspose.Pdf veya PDF baskısı hakkında daha fazla sorunuz mu var?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [How to Add Image Footers to PDFs Using Aspose.PDF .NET in C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/tr/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [How to Add an Image Header to PDFs Using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/tr/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [How to Add Image Footers to PDFs Using Aspose.PDF .NET in C#](/pdf/tr/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

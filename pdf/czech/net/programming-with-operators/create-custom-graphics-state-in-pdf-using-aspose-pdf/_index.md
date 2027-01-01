@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Vytvořte vlastní grafický stav v PDF pomocí Aspose.Pdf. Naučte se, jak
   upravit zdroje PDF a přidat průhlednost do PDF během několika kroků.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -238,5 +238,5 @@ class Program
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit vlastní tabulky v PDF pomocí Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [Jak vytvořit vlastní tabulky v PDF pomocí Aspose.PDF .NET](/pdf/cs/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Vytvořit vlastní PDF razítka Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

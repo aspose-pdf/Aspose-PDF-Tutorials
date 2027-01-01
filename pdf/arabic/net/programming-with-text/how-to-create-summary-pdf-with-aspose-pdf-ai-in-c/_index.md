@@ -273,5 +273,5 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء ملفات PDF ذات وسوم باستخدام Aspose.PDF لـ .NET: دليل متقدم](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [كيفية إنشاء مجموعة PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [كيفية إنشاء ملفات PDF ذات وسوم باستخدام Aspose.PDF لـ .NET: دليل متقدم](/pdf/ar/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [كيفية إنشاء مجموعة PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/ar/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

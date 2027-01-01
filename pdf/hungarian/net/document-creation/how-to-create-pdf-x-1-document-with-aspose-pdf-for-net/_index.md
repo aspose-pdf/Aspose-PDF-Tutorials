@@ -194,6 +194,6 @@ Boldog kódolást, és élvezd a biztonságot, hogy a PDF-jeid most már megfele
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk PDF-eket PDF/X-4-re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Hogyan konvertáljunk PDF-et XML-re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Hogyan konvertáljunk PDF oldalakat képekké az Aspose.PDF for .NET segítségével (Lépésről‑lépésre útmutató)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Hogyan konvertáljunk PDF-eket PDF/X-4-re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/hu/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Hogyan konvertáljunk PDF-et XML-re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/hu/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Hogyan konvertáljunk PDF oldalakat képekké az Aspose.PDF for .NET segítségével (Lépésről‑lépésre útmutató)](/pdf/hu/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

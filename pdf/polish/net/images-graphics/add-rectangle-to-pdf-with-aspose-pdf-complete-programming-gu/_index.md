@@ -241,6 +241,6 @@ Wypróbuj te pomysły, dostosuj współrzędne prostokąta lub zamień czarne ob
 
 ## Powiązane samouczki
 
-- [Jak dodać obiekt linii w PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-- [Jak dodać pieczęcie stron w PDF przy użyciu Aspose.PDF dla .NET: kompletny przewodnik](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Jak dodać stopkę z tekstową pieczątką w PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [Jak dodać obiekt linii w PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/pl/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Jak dodać pieczęcie stron w PDF przy użyciu Aspose.PDF dla .NET: kompletny przewodnik](/pdf/pl/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Jak dodać stopkę z tekstową pieczątką w PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/pl/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

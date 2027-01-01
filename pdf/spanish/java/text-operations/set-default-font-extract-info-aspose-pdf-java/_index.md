@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Aprenda a configurar una fuente predeterminada y a extraer metadatos, como el número de páginas, de archivos PDF con Aspose.PDF para Java. Mejore el procesamiento de sus documentos con estas soluciones automatizadas."
 "title": "Establecer la fuente predeterminada y extraer información de PDF con Aspose.PDF Java"

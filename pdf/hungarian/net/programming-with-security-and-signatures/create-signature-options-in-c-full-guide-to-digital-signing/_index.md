@@ -299,6 +299,6 @@ Nyugodtan igazítsa a kódot saját biztonsági szabályzataihoz, és ossza meg 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsen további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
 
-- [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/hu/net/digital-signatures/change-pdf-signature-language-aspose-net/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/hu/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/hu/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

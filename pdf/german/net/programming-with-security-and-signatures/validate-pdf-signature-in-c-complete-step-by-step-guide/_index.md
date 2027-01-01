@@ -224,5 +224,5 @@ Passen Sie den OCSP‑Endpunkt an, binden Sie Ihren eigenen Zertifikats‑Store 
 
 ## Verwandte Tutorials
 
-- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/de/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

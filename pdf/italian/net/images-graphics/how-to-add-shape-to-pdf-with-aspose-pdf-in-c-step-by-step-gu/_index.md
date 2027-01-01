@@ -253,6 +253,6 @@ Buona programmazione, e che i tuoi PDF appaiano sempre esattamente come desideri
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Crea documento PDF con Aspose.PDF – Aggiungi pagina, forma e salva](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Come aggiungere e personalizzare i numeri di pagina nei PDF usando Aspose.PDF per .NET | Guida alla manipolazione dei documenti](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Come aggiungere collegamenti ipertestuali nei PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
+- [Crea documento PDF con Aspose.PDF – Aggiungi pagina, forma e salva](/pdf/it/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Come aggiungere e personalizzare i numeri di pagina nei PDF usando Aspose.PDF per .NET | Guida alla manipolazione dei documenti](/pdf/it/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Come aggiungere collegamenti ipertestuali nei PDF usando Aspose.PDF per .NET: Guida completa](/pdf/it/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)

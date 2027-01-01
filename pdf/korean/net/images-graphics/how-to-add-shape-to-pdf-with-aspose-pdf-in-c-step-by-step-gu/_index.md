@@ -252,6 +252,6 @@ Happy coding, and may your PDFs always look exactly how you intend!
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하며, 다양한 구현 방법을 탐색할 수 있도록 도와줍니다.
 
-- [Aspose.PDF로 PDF 문서 만들기 – 페이지 추가, 도형 삽입 및 저장](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Aspose.PDF for .NET을 사용한 PDF 페이지 번호 추가 및 사용자 지정 | 문서 조작 가이드](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Aspose.PDF for .NET으로 PDF에 하이퍼링크 추가하기: 종합 가이드](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
+- [Aspose.PDF로 PDF 문서 만들기 – 페이지 추가, 도형 삽입 및 저장](/pdf/ko/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Aspose.PDF for .NET을 사용한 PDF 페이지 번호 추가 및 사용자 지정 | 문서 조작 가이드](/pdf/ko/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Aspose.PDF for .NET으로 PDF에 하이퍼링크 추가하기: 종합 가이드](/pdf/ko/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)

@@ -204,6 +204,6 @@ Készen áll a PDF-ek védelmére? Implementálja a kódot, cserélje le a hely�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan ellenőrizze az aláírást PDF-ben C#-ban – Teljes Aspose útmutató](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [Hogyan nyerje ki a PDF aláírás információkat az Aspose.PDF .NET használatával: lépésről lépésre útmutató](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Digitális aláírás PDF validálása C#-ban – Teljes Aspose-Pdf útmutató](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [Hogyan ellenőrizze az aláírást PDF-ben C#-ban – Teljes Aspose útmutató](/pdf/hu/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [Hogyan nyerje ki a PDF aláírás információkat az Aspose.PDF .NET használatával: lépésről lépésre útmutató](/pdf/hu/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Digitális aláírás PDF validálása C#-ban – Teljes Aspose-Pdf útmutató](/pdf/hu/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

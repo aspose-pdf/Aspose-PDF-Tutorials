@@ -254,6 +254,6 @@ Viel Spaß beim Coden, und mögen Ihre PDFs immer genau so aussehen, wie Sie es 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF-Dokument mit Aspose.PDF erstellen – Seite, Form hinzufügen & speichern](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Wie man Seitenzahlen in PDFs mit Aspose.PDF für .NET hinzufügt und anpasst | Leitfaden zur Dokumentmanipulation](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Wie man Hyperlinks in PDFs mit Aspose.PDF für .NET hinzufügt: Ein umfassender Leitfaden](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
+- [PDF-Dokument mit Aspose.PDF erstellen – Seite, Form hinzufügen & speichern](/pdf/de/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Wie man Seitenzahlen in PDFs mit Aspose.PDF für .NET hinzufügt und anpasst | Leitfaden zur Dokumentmanipulation](/pdf/de/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Wie man Hyperlinks in PDFs mit Aspose.PDF für .NET hinzufügt: Ein umfassender Leitfaden](/pdf/de/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)

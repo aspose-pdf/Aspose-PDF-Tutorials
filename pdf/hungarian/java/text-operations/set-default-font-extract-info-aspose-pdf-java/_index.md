@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Ismerje meg, hogyan állíthat be alapértelmezett betűtípust és hogyan nyerhet ki metaadatokat, például oldalszámot PDF-ekből az Aspose.PDF for Java használatával. Javítsa dokumentumfeldolgozását ezekkel az automatizált megoldásokkal."
 "title": "Alapértelmezett betűtípus beállítása és PDF-információk kinyerése Aspose.PDF Java használatával"

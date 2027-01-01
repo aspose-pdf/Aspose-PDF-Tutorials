@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: Μάθετε πώς να αλλάζετε τη διαφάνεια PDF σε C# με το Aspose.Pdf. Αυτός
   ο οδηγός βήμα‑βήμα καλύπτει τη διαφάνεια PDF, τη λειτουργία ανάμειξης και την επεξεργασία
   της κατάστασης γραφικών.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -159,4 +159,4 @@ using (var document = new Document(inputPath))
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Αλλαγή διαφάνειας PDF με Aspose.PDF – Πλήρης Οδηγός C#](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
+- [Αλλαγή διαφάνειας PDF με Aspose.PDF – Πλήρης Οδηγός C#](/pdf/el/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)

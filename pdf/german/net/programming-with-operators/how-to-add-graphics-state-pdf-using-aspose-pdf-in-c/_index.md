@@ -193,6 +193,6 @@ Experimentieren Sie gern mit unterschiedlichen Deckkraftwerten, Mischmodi und Re
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Stempel zu PDF mit Aspose.Pdf hinzufügt – Schritt‑für‑Schritt-Anleitung](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Wie man Bilder zu PDFs mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Wie man Grafiken aus PDFs mit Aspose.PDF .NET entfernt: Ein vollständiger Leitfaden](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Wie man einen Stempel zu PDF mit Aspose.Pdf hinzufügt – Schritt‑für‑Schritt-Anleitung](/pdf/de/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Wie man Bilder zu PDFs mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Wie man Grafiken aus PDFs mit Aspose.PDF .NET entfernt: Ein vollständiger Leitfaden](/pdf/de/net/images-graphics/remove-graphics-aspose-pdf-net/)

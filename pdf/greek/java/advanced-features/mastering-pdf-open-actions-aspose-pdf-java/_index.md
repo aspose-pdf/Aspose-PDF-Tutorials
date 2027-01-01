@@ -236,4 +236,4 @@ A: Τα Apache PDFBox και iText μπορούν να διαχειριστού�
 
 - [Aspose.PDF Java Tutorial: Άνοιγμα, Φόρτωση PDF & Πρόσβαση σε XMP Metadata Αποτελεσματικά](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Δημιουργία Πίνακα Περιεχομένων (TOC) σε PDF χρησιμοποιώντας Aspose.PDF for Java: Οδηγός Προγραμματιστή](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [Πώς να Κρυπτογραφήσετε PDF με AES-256 χρησιμοποιώντας Aspose.PDF for Java: Οδηγός Βήμα-Βήμα](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
+- Πώς να Κρυπτογραφήσετε PDF με AES-256 χρησιμοποιώντας Aspose.PDF for Java: Οδηγός Βήμα-Βήμα

@@ -237,5 +237,5 @@ Veel plezier met coderen, en moge je PDF‑bestanden altijd print‑klaar zijn!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF naar XML te converteren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Hoe de voortgang van PDF-conversie te volgen met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Hoe PDF naar XML te converteren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Hoe de voortgang van PDF-conversie te volgen met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

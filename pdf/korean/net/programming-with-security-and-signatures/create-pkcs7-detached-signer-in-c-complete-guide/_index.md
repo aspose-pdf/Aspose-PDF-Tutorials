@@ -203,6 +203,6 @@ openssl pkcs7 -inform DER -in SignedDocument.p7s -print_certs -noout
 
 ## 관련 튜토리얼
 
-- [Aspose.PDF Java로 인터랙티브 PDF 양식 만들기: 종합 가이드](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
+- [Aspose.PDF Java로 인터랙티브 PDF 양식 만들기: 종합 가이드](/pdf/ko/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Aspose Pdf Net으로 커스텀 PDF 스탬프 만들기](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Aspose Pdf Dot Net으로 PDF에 커스텀 테이블 만들기](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)

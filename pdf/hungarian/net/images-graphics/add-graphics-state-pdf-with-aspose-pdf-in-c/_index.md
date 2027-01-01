@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Grafikus állapot hozzáadása PDF-hez az Aspose.Pdf C# használatával a
   PDF átlátszóságának módosításához. Kövesse ezt a lépésről‑lépésre útmutatót az egyedi
   grafikus állapotok beágyazásához és az átlátszóság vezérléséhez.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -187,5 +187,5 @@ Az alábbiakban a teljes program található, amelyet beilleszthetsz egy konzola
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/hu/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/hu/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

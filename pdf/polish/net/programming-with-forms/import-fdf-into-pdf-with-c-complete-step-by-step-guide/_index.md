@@ -194,6 +194,6 @@ Miłego kodowania! 🚀
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
-- [Jak importować dane XFDF do PDF‑ów przy użyciu Aspose.PDF .NET&#58; Kompletny przewodnik](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
-- [Jak importować dane formularza PDF przy użyciu C# i Aspose.PDF for .NET&#58; Kompletny przewodnik](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
-- [Eksport danych PDF do FDF przy użyciu Aspose.PDF for Java&#58; Kompletny przewodnik](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
+- [Jak importować dane XFDF do PDF‑ów przy użyciu Aspose.PDF .NET&#58; Kompletny przewodnik](/pdf/pl/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
+- [Jak importować dane formularza PDF przy użyciu C# i Aspose.PDF for .NET&#58; Kompletny przewodnik](/pdf/pl/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
+- [Eksport danych PDF do FDF przy użyciu Aspose.PDF for Java&#58; Kompletny przewodnik](/pdf/pl/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)

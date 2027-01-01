@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Tambahkan state grafis PDF menggunakan Aspose.Pdf di C# untuk memodifikasi
   transparansi PDF. Ikuti panduan langkah demi langkah ini untuk menyematkan state
   grafis khusus dan mengontrol opasitas.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -235,5 +235,5 @@ class Program
 
 Tutorial berikut mencakup topik terkait yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Tambahkan Transparansi ke PDF dengan Aspose PDF di C# – Panduan Langkah demi Langkah](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Cara Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Tambahkan Transparansi ke PDF dengan Aspose PDF di C# – Panduan Langkah demi Langkah](/pdf/id/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Cara Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/id/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

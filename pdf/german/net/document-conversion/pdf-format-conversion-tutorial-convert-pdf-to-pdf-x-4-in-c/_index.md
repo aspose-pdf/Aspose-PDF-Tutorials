@@ -239,5 +239,5 @@ Viel Spaß beim Coden, und möge Ihr PDF stets druckfertig sein!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF in XML mit Aspose.PDF für .NET&#58; Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Wie man den PDF‑Konvertierungsfortschritt mit Aspose.PDF für .NET&#58; Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Wie man PDF in XML mit Aspose.PDF für .NET&#58; Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Wie man den PDF‑Konvertierungsfortschritt mit Aspose.PDF für .NET&#58; Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

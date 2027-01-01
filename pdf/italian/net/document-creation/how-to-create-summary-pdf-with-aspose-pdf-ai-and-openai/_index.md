@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Crea un PDF di riepilogo usando Aspose.Pdf.AI e OpenAI in C#. Scopri
   come impostare la chiave API di OpenAI, generare un riepilogo PDF e personalizzare
   le opzioni.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -250,5 +250,5 @@ class Program
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come creare un client OpenAI e generare un PDF di riepilogo in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Genera un PDF di riepilogo con l'API Aspose.Pdf.AI in C# – guida passo‑a‑passo](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
+- [Come creare un client OpenAI e generare un PDF di riepilogo in C#](/pdf/it/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Genera un PDF di riepilogo con l'API Aspose.Pdf.AI in C# – guida passo‑a‑passo](/pdf/it/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

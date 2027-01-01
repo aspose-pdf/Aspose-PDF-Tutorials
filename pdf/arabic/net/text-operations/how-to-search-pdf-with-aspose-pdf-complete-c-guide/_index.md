@@ -260,6 +260,6 @@ Aspose.Pdf يقرأ الترتيب المنطقي للنص، متجاهلًا ا
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخراج النص من مناطق محددة في ملفات PDF باستخدام Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [كيفية استخراج النص المميز من ملفات PDF باستخدام Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [كيفية استخراج بيانات تعريف PDF باستخدام Aspose.PDF for .NET (دليل C#)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [كيفية استخراج النص من مناطق محددة في ملفات PDF باستخدام Aspose.PDF for .NET](/pdf/ar/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [كيفية استخراج النص المميز من ملفات PDF باستخدام Aspose.PDF for .NET](/pdf/ar/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [كيفية استخراج بيانات تعريف PDF باستخدام Aspose.PDF for .NET (دليل C#)](/pdf/ar/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

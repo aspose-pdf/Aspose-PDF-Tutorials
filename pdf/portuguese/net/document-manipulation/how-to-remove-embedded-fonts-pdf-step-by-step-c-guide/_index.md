@@ -227,6 +227,6 @@ Tem um caso de uso diferente? Talvez você precise manter certas fontes enquanto
 
 ## Tutoriais Relacionados
 
-- [Desincorporar Fontes em PDFs Usando Aspose.PDF para .NET: Reduzir Tamanho de Arquivo e Melhorar Performance](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [Como Incorporar e Subconjuntar Fontes em PDFs Usando Aspose.PDF para .NET – Guia Completo](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [Como Remover Todos os Anexos de um PDF Usando Aspose.PDF .NET: Guia Completo](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Desincorporar Fontes em PDFs Usando Aspose.PDF para .NET: Reduzir Tamanho de Arquivo e Melhorar Performance](/pdf/pt/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [Como Incorporar e Subconjuntar Fontes em PDFs Usando Aspose.PDF para .NET – Guia Completo](/pdf/pt/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [Como Remover Todos os Anexos de um PDF Usando Aspose.PDF .NET: Guia Completo](/pdf/pt/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

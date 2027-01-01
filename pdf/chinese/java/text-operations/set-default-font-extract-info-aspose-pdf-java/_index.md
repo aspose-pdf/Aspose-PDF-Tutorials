@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF for Java 设置默认字体并从 PDF 中提取页数等元数据。使用这些自动化解决方案增强您的文档处理能力。"
 "title": "使用 Aspose.PDF Java 设置默认字体并提取 PDF 信息"

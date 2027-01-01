@@ -234,4 +234,4 @@ A: Apache PDFBox와 iText도 열기 동작을 조작할 수 있지만, 더 저�
 
 - [Aspose.PDF Java 튜토리얼: PDF 열기, 로드 및 XMP 메타데이터 효과적으로 접근하기](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Aspose.PDF for Java를 사용하여 PDF에 목차(TOC) 만들기: 개발자 가이드](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [Aspose.PDF for Java로 AES-256을 사용해 PDF 암호화하는 방법: 단계별 가이드](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
+- Aspose.PDF for Java로 AES-256을 사용해 PDF 암호화하는 방법: 단계별 가이드

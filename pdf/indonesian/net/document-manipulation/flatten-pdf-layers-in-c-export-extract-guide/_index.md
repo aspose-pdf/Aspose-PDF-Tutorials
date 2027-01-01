@@ -241,6 +241,6 @@ Jika Anda mengalami kendala
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Tambahkan Lapisan ke File PDF](/pdf/english/net/programming-with-document/addlayers/)
-- [Tambahkan Lapisan Garis Berwarna ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [Cara membuat lapisan PDF dengan Aspose.PDF untuk Java – Panduan Langkah‑demi‑Langkah](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Tambahkan Lapisan ke File PDF](/pdf/id/net/programming-with-document/addlayers/)
+- [Tambahkan Lapisan Garis Berwarna ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/id/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [Cara membuat lapisan PDF dengan Aspose.PDF untuk Java – Panduan Langkah‑demi‑Langkah](/pdf/id/java/advanced-features/create-pdf-layers-aspose-java/)

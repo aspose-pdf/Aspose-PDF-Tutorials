@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Scopri come gestire in modo efficiente i PDF con Aspose.PDF per .NET. Aggiungi, estrai e dividi i file PDF in modo semplice con questa guida dettagliata."
 "title": "Padroneggia la manipolazione dei PDF in .NET usando Aspose.PDF - Una guida completa"

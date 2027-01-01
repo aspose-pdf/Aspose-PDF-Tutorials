@@ -208,6 +208,6 @@ Kodlamanın tadını çıkarın! 🚀
 
 Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsayan aşağıdaki öğreticiler bulunmaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF .NET Kullanarak PDF'lere XFDF Verisi Nasıl İçe Aktarılır&#58; Kapsamlı Bir Kılavuz](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
-- [C# ve Aspose.PDF for .NET Kullanarak PDF Form Verisi Nasıl İçe Aktarılır&#58; Tam Bir Kılavuz](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
-- [Aspose.PDF for Java Kullanarak PDF Verisini FDF'ye Aktarma&#58; Kapsamlı Bir Kılavuz](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
+- [Aspose.PDF .NET Kullanarak PDF'lere XFDF Verisi Nasıl İçe Aktarılır&#58; Kapsamlı Bir Kılavuz](/pdf/tr/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
+- [C# ve Aspose.PDF for .NET Kullanarak PDF Form Verisi Nasıl İçe Aktarılır&#58; Tam Bir Kılavuz](/pdf/tr/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
+- [Aspose.PDF for Java Kullanarak PDF Verisini FDF'ye Aktarma&#58; Kapsamlı Bir Kılavuz](/pdf/tr/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)

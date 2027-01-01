@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Přidejte průhlednost do PDF pomocí Aspose.PDF pro .NET, upravte zdroje
   PDF a uložte upravené PDF soubory v jediném spustitelném příkladu.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -191,6 +191,6 @@ Otevřete `output.pdf` v libovolném PDF prohlížeči (Adobe Reader, Chrome atd
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidat průhlednost do PDF s Aspose.PDF – Kompletní C# průvodce](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
-- [Jak přidat razítka na stránky v PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Jak přidat obrázky do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
+- [Přidat průhlednost do PDF s Aspose.PDF – Kompletní C# průvodce](/pdf/cs/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
+- [Jak přidat razítka na stránky v PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/cs/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Jak přidat obrázky do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/cs/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)

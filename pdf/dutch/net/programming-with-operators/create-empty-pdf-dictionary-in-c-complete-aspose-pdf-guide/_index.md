@@ -248,5 +248,5 @@ Vanaf hier kun je:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe je gestippelde lijnen maakt in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Rechthoeken maken & vullen in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Hoe je gestippelde lijnen maakt in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Rechthoeken maken & vullen in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

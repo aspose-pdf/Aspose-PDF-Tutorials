@@ -225,5 +225,5 @@ Signature ID: 1, Compromised: False
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Проверка подписи PDF в C# – полное руководство по проверке цифровой подписи PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Aspose Pdf Net проверка цифровой подписи](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Проверка подписи PDF в C# – полное руководство по проверке цифровой подписи PDF](/pdf/ru/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Aspose Pdf Net проверка цифровой подписи](/pdf/ru/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

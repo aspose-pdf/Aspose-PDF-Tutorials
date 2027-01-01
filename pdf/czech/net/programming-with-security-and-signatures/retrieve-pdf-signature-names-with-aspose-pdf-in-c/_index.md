@@ -243,6 +243,6 @@ Klidně experimentujte, upravujte výstup konzole nebo integrujte logiku do webo
 
 ## Související tutoriály
 
-- [Extrahovat informace o digitálním podpisu z PDF pomocí Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Extrahovat informace o digitálním podpisu z PDF Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Extrahovat informace o digitálním podpisu z PDF Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extrahovat informace o digitálním podpisu z PDF pomocí Aspose.PDF](/pdf/cs/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extrahovat informace o digitálním podpisu z PDF Aspose Pdf](/pdf/cs/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extrahovat informace o digitálním podpisu z PDF Aspose Pdf](/pdf/cs/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)

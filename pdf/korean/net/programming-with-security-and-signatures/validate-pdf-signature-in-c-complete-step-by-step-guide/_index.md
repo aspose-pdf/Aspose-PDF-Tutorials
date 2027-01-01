@@ -222,5 +222,5 @@ OCSP 엔드포인트를 조정하고, 자체 인증서 저장소를 연결하거
 
 ## 관련 튜토리얼
 
-- [C#에서 PDF 서명 검증 – 디지털 서명 PDF 검증 완전 가이드](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [C#에서 PDF 서명 검증 – 디지털 서명 PDF 검증 완전 가이드](/pdf/ko/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net 디지털 서명 검증](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

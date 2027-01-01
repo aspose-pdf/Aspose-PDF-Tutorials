@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: إنشاء ملف PDF ملخص باستخدام Aspose.Pdf.AI وOpenAI في C#. تعلم كيفية تعيين
   مفتاح API الخاص بـ OpenAI، إنشاء ملخص PDF، وتخصيص الخيارات.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -248,5 +248,5 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة للكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF في C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [إنشاء ملف PDF ملخص باستخدام Aspose.Pdf.AI API في C# – دليل خطوة بخطوة](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
+- [كيفية إنشاء عميل OpenAI وتوليد ملخص PDF في C#](/pdf/ar/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [إنشاء ملف PDF ملخص باستخدام Aspose.Pdf.AI API في C# – دليل خطوة بخطوة](/pdf/ar/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

@@ -204,6 +204,6 @@ class Program
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικότατα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑προς‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να επαληθεύσετε την υπογραφή σε PDF χρησιμοποιώντας C# – Πλήρης οδηγός Aspose](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [Πώς να εξάγετε πληροφορίες υπογραφής PDF χρησιμοποιώντας Aspose.PDF .NET: Οδηγός βήμα προς βήμα](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Επικύρωση ψηφιακής υπογραφής PDF σε C# – Πλήρης οδηγός Aspose-Pdf](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [Πώς να επαληθεύσετε την υπογραφή σε PDF χρησιμοποιώντας C# – Πλήρης οδηγός Aspose](/pdf/el/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [Πώς να εξάγετε πληροφορίες υπογραφής PDF χρησιμοποιώντας Aspose.PDF .NET: Οδηγός βήμα προς βήμα](/pdf/el/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Επικύρωση ψηφιακής υπογραφής PDF σε C# – Πλήρης οδηγός Aspose-Pdf](/pdf/el/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

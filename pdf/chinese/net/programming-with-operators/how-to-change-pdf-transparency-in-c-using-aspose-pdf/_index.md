@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: 学习如何在 C# 中使用 Aspose.Pdf 更改 PDF 透明度。本分步指南涵盖 PDF 不透明度、混合模式和图形状态编辑。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -153,4 +153,4 @@ using (var document = new Document(inputPath))
 
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose.PDF 更改 PDF 不透明度 – 完整 C# 指南](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
+- [使用 Aspose.PDF 更改 PDF 不透明度 – 完整 C# 指南](/pdf/zh/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)

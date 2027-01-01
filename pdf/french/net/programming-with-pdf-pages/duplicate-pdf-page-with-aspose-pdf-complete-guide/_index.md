@@ -222,6 +222,6 @@ N'hésitez pas à modifier le code, poser des questions dans les commentaires, o
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Insérer une page vide dans un PDF en utilisant Aspose.PDF .NET&#58; Guide complet](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
-- [Comment ajouter une page vide à la fin d'un PDF en utilisant Aspose.PDF for .NET | Guide étape par étape](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Ajouter des sauts de page dans un PDF en utilisant Aspose.PDF for .NET&#58; Guide complet](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Insérer une page vide dans un PDF en utilisant Aspose.PDF .NET&#58; Guide complet](/pdf/fr/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
+- [Comment ajouter une page vide à la fin d'un PDF en utilisant Aspose.PDF for .NET | Guide étape par étape](/pdf/fr/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Ajouter des sauts de page dans un PDF en utilisant Aspose.PDF for .NET&#58; Guide complet](/pdf/fr/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)

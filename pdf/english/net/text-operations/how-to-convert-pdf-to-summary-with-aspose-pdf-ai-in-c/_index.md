@@ -187,6 +187,6 @@ Feel free to experiment with temperature settings, custom prompts, or batch proc
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Convert MHT Files to PDF Using Aspose.PDF for .NET - A Step-by-Step Guide](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
-- [How to Convert CGM Files to PDF Using Aspose.PDF for .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
-- [How to Convert CGM Files to PDF Using Aspose.PDF for .NET: A Developer's Guide](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
+- [How to Convert MHT Files to PDF Using Aspose.PDF for .NET - A Step-by-Step Guide](/pdf/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
+- [How to Convert CGM Files to PDF Using Aspose.PDF for .NET](/pdf/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
+- [How to Convert CGM Files to PDF Using Aspose.PDF for .NET: A Developer's Guide](/pdf/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)

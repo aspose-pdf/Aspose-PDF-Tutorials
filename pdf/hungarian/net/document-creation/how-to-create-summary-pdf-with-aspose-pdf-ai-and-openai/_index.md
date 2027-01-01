@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Készíts összefoglaló PDF-et az Aspose.Pdf.AI és az OpenAI használatával
   C#-ban. Tanulja meg, hogyan állítsa be az OpenAI API kulcsot, generáljon PDF-összefoglalót,
   és testreszabja a beállításokat.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -251,5 +251,5 @@ class Program
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozd létre az OpenAI klienst és generálj PDF‑összefoglalót C#‑ban](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Összefoglaló PDF készítése az Aspose.Pdf.AI API-val C#‑ban – lépésről‑lépésre útmutató](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
+- [Hogyan hozd létre az OpenAI klienst és generálj PDF‑összefoglalót C#‑ban](/pdf/hu/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Összefoglaló PDF készítése az Aspose.Pdf.AI API-val C#‑ban – lépésről‑lépésre útmutató](/pdf/hu/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

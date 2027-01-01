@@ -178,6 +178,6 @@ Heb je vragen over randgevallen of heb je hulp nodig bij een specifieke PDF‑la
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een lege pagina aan het einde van een PDF toevoegen met Aspose.PDF voor .NET | Stapsgewijze gids](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Pagina‑breuken toevoegen in PDF met Aspose.PDF voor .NET: Een complete gids](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-- [Hoe paginanummers toevoegen en aanpassen in PDF's met Aspose.PDF voor .NET | Documentmanipulatie‑gids](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Hoe een lege pagina aan het einde van een PDF toevoegen met Aspose.PDF voor .NET | Stapsgewijze gids](/pdf/nl/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Pagina‑breuken toevoegen in PDF met Aspose.PDF voor .NET: Een complete gids](/pdf/nl/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Hoe paginanummers toevoegen en aanpassen in PDF's met Aspose.PDF voor .NET | Documentmanipulatie‑gids](/pdf/nl/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

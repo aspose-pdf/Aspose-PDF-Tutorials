@@ -242,5 +242,5 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [проверка подписи pdf в C# – полное руководство по валидации цифровой подписи PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Как извлечь информацию о подписи PDF с помощью Aspose.PDF .NET: пошаговое руководство](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [проверка подписи pdf в C# – полное руководство по валидации цифровой подписи PDF](/pdf/ru/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Как извлечь информацию о подписи PDF с помощью Aspose.PDF .NET: пошаговое руководство](/pdf/ru/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)

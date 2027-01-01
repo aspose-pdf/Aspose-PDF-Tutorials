@@ -227,6 +227,6 @@ Cobalah, sesuaikan DPI, dan lihat betapa bersihnya output untuk file Word Anda s
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Konversi Halaman PDF ke PNG Aspose Dotnet](/pdf/german/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Konversi Halaman PDF ke PNG Aspose Dotnet](/pdf/french/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Konversi Halaman PDF ke PNG Aspose Dotnet](/pdf/spanish/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Konversi Halaman PDF ke PNG Aspose Dotnet](/pdf/id/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Konversi Halaman PDF ke PNG Aspose Dotnet](/pdf/id/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Konversi Halaman PDF ke PNG Aspose Dotnet](/pdf/id/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)

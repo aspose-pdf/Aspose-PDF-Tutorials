@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "学习如何使用 Aspose.PDF .NET 的 MakeNUp 方法高效地将多个 PDF 页面重新排列成新的布局。非常适合新闻稿、宣传册和报告。"
 "title": "掌握 Aspose.PDF .NET 的 MakeNUp 方法，实现高效的 PDF 布局"

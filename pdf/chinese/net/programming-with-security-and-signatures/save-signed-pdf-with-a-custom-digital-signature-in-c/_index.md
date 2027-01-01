@@ -200,6 +200,6 @@ class Program
 
 以下教程涵盖了与本指南技术紧密相关的主题，每个资源都提供了完整的代码示例和逐步说明，帮助您掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 C# 验证 PDF 中的签名 – 完整 Aspose 指南](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [如何使用 Aspose.PDF .NET 提取 PDF 签名信息：一步一步指南](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [在 C# 中验证数字签名 PDF – 完整 Aspose-Pdf 指南](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [如何使用 C# 验证 PDF 中的签名 – 完整 Aspose 指南](/pdf/zh/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [如何使用 Aspose.PDF .NET 提取 PDF 签名信息：一步一步指南](/pdf/zh/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [在 C# 中验证数字签名 PDF – 完整 Aspose-Pdf 指南](/pdf/zh/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

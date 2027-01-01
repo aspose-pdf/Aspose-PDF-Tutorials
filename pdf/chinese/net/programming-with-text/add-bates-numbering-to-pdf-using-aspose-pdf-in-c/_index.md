@@ -205,5 +205,5 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步运用 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Create PDF Document C# – Add Bates Numbering](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [Add Bates Numbering PDF – Step‑by‑Step Guide to Number PDF Pages](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [Create PDF Document C# – Add Bates Numbering](/pdf/zh/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [Add Bates Numbering PDF – Step‑by‑Step Guide to Number PDF Pages](/pdf/zh/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

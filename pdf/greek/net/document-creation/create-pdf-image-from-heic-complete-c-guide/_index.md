@@ -279,6 +279,6 @@ namespace HeicToPdfDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Προσθέσετε Κεφαλίδα Εικόνας σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Πώς να Προσθέσετε Σφραγίδα Εικόνας σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Προσθήκη Σφραγίδας Εικόνας στο Υποσέλιδο PDF χρησιμοποιώντας Aspose.PDF .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Πώς να Προσθέσετε Κεφαλίδα Εικόνας σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Πώς να Προσθέσετε Σφραγίδα Εικόνας σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Προσθήκη Σφραγίδας Εικόνας στο Υποσέλιδο PDF χρησιμοποιώντας Aspose.PDF .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

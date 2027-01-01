@@ -260,6 +260,6 @@ A: Aspose.Pdf 提供 30 天试用。生产环境需要购买许可证，但 API 
 
 以下教程紧扣本指南中展示的技术，帮助你进一步掌握相关 API 功能，并提供可直接运行的代码示例和逐步说明，便于你在项目中探索替代实现方案。
 
-- [如何使用 Aspose.PDF for .NET 在 PDF 中添加页面印章：完整指南](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [如何使用 Aspose.PDF for .NET 在 PDF 中添加页码印章 | 水印与背景](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [如何使用 Aspose.PDF for .NET 添加并自定义 PDF 页码 | 文档操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [如何使用 Aspose.PDF for .NET 在 PDF 中添加页面印章：完整指南](/pdf/zh/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [如何使用 Aspose.PDF for .NET 在 PDF 中添加页码印章 | 水印与背景](/pdf/zh/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [如何使用 Aspose.PDF for .NET 添加并自定义 PDF 页码 | 文档操作指南](/pdf/zh/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

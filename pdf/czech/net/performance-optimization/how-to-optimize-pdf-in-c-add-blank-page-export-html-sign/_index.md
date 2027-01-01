@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Naučte se, jak optimalizovat PDF v C# pomocí bezztrátové komprese obrázků,
   vložit prázdnou stránku, exportovat PDF do HTML a přidat digitální podpis – vše
   v jednom průvodci.
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

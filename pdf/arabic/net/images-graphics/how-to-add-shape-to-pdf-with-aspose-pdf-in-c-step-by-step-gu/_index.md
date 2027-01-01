@@ -255,6 +255,6 @@ Document pdfDoc = new Document(inputPath, new LoadOptions { Password = "mySecret
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [كيفية إضافة وتخصيص أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | دليل تعديل المستندات](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [كيفية إضافة روابط تشعبية في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
+- [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/ar/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [كيفية إضافة وتخصيص أرقام الصفحات في ملفات PDF باستخدام Aspose.PDF لـ .NET | دليل تعديل المستندات](/pdf/ar/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [كيفية إضافة روابط تشعبية في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/ar/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)

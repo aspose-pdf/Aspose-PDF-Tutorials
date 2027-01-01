@@ -247,6 +247,6 @@ Happy coding, and may your PDFs always print perfectly!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Set Up Aspose.PDF License via Embedded Resource in .NET](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
-- [How to Track PDF Conversion Progress with Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-- [How to Set Up XMP Metadata in a PDF Using Aspose.PDF](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
+- [How to Set Up Aspose.PDF License via Embedded Resource in .NET](/pdf/sv/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
+- [How to Track PDF Conversion Progress with Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/sv/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [How to Set Up XMP Metadata in a PDF Using Aspose.PDF](/pdf/sv/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)

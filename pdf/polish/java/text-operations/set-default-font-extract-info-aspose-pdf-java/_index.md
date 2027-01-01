@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Dowiedz się, jak ustawić domyślną czcionkę i wyodrębnić metadane, takie jak liczba stron z plików PDF przy użyciu Aspose.PDF dla Java. Ulepsz przetwarzanie dokumentów dzięki tym zautomatyzowanym rozwiązaniom."
 "title": "Ustaw domyślną czcionkę i wyodrębnij informacje PDF za pomocą Aspose.PDF Java"

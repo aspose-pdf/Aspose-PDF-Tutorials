@@ -250,6 +250,6 @@ Buka `output.pdf` di viewer apa pun (Adobe Reader, Foxit, dll.). Setiap bentuk y
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menambahkan Stempel Teks ke PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Cara Menambahkan Stempel Halaman pada PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Cara Menambahkan Objek Garis dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah‑demi‑Langkah](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Cara Menambahkan Stempel Teks ke PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/id/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Cara Menambahkan Stempel Halaman pada PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/id/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Cara Menambahkan Objek Garis dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah‑demi‑Langkah](/pdf/id/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

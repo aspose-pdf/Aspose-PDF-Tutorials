@@ -244,6 +244,6 @@ foreach (var name in signatureNames)
 
 ## Σχετικά Tutorials
 
-- [Εξαγωγή Πληροφοριών Ψηφιακής Υπογραφής από PDF με Aspose.PDF](/pdf/english/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Εξαγωγή Πληροφοριών Ψηφιακής Υπογραφής από PDF με Aspose.PDF](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Εξαγωγή Πληροφοριών Ψηφιακής Υπογραφής από PDF με Aspose.PDF](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Εξαγωγή Πληροφοριών Ψηφιακής Υπογραφής από PDF με Aspose.PDF](/pdf/el/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Εξαγωγή Πληροφοριών Ψηφιακής Υπογραφής από PDF με Aspose.PDF](/pdf/el/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Εξαγωγή Πληροφοριών Ψηφιακής Υπογραφής από PDF με Aspose.PDF](/pdf/el/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)

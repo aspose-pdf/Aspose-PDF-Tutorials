@@ -233,6 +233,6 @@ You
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengonversi HTML ke PDF di C# menggunakan Aspose.PDF: Panduan Lengkap](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-- [Mengonversi PDF ke HTML Menggunakan Aspose.PDF untuk .NET: Panduan Output Stream](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Mengonversi PDF ke HTML di .NET dengan Jalur Gambar Kustom Menggunakan Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Mengonversi HTML ke PDF di C# menggunakan Aspose.PDF: Panduan Lengkap](/pdf/id/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Mengonversi PDF ke HTML Menggunakan Aspose.PDF untuk .NET: Panduan Output Stream](/pdf/id/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Mengonversi PDF ke HTML di .NET dengan Jalur Gambar Kustom Menggunakan Aspose.PDF](/pdf/id/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)

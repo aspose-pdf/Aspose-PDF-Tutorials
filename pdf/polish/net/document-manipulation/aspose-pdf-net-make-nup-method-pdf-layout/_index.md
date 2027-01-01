@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Dowiedz się, jak efektywnie przeorganizować wiele stron PDF w nowe układy, używając metody MakeNUp w Aspose.PDF .NET. Idealne do newsletterów, broszur i raportów."
 "title": "Poznaj metodę MakeNUp programu Aspose.PDF .NET, aby uzyskać wydajne układy PDF"

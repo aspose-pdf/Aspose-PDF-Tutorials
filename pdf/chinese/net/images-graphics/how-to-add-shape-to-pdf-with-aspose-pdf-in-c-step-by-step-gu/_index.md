@@ -255,6 +255,6 @@ Document pdfDoc = new Document(inputPath, new LoadOptions { Password = "mySecret
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均包含完整可运行的代码示例和逐步解释。
 
-- [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [使用 Aspose.PDF for .NET 为 PDF 添加并自定义页码 | 文档操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [使用 Aspose.PDF for .NET 在 PDF 中添加超链接：全面指南](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
+- [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/zh/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [使用 Aspose.PDF for .NET 为 PDF 添加并自定义页码 | 文档操作指南](/pdf/zh/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [使用 Aspose.PDF for .NET 在 PDF 中添加超链接：全面指南](/pdf/zh/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)

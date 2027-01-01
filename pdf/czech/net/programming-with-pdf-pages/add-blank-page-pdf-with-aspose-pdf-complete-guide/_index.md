@@ -176,6 +176,6 @@ Máte otázky ohledně okrajových případů nebo potřebujete pomoc se specifi
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET | Průvodce krok za krokem](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Přidání zalomení stránky v PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-- [Jak přidat a přizpůsobit číslování stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET | Průvodce krok za krokem](/pdf/cs/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Přidání zalomení stránky v PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/cs/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Jak přidat a přizpůsobit číslování stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/cs/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

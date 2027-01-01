@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: วิธีใช้ Aspose เพื่อแปลง PDF เป็น PDF/X‑1A พร้อมระบุโปรไฟล์ ICC. เรียนรู้ตัวเลือกการแปลง
   PDF, วิธีการเพิ่ม ICC, และการโหลด PDF ด้วย Aspose ใน C#
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -141,6 +141,6 @@ class PdfX1AConverter
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณเอง.
 
-- [วิธีตั้งค่า ICC ในการแปลง PDF ด้วย Aspose – คู่มือฉบับสมบูรณ์](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
-- [วิธีแปลง PDF เป็น PDF/A ด้วย Aspose.PDF for Java : คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [วิธีติดตามความคืบหน้าการแปลง PDF ด้วย Aspose.PDF for .NET : คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [วิธีตั้งค่า ICC ในการแปลง PDF ด้วย Aspose – คู่มือฉบับสมบูรณ์](/pdf/th/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
+- [วิธีแปลง PDF เป็น PDF/A ด้วย Aspose.PDF for Java : คู่มือขั้นตอนต่อขั้นตอน](/pdf/th/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
+- [วิธีติดตามความคืบหน้าการแปลง PDF ด้วย Aspose.PDF for .NET : คู่มือขั้นตอนต่อขั้นตอน](/pdf/th/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

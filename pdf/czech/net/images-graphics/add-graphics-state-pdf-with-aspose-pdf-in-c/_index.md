@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Přidejte grafický stav PDF pomocí Aspose.Pdf v C# pro úpravu průhlednosti
   PDF. Postupujte podle tohoto krok‑za‑krokem průvodce, abyste vložili vlastní grafické
   stavy a ovládali neprůhlednost.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -185,5 +185,5 @@ Níže je kompletní program, který můžete zkopírovat a vložit do konzolov�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidání průhlednosti do PDF pomocí Aspose PDF v C# – krok za krokem](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Jak přidat obrázkový razítko do PDF pomocí Aspose.PDF pro .NET: komplexní průvodce](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Přidání průhlednosti do PDF pomocí Aspose PDF v C# – krok za krokem](/pdf/cs/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Jak přidat obrázkový razítko do PDF pomocí Aspose.PDF pro .NET: komplexní průvodce](/pdf/cs/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

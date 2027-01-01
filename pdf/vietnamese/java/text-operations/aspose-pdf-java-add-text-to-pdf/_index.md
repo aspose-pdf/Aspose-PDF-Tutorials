@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Tìm hiểu cách thêm văn bản vào tài liệu PDF hiện có một cách liền mạch bằng Aspose.PDF cho Java. Hướng dẫn này bao gồm cách tải, chỉnh sửa và lưu tệp PDF một cách dễ dàng."
 "title": "Cách thêm văn bản vào PDF bằng Aspose.PDF cho Java: Hướng dẫn toàn diện"

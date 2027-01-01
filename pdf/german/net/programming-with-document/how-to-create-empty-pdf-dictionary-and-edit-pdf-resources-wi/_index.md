@@ -272,5 +272,5 @@ Sie wissen jetzt, wie man **create empty PDF dictionary**‑Objekte und **edit P
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Benutzerdefinierten graphics state in PDF mit Aspose.Pdf erstellen](/pdf/english/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
-- [Wie man einen leeren graphics state in einer PDF mit C# erstellt](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
+- Benutzerdefinierten graphics state in PDF mit Aspose.Pdf erstellen
+- [Wie man einen leeren graphics state in einer PDF mit C# erstellt](/pdf/de/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

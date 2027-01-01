@@ -250,6 +250,6 @@ Sırada ne var? Son kaydetmeden önce su işaretleri ekleme veya form düzleşti
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose.PDF for .NET Kullanarak PDF'yi XML'e Dönüştürme: Adım Adım Kılavuz](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Aspose.PDF for .NET (Adım Adım Kılavuz) Kullanarak PDF Sayfalarını Görsellere Dönüştürme](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [Aspose.PDF for .NET Kullanarak PDF'yi TIFF'e Dönüştürme: Adım Adım Kılavuz](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [Aspose.PDF for .NET Kullanarak PDF'yi XML'e Dönüştürme: Adım Adım Kılavuz](/pdf/tr/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Aspose.PDF for .NET (Adım Adım Kılavuz) Kullanarak PDF Sayfalarını Görsellere Dönüştürme](/pdf/tr/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Aspose.PDF for .NET Kullanarak PDF'yi TIFF'e Dönüştürme: Adım Adım Kılavuz](/pdf/tr/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

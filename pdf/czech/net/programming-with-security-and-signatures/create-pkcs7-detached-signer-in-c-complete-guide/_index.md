@@ -202,6 +202,6 @@ Níže je kompletní program připravený ke zkopírování a vložení. Kompilu
 
 ## Související tutoriály
 
-- [Vytvoření interaktivních PDF formulářů s Aspose.PDF Java: Kompletní průvodce](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
+- [Vytvoření interaktivních PDF formulářů s Aspose.PDF Java: Kompletní průvodce](/pdf/cs/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Vytvoření vlastních PDF razítek Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Vytvoření vlastních tabulek v PDF Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)

@@ -283,6 +283,6 @@ else
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μετατρέψετε το μέγεθος σελίδας PDF σε A4 χρησιμοποιώντας Aspose.PDF .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [Πώς να μετατρέψετε PDF σε XPS χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός Προγραμματιστή](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [Πώς να μετατρέψετε σελίδες PDF σε εικόνες χρησιμοποιώντας Aspose.PDF for .NET (Οδηγός Βήμα‑βήμα)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Πώς να μετατρέψετε το μέγεθος σελίδας PDF σε A4 χρησιμοποιώντας Aspose.PDF .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/el/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Πώς να μετατρέψετε PDF σε XPS χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός Προγραμματιστή](/pdf/el/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [Πώς να μετατρέψετε σελίδες PDF σε εικόνες χρησιμοποιώντας Aspose.PDF for .NET (Οδηγός Βήμα‑βήμα)](/pdf/el/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

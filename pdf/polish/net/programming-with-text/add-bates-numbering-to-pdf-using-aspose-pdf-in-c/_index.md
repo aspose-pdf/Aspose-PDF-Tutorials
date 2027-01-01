@@ -209,5 +209,5 @@ Gotowy, aby zautomatyzować przepływ pracy dokumentów prawnych? Dodaj kod do s
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Create PDF Document C# – Add Bates Numbering](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [Add Bates Numbering PDF – Step‑by‑Step Guide to Number PDF Pages](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [Create PDF Document C# – Add Bates Numbering](/pdf/pl/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [Add Bates Numbering PDF – Step‑by‑Step Guide to Number PDF Pages](/pdf/pl/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

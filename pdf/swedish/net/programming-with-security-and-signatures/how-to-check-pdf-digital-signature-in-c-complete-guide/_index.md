@@ -257,6 +257,6 @@ Vad blir nästa steg i din inlärningsväg? Prova att lägga till stöd för fle
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man extraherar PDF‑signaturinformation med Aspose.PDF .NET: En steg‑för‑steg‑guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Hur man extraherar bilder från PDF‑signaturfält med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
+- [Hur man extraherar PDF‑signaturinformation med Aspose.PDF .NET: En steg‑för‑steg‑guide](/pdf/sv/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Hur man extraherar bilder från PDF‑signaturfält med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signatur Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

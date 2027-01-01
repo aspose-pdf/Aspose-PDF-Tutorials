@@ -233,4 +233,4 @@ A: Apache PDFBox や iText でもオープンアクションを操作できま�
 
 - [Aspose.PDF Java チュートリアル: PDF のオープン、ロード、XMP メタデータへの効果的なアクセス](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Aspose.PDF for Java を使用した PDF の目次 (TOC) 作成: 開発者ガイド](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [Aspose.PDF for Java で AES-256 を使用して PDF を暗号化する方法: ステップバイステップガイド](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
+- Aspose.PDF for Java で AES-256 を使用して PDF を暗号化する方法: ステップバイステップガイド

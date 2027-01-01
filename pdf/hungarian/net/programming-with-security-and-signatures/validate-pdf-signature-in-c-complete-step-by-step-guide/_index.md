@@ -224,5 +224,5 @@ Nyugodtan finomítsd az OCSP végpontot, csatlakoztasd a saját tanúsítványt�
 
 ## Kapcsolódó oktatóanyagok
 
-- [PDF aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás ellenőrzéséhez](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [PDF aláírás ellenőrzése C#‑ban – Teljes útmutató a digitális aláírás ellenőrzéséhez](/pdf/hu/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf .NET digitális aláírás ellenőrzése](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java を使用して、既存の PDF ドキュメントにシームレスにテキストを追加する方法を学びましょう。このガイドでは、PDF ファイルの読み込み、編集、保存を簡単に行う方法について説明します。"
 "title": "Aspose.PDF for Java を使用して PDF にテキストを追加する方法 - 総合ガイド"

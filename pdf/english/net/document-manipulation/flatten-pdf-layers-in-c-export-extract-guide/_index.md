@@ -239,6 +239,6 @@ If you hit any
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Add Layers To PDF File](/pdf/english/net/programming-with-document/addlayers/)
-- [Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Add Layers To PDF File](/pdf/net/programming-with-document/addlayers/)
+- [Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/java/advanced-features/create-pdf-layers-aspose-java/)

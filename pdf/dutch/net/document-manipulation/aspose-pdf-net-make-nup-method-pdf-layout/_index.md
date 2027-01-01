@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Leer hoe u meerdere PDF-pagina's efficiënt kunt herschikken naar nieuwe lay-outs met behulp van de MakeNUp-methode van Aspose.PDF .NET. Ideaal voor nieuwsbrieven, brochures en rapporten."
 "title": "Beheers de MakeNUp-methode van Aspose.PDF .NET voor efficiënte PDF-layouts"

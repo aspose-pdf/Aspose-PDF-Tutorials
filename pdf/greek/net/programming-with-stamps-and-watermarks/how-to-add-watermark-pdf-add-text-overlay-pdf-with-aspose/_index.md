@@ -280,6 +280,6 @@ var customStamp = new TextStamp("Confidential – For Internal Use Only")
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Προσθέσετε και να Ευθυγραμμίσετε Σφραγίδες Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET | Υδατογραφήματα & Υπόβαθρα](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Πώς να Προσθέσετε Περιστρεφόμενο Υδατογράφημα Εικόνας σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
-- [Πώς να Προσθέσετε Σφραγίδα Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF .NET: Αναλυτικός Οδηγός](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Πώς να Προσθέσετε και να Ευθυγραμμίσετε Σφραγίδες Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET | Υδατογραφήματα & Υπόβαθρα](/pdf/el/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Πώς να Προσθέσετε Περιστρεφόμενο Υδατογράφημα Εικόνας σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET](/pdf/el/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
+- [Πώς να Προσθέσετε Σφραγίδα Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF .NET: Αναλυτικός Οδηγός](/pdf/el/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

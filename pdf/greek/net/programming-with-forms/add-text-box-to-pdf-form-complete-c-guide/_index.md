@@ -260,6 +260,6 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Προσθέσετε Πεδία TextBox σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Πώς να Προσθέσετε και να Εξάγετε Πεδία Φόρμας PDF χρησιμοποιώντας Aspose.PDF για .NET: Αναλυτικός Οδηγός](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-- [Πώς να Προσθέσετε Tooltips σε Κείμενο PDF χρησιμοποιώντας Aspose.PDF για .NET (Φόρμες & Σημειώσεις)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
+- [Πώς να Προσθέσετε Πεδία TextBox σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Πώς να Προσθέσετε και να Εξάγετε Πεδία Φόρμας PDF χρησιμοποιώντας Aspose.PDF για .NET: Αναλυτικός Οδηγός](/pdf/el/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Πώς να Προσθέσετε Tooltips σε Κείμενο PDF χρησιμοποιώντας Aspose.PDF για .NET (Φόρμες & Σημειώσεις)](/pdf/el/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)

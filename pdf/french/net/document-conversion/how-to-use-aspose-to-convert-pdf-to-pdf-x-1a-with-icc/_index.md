@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Comment utiliser Aspose pour convertir un PDF en PDF/X‑1A tout en spécifiant
   un profil ICC. Découvrez les options de conversion PDF, comment ajouter un ICC et
   charger un PDF avec Aspose en C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -143,6 +143,6 @@ Assembler les trois étapes donne un programme autonome que vous pouvez copier�
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment définir l’ICC dans la conversion PDF Aspose – Guide complet](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
-- [Comment convertir des PDF en PDF/A avec Aspose.PDF pour Java : guide étape par étape](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Comment suivre la progression de la conversion PDF avec Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Comment définir l’ICC dans la conversion PDF Aspose – Guide complet](/pdf/fr/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
+- [Comment convertir des PDF en PDF/A avec Aspose.PDF pour Java : guide étape par étape](/pdf/fr/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
+- [Comment suivre la progression de la conversion PDF avec Aspose.PDF pour .NET : guide étape par étape](/pdf/fr/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

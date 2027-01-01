@@ -265,6 +265,6 @@ Ada pertanyaan lebih lanjut tentang Aspose.Pdf atau pencetakan PDF?
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Cara Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Cara Menambahkan Header Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Cara Menambahkan Footer Gambar ke PDF Menggunakan Aspose.PDF .NET dalam C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [Cara Menambahkan Stempel Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/id/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Cara Menambahkan Header Gambar ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/id/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Cara Menambahkan Footer Gambar ke PDF Menggunakan Aspose.PDF .NET dalam C#](/pdf/id/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

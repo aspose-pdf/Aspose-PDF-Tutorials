@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Erfahren Sie, wie Sie mit Aspose.PDF für Java eine Standardschriftart festlegen und Metadaten wie die Seitenanzahl aus PDFs extrahieren. Optimieren Sie Ihre Dokumentenverarbeitung mit diesen automatisierten Lösungen."
 "title": "Standardschriftart festlegen und PDF-Informationen mit Aspose.PDF Java extrahieren"

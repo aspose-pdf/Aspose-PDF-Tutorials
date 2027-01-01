@@ -252,6 +252,6 @@ Got a twist you tried? Share it in the comments, or fire away with questions. Ha
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.PDF for Java で PDF にタグ付けする方法 - アクセシブル PDF](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
-- [Java で Aspose.PDF を使用して PDF にタグ付けする方法：アクセシビリティと構造化の完全ガイド](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
-- [Aspose.PDF for Java を使用して画像付きアクセシブル PDF を作成する方法](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
+- [Aspose.PDF for Java で PDF にタグ付けする方法 - アクセシブル PDF](/pdf/ja/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
+- [Java で Aspose.PDF を使用して PDF にタグ付けする方法：アクセシビリティと構造化の完全ガイド](/pdf/ja/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
+- [Aspose.PDF for Java を使用して画像付きアクセシブル PDF を作成する方法](/pdf/ja/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)

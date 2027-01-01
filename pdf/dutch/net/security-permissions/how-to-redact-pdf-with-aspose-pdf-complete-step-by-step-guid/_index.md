@@ -232,6 +232,6 @@ Voel je vrij om te experimenteren, de afmetingen van de rechthoek aan te passen,
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF‑annotaties te verwijderen met Aspose.PDF voor .NET: Een complete gids](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [Hoe specifieke metadata uit PDF's te verwijderen met Aspose.PDF voor Java: Een uitgebreide gids](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [Hoe alle bijlagen uit een PDF te verwijderen met Aspose.PDF .NET: Een uitgebreide gids](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Hoe PDF‑annotaties te verwijderen met Aspose.PDF voor .NET: Een complete gids](/pdf/nl/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [Hoe specifieke metadata uit PDF's te verwijderen met Aspose.PDF voor Java: Een uitgebreide gids](/pdf/nl/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [Hoe alle bijlagen uit een PDF te verwijderen met Aspose.PDF .NET: Een uitgebreide gids](/pdf/nl/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

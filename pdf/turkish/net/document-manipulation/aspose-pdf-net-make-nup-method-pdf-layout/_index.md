@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Aspose.PDF .NET'in MakeNUp yöntemini kullanarak birden fazla PDF sayfasını yeni düzenlere verimli bir şekilde nasıl yeniden düzenleyeceğinizi öğrenin. Haber bültenleri, broşürler ve raporlar için idealdir."
 "title": "Verimli PDF Düzenleri için Aspose.PDF .NET'in MakeNUp Yöntemini Öğrenin"

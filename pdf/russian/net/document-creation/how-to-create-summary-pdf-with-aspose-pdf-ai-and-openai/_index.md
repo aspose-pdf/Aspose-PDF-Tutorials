@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Создайте PDF‑резюме с помощью Aspose.Pdf.AI и OpenAI на C#. Узнайте,
   как установить ключ API OpenAI, сгенерировать PDF‑резюме и настроить параметры.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -247,5 +247,5 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать клиент OpenAI и сгенерировать PDF‑резюме на C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Создать PDF‑резюме с Aspose.Pdf.AI API на C# – пошаговое руководство](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
+- [Как создать клиент OpenAI и сгенерировать PDF‑резюме на C#](/pdf/ru/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Создать PDF‑резюме с Aspose.Pdf.AI API на C# – пошаговое руководство](/pdf/ru/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

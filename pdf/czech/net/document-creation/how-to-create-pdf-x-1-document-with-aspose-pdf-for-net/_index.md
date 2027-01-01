@@ -192,6 +192,6 @@ Nyní víte, jak **vytvořit PDF/X‑1 dokument** programově pomocí Aspose.PDF
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
-- [Jak převést PDF na PDF/X-4 pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Jak převést PDF na XML pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Jak převést stránky PDF na obrázky pomocí Aspose.PDF pro .NET (Průvodce krok za krokem)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Jak převést PDF na PDF/X-4 pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/cs/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Jak převést PDF na XML pomocí Aspose.PDF pro .NET: Průvodce krok za krokem](/pdf/cs/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Jak převést stránky PDF na obrázky pomocí Aspose.PDF pro .NET (Průvodce krok za krokem)](/pdf/cs/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

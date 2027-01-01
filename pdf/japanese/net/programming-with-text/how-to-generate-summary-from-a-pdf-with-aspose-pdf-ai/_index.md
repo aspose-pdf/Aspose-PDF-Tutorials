@@ -233,4 +233,4 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、ステップバイステップのコード例と解説が含まれています。これらを参照して、さらに高度な API 機能や代替実装アプローチを習得しましょう。
 
-- [C# で Aspose.Pdf.AI を使用して PDF を要約に変換する方法](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [C# で Aspose.Pdf.AI を使用して PDF を要約に変換する方法](/pdf/ja/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

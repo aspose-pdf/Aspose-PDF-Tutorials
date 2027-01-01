@@ -245,5 +245,5 @@ This document outlines the quarterly performance metrics, highlighting a 12% inc
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ
 
-- [วิธีแปลง PDF เป็นสรุปด้วย Aspose.Pdf.AI ใน C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [วิธีสร้าง PDF Booklet ด้วย Aspose.PDF .NET: คู่มือครบวงจร](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
+- [วิธีแปลง PDF เป็นสรุปด้วย Aspose.Pdf.AI ใน C#](/pdf/th/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [วิธีสร้าง PDF Booklet ด้วย Aspose.PDF .NET: คู่มือครบวงจร](/pdf/th/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)

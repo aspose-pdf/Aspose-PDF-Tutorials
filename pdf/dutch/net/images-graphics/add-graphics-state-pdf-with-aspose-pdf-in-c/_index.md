@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Voeg een graphics state toe aan een PDF met Aspose.Pdf in C# om de transparantie
   van de PDF te wijzigen. Volg deze stap‑voor‑stap gids om aangepaste graphics states
   in te sluiten en de doorzichtigheid te regelen.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -237,5 +237,5 @@ class Program
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Transparantie toevoegen aan PDF met Aspose PDF in C# – Stapsgewijze gids](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Hoe een afbeeldingstempel toe te voegen aan een PDF met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Transparantie toevoegen aan PDF met Aspose PDF in C# – Stapsgewijze gids](/pdf/nl/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Hoe een afbeeldingstempel toe te voegen aan een PDF met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/nl/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

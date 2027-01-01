@@ -208,6 +208,6 @@ Viel Spaß beim Coden, und mögen Ihre PDFs stets sowohl schön als auch zugäng
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man getaggte PDFs mit Bildern in .NET mithilfe von Aspose.PDF erstellt](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [Wie man getaggte PDFs mit Aspose.PDF für .NET erstellt: Ein fortgeschrittener Leitfaden](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Wie man getaggte PDFs mit Aspose.PDF für .NET erstellt: Barrierefreiheit verbessern](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Wie man getaggte PDFs mit Bildern in .NET mithilfe von Aspose.PDF erstellt](/pdf/de/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [Wie man getaggte PDFs mit Aspose.PDF für .NET erstellt: Ein fortgeschrittener Leitfaden](/pdf/de/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Wie man getaggte PDFs mit Aspose.PDF für .NET erstellt: Barrierefreiheit verbessern](/pdf/de/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

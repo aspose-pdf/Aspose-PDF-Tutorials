@@ -260,6 +260,6 @@ class Program
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer des lignes pointillées dans les PDF avec Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Comment supprimer des graphiques des PDF avec Aspose.PDF .NET : guide complet](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Comment créer des PDF multi‑couches avec Aspose.PDF pour .NET : guide complet](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Comment créer des lignes pointillées dans les PDF avec Aspose.PDF pour .NET : guide étape par étape](/pdf/fr/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Comment supprimer des graphiques des PDF avec Aspose.PDF .NET : guide complet](/pdf/fr/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Comment créer des PDF multi‑couches avec Aspose.PDF pour .NET : guide complet](/pdf/fr/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)

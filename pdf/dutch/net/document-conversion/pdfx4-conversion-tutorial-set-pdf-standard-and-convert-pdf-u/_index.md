@@ -212,6 +212,6 @@ Veel programmeerplezier, en geniet van het vertrouwen dat komt met PDF/X‑4‑c
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [PDF/A naar Standaard PDF converteren met Aspose.PDF .NET : Een uitgebreide gids](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
-- [Hoe een vervaldatum instellen op PDF's met Aspose.PDF voor .NET (C# tutorial)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
-- [Uitgebreide gids: PDF naar TIFF converteren met Aspose.PDF .NET voor naadloze documentconversie](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
+- [PDF/A naar Standaard PDF converteren met Aspose.PDF .NET : Een uitgebreide gids](/pdf/nl/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
+- [Hoe een vervaldatum instellen op PDF's met Aspose.PDF voor .NET (C# tutorial)](/pdf/nl/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
+- [Uitgebreide gids: PDF naar TIFF converteren met Aspose.PDF .NET voor naadloze documentconversie](/pdf/nl/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)

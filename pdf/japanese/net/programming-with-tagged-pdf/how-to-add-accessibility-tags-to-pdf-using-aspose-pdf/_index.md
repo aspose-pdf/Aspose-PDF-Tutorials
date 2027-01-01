@@ -250,6 +250,6 @@ namespace PdfTagger
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF for .NET でタグ付き PDF を作成: アクセシビリティとドキュメント構造を強化する完全ガイド](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Aspose.PDF for .NET でタグ付き PDF を作成・管理: アクセシビリティと SEO を強化](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: タグ付けによる PDF アクセシビリティの向上](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [Aspose.PDF for .NET でタグ付き PDF を作成: アクセシビリティとドキュメント構造を強化する完全ガイド](/pdf/ja/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [Aspose.PDF for .NET でタグ付き PDF を作成・管理: アクセシビリティと SEO を強化](/pdf/ja/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: タグ付けによる PDF アクセシビリティの向上](/pdf/ja/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

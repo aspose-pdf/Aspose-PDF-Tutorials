@@ -249,6 +249,6 @@ using (var pdfDocument = new Document(inputPath))
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Textstempel zu PDF mit Aspose.PDF .NET hinzufügt: Umfassender Leitfaden](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET hinzufügt: Ein vollständiger Leitfaden](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Wie man ein Linienobjekt in PDF mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Wie man einen Textstempel zu PDF mit Aspose.PDF .NET hinzufügt: Umfassender Leitfaden](/pdf/de/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Wie man Seitenstempel in PDFs mit Aspose.PDF für .NET hinzufügt: Ein vollständiger Leitfaden](/pdf/de/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Wie man ein Linienobjekt in PDF mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

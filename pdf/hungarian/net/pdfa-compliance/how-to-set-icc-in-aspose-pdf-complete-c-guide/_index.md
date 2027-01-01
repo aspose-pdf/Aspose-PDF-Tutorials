@@ -246,6 +246,6 @@ Boldog kódolást, és legyenek a PDF‑eid mindig tökéletesen nyomtathatóak!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket saját projektjeidben.
 
-- [Hogyan állítsuk be az Aspose.PDF licencet beágyazott erőforrásként .NET-ben](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
-- [Hogyan kövessük nyomon a PDF konverzió előrehaladását az Aspose.PDF for .NET‑el: Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-- [Hogyan állítsuk be az XMP metaadatokat egy PDF‑ben az Aspose.PDF segítségével](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
+- [Hogyan állítsuk be az Aspose.PDF licencet beágyazott erőforrásként .NET-ben](/pdf/hu/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
+- [Hogyan kövessük nyomon a PDF konverzió előrehaladását az Aspose.PDF for .NET‑el: Lépésről‑lépésre útmutató](/pdf/hu/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Hogyan állítsuk be az XMP metaadatokat egy PDF‑ben az Aspose.PDF segítségével](/pdf/hu/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)

@@ -208,6 +208,6 @@ Bon codage, et que vos PDF soient toujours à la fois beaux et accessibles !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment créer des PDF balisés avec des images en .NET en utilisant Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [Comment créer des PDF balisés avec Aspose.PDF pour .NET : Guide avancé](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Comment créer des PDF balisés avec Aspose.PDF pour .NET : Améliorer l’accessibilité](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Comment créer des PDF balisés avec des images en .NET en utilisant Aspose.PDF](/pdf/fr/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [Comment créer des PDF balisés avec Aspose.PDF pour .NET : Guide avancé](/pdf/fr/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Comment créer des PDF balisés avec Aspose.PDF pour .NET : Améliorer l’accessibilité](/pdf/fr/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

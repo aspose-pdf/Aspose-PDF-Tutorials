@@ -249,6 +249,6 @@ Daha fazla senaryoyu merak ediyor musunuz? Yorum bırakın, iyi kodlamalar!
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.PDF for .NET Kullanarak PDF'de Görüntü Boyutunu Ayarlama](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET Kullanarak PDF'ye Görüntü Damgası Ekleme: Kapsamlı Kılavuz](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET Kullanarak PDF'lerden Görüntü Bilgilerini Çıkarma](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Aspose.PDF for .NET Kullanarak PDF'de Görüntü Boyutunu Ayarlama](/pdf/tr/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF'ye Görüntü Damgası Ekleme: Kapsamlı Kılavuz](/pdf/tr/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF'lerden Görüntü Bilgilerini Çıkarma](/pdf/tr/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

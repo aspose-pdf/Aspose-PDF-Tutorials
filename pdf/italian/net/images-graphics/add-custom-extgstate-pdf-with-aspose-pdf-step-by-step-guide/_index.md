@@ -288,5 +288,5 @@ Sentiti libero di sperimentare con i valori, rinominare lo stato grafico, o
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come aggiungere un timbro di pagina ai PDF usando Aspose.PDF per Java (Guida 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
-- [Come aggiungere un timbro di testo a PDF usando Aspose.PDF per Java: Guida completa](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
+- [Come aggiungere un timbro di pagina ai PDF usando Aspose.PDF per Java (Guida 2023)](/pdf/it/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
+- [Come aggiungere un timbro di testo a PDF usando Aspose.PDF per Java: Guida completa](/pdf/it/java/document-manipulation/aspose-pdf-java-add-text-stamp/)

@@ -202,6 +202,6 @@ Jste připraveni zabezpečit své PDF? Implementujte kód, nahraďte zástupnou 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak ověřit podpis v PDF pomocí C# – Kompletní průvodce Aspose](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [Jak extrahovat informace o podpisu PDF pomocí Aspose.PDF .NET: Průvodce krok za krokem](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Ověřit digitální podpis PDF v C# – Kompletní průvodce Aspose-Pdf](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [Jak ověřit podpis v PDF pomocí C# – Kompletní průvodce Aspose](/pdf/cs/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [Jak extrahovat informace o podpisu PDF pomocí Aspose.PDF .NET: Průvodce krok za krokem](/pdf/cs/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Ověřit digitální podpis PDF v C# – Kompletní průvodce Aspose-Pdf](/pdf/cs/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

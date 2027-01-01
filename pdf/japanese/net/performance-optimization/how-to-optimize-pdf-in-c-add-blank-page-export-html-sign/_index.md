@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: C#でPDFを最適化する方法（ロスレス画像圧縮、空白ページの挿入、PDFのHTMLへのエクスポート、デジタル署名の追加）をすべて一つのガイドで学びましょう。
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

@@ -224,5 +224,5 @@ Chúc lập trình vui vẻ, và giữ cho các PDF của bạn luôn đáng tin
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [verify pdf signature in C# – Hướng dẫn đầy đủ để xác thực chữ ký số PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Aspose Pdf Net Xác minh Chữ ký Số](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [verify pdf signature in C# – Hướng dẫn đầy đủ để xác thực chữ ký số PDF](/pdf/vi/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Aspose Pdf Net Xác minh Chữ ký Số](/pdf/vi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

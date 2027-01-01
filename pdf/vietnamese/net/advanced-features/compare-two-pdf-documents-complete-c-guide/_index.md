@@ -251,6 +251,6 @@ Các bước tiếp theo bạn có thể khám phá:
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo PDF đa lớp bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-- [Cách nối nhiều tệp PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
-- [Cách thay đổi mật khẩu PDF bằng Aspose.PDF cho .NET: Bảo mật tài liệu của bạn một cách dễ dàng](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
+- [Cách tạo PDF đa lớp bằng Aspose.PDF cho .NET: Hướng dẫn toàn diện](/pdf/vi/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Cách nối nhiều tệp PDF bằng Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/vi/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
+- [Cách thay đổi mật khẩu PDF bằng Aspose.PDF cho .NET: Bảo mật tài liệu của bạn một cách dễ dàng](/pdf/vi/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)

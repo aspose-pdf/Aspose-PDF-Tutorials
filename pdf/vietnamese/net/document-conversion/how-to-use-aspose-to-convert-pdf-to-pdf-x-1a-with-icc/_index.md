@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Cách sử dụng Aspose để chuyển đổi PDF sang PDF/X‑1A đồng thời chỉ định
   hồ sơ ICC. Tìm hiểu các tùy chọn chuyển đổi PDF, cách thêm ICC và tải PDF bằng Aspose
   trong C#.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -143,6 +143,6 @@ Kết hợp ba bước lại với nhau sẽ tạo ra một chương trình tự
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách đặt ICC trong chuyển đổi PDF Aspose – Hướng dẫn đầy đủ](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
-- [Cách chuyển đổi PDF sang PDF/A bằng Aspose.PDF cho Java : Hướng dẫn từng bước](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Cách theo dõi tiến độ chuyển đổi PDF với Aspose.PDF cho .NET : Hướng dẫn từng bước](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Cách đặt ICC trong chuyển đổi PDF Aspose – Hướng dẫn đầy đủ](/pdf/vi/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
+- [Cách chuyển đổi PDF sang PDF/A bằng Aspose.PDF cho Java : Hướng dẫn từng bước](/pdf/vi/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
+- [Cách theo dõi tiến độ chuyển đổi PDF với Aspose.PDF cho .NET : Hướng dẫn từng bước](/pdf/vi/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

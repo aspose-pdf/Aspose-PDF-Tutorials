@@ -199,6 +199,6 @@ namespace PdfTextAdder
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как добавить текстовый штамп в PDF с помощью Aspose.PDF .NET: Полное руководство](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Как повернуть текст в PDF с помощью Aspose.PDF для .NET: Пошаговое руководство](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Добавление, редактирование и извлечение текста с помощью Aspose.PDF для .NET](/pdf/english/net/programming-with-text/)
+- [Как добавить текстовый штамп в PDF с помощью Aspose.PDF .NET: Полное руководство](/pdf/ru/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Как повернуть текст в PDF с помощью Aspose.PDF для .NET: Пошаговое руководство](/pdf/ru/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Добавление, редактирование и извлечение текста с помощью Aspose.PDF для .NET](/pdf/ru/net/programming-with-text/)

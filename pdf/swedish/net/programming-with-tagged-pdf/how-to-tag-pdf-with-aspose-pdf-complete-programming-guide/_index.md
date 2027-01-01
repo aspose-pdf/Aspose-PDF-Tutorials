@@ -261,6 +261,6 @@ Har du ett eget sätt du provat? Dela det i kommentarerna, eller ställ dina fr�
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Hur man taggar PDF med Aspose.PDF för Java – Tillgängliga PDF‑filer](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
-- [Hur man taggar PDF i Java med Aspose.PDF: En komplett guide för tillgänglighet och strukturering](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
-- [Hur man skapar tillgängliga PDF‑filer med bilder med Aspose.PDF för Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
+- [Hur man taggar PDF med Aspose.PDF för Java – Tillgängliga PDF‑filer](/pdf/sv/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
+- [Hur man taggar PDF i Java med Aspose.PDF: En komplett guide för tillgänglighet och strukturering](/pdf/sv/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
+- [Hur man skapar tillgängliga PDF‑filer med bilder med Aspose.PDF för Java](/pdf/sv/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)

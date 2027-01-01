@@ -192,6 +192,6 @@ Máte nápad, který chcete sdílet? Zanechte komentář, nebo spusťte nový pr
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přidat textové razítko do PDF pomocí Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Jak přidat a zarovnat textová razítka v PDF pomocí Aspose.PDF for .NET | Vodoznaky a pozadí](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Jak přidat obrázkové razítko do PDF pomocí Aspose.PDF for .NET: Kompletní průvodce](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Jak přidat textové razítko do PDF pomocí Aspose.PDF for .NET](/pdf/cs/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Jak přidat a zarovnat textová razítka v PDF pomocí Aspose.PDF for .NET | Vodoznaky a pozadí](/pdf/cs/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Jak přidat obrázkové razítko do PDF pomocí Aspose.PDF for .NET: Kompletní průvodce](/pdf/cs/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

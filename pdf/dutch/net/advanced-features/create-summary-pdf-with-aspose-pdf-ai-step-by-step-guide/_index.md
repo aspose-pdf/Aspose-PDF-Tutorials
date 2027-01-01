@@ -267,5 +267,5 @@ Deze uitbreidingen stellen je in staat end‑to‑end document‑intelligentie�
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [How to create OpenAI client and generate a PDF summary in C#](/pdf/nl/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/nl/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

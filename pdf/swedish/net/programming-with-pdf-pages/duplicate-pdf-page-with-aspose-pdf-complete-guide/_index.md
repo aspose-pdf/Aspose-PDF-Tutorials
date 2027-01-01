@@ -222,6 +222,6 @@ Känn dig fri att justera koden, ställa frågor i kommentarerna eller dela dina
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Infoga en tom sida i PDF med Aspose.PDF .NET&#58; En omfattande guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
-- [Hur man lägger till en tom sida i slutet av en PDF med Aspose.PDF för .NET | Steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Lägg till sidbrytningar i PDF med Aspose.PDF för .NET&#58; En komplett guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Infoga en tom sida i PDF med Aspose.PDF .NET&#58; En omfattande guide](/pdf/sv/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
+- [Hur man lägger till en tom sida i slutet av en PDF med Aspose.PDF för .NET | Steg‑för‑steg‑guide](/pdf/sv/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Lägg till sidbrytningar i PDF med Aspose.PDF för .NET&#58; En komplett guide](/pdf/sv/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)

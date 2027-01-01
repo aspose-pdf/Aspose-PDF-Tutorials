@@ -241,5 +241,5 @@ Buona programmazione, e che tutti i tuoi PDF rimangano firmati in modo sicuro!
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [verificare la firma pdf in C# – Guida completa per validare la firma digitale PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Come estrarre le informazioni della firma PDF usando Aspose.PDF .NET: Guida passo‑passo](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [verificare la firma pdf in C# – Guida completa per validare la firma digitale PDF](/pdf/it/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Come estrarre le informazioni della firma PDF usando Aspose.PDF .NET: Guida passo‑passo](/pdf/it/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Lär dig hur du effektivt hanterar PDF-filer med Aspose.PDF för .NET. Lägg till, extrahera och dela PDF-filer sömlöst med den här detaljerade guiden."
 "title": "Bemästra PDF-manipulation i .NET med hjälp av Aspose.PDF – En omfattande guide"

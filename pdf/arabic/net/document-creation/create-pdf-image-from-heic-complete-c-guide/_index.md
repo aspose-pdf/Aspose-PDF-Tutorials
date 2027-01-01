@@ -280,6 +280,6 @@ namespace HeicToPdfDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إضافة رأس صورة إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [كيفية إضافة ختم صورة إلى PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [إضافة ختم صورة إلى تذييل PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [كيفية إضافة رأس صورة إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/ar/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [كيفية إضافة ختم صورة إلى PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/ar/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [إضافة ختم صورة إلى تذييل PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/ar/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

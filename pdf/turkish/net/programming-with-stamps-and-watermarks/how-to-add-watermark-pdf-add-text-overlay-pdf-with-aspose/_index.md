@@ -277,6 +277,6 @@ Ardından `customStamp` nesnesini önceki gibi istediğiniz sayfalara ekleyin. B
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF for .NET ile PDF'lerde Metin Damgalarını Ekleme ve Hizalama | Filigranlar & Arka Planlar](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET ile PDF'lere Dönen Görsel Filigran Ekleme](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
-- [Aspose.PDF .NET ile PDF'e Metin Damgası Ekleme: Kapsamlı Rehber](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET ile PDF'lerde Metin Damgalarını Ekleme ve Hizalama | Filigranlar & Arka Planlar](/pdf/tr/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET ile PDF'lere Dönen Görsel Filigran Ekleme](/pdf/tr/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
+- [Aspose.PDF .NET ile PDF'e Metin Damgası Ekleme: Kapsamlı Rehber](/pdf/tr/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

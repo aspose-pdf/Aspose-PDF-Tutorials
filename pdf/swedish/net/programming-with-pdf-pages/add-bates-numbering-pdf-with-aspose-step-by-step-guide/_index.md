@@ -259,6 +259,6 @@ Next steps you might explore:
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man lägger till och anpassar sidnummer i PDF:er med Aspose.PDF för .NET | Guide för dokumentmanipulation](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Hur man lägger till en tom sida i slutet av en PDF med Aspose.PDF för .NET | Steg‑för‑steg‑guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Skapa PDF-dokument med Aspose.PDF – Lägg till sida, form & spara](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Hur man lägger till och anpassar sidnummer i PDF:er med Aspose.PDF för .NET | Guide för dokumentmanipulation](/pdf/sv/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Hur man lägger till en tom sida i slutet av en PDF med Aspose.PDF för .NET | Steg‑för‑steg‑guide](/pdf/sv/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Skapa PDF-dokument med Aspose.PDF – Lägg till sida, form & spara](/pdf/sv/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

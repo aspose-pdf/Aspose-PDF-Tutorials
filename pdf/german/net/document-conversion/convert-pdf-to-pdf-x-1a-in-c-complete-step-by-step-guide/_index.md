@@ -281,6 +281,6 @@ PDF/X‑1A verbietet Transparenz. Der `ConvertErrorAction.Delete`‑Flag flacht 
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF‑Seitenformat zu A4 mit Aspose.PDF .NET konvertiert | Leitfaden zur Dokumentenmanipulation](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [Wie man PDF zu XPS mit Aspose.PDF für .NET konvertiert : Ein Entwicklerleitfaden](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [Wie man PDF‑Seiten zu Bildern konvertiert mit Aspose.PDF für .NET (Schritt‑für‑Schritt‑Leitfaden)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Wie man PDF‑Seitenformat zu A4 mit Aspose.PDF .NET konvertiert | Leitfaden zur Dokumentenmanipulation](/pdf/de/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Wie man PDF zu XPS mit Aspose.PDF für .NET konvertiert : Ein Entwicklerleitfaden](/pdf/de/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [Wie man PDF‑Seiten zu Bildern konvertiert mit Aspose.PDF für .NET (Schritt‑für‑Schritt‑Leitfaden)](/pdf/de/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

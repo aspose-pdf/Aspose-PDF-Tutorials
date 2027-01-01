@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Aprenda a proteger seus documentos PDF usando criptografia AES-256 em Java com o Aspose.PDF. Siga este guia completo para aumentar a segurança de seus documentos e proteger informações confidenciais."
 "title": "Como criptografar PDFs usando AES-256 com Aspose.PDF para Java - Um guia passo a passo"

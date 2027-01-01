@@ -205,5 +205,5 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [PDF ドキュメント作成 C# – Bates 番号の追加](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [PDF に Bates 番号を追加 – PDF ページに番号付けするステップバイステップガイド](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [PDF ドキュメント作成 C# – Bates 番号の追加](/pdf/ja/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [PDF に Bates 番号を追加 – PDF ページに番号付けするステップバイステップガイド](/pdf/ja/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

@@ -265,6 +265,6 @@ Kísérletezz különböző hőmérsékletértékekkel, prompt‑tervezéssel é
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Hogyan vonjunk ki PDF oldal tulajdonságokat az Aspose.PDF .NET használatával: Lépésről lépésre útmutató](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [Hogyan vonjunk ki képeket PDF‑ekből az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [Hogyan vonjunk ki hiperhivatkozásokat PDF‑ekből az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [Hogyan vonjunk ki PDF oldal tulajdonságokat az Aspose.PDF .NET használatával: Lépésről lépésre útmutató](/pdf/hu/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [Hogyan vonjunk ki képeket PDF‑ekből az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató](/pdf/hu/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [Hogyan vonjunk ki hiperhivatkozásokat PDF‑ekből az Aspose.PDF for .NET használatával: Lépésről lépésre útmutató](/pdf/hu/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

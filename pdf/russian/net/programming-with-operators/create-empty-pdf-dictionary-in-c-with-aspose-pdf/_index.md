@@ -258,6 +258,6 @@ class Program
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать пунктирные линии в PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Как удалить графику из PDF с помощью Aspose.PDF .NET: полное руководство](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Как создать многослойные PDF с помощью Aspose.PDF for .NET: всестороннее руководство](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Как создать пунктирные линии в PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/ru/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Как удалить графику из PDF с помощью Aspose.PDF .NET: полное руководство](/pdf/ru/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Как создать многослойные PDF с помощью Aspose.PDF for .NET: всестороннее руководство](/pdf/ru/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)

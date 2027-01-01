@@ -248,4 +248,4 @@ Voel je vrij om te experimenteren met verschillende CA's, aangepaste trust‑sto
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF-handtekening te verifiëren in C# – Complete gids](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
+- [Hoe PDF-handtekening te verifiëren in C# – Complete gids](/pdf/nl/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)

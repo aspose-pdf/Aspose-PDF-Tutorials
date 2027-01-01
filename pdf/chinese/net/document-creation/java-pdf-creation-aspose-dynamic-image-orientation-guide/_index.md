@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-10"
 "description": "了解如何使用 Aspose.PDF for .NET 自动创建基于 Java 的 PDF，并根据尺寸动态调整图像方向。"
 "title": "使用 Aspose 的动态图像创建 Java PDF 面向 .NET 开发人员的入门指南"

@@ -298,6 +298,6 @@ Ahora sabes cómo **crear opciones de firma** en C#, adjuntar una **función has
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/es/net/digital-signatures/change-pdf-signature-language-aspose-net/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/es/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/es/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

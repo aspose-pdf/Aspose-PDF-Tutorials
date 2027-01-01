@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Pdf를 사용하여 PDF에서 사용자 정의 그래픽 상태를 생성합니다. 몇 단계만으로 PDF 리소스를 편집하고 투명도를
   추가하는 방법을 배워보세요.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -238,5 +238,5 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방법을 탐색하는 데 도움을 줍니다.
 
-- [Aspose.PDF .NET을 사용하여 PDF에 사용자 정의 테이블 만들기](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [Aspose.PDF .NET을 사용하여 PDF에 사용자 정의 테이블 만들기](/pdf/ko/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Aspose Pdf Net으로 사용자 정의 PDF 스탬프 만들기](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

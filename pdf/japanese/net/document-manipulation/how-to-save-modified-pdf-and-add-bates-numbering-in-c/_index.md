@@ -238,5 +238,5 @@ namespace PdfProcessingDemo
 
 以下のチュートリアルは、本ガイドで示した手法を応用した、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [C#でAspose.PDFを使用してPDFにシェイプを追加する方法 – ステップバイステップガイド](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Aspose.PDFでPDFドキュメントを作成 – ページ、シェイプの追加と保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [C#でAspose.PDFを使用してPDFにシェイプを追加する方法 – ステップバイステップガイド](/pdf/ja/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Aspose.PDFでPDFドキュメントを作成 – ページ、シェイプの追加と保存](/pdf/ja/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

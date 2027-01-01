@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Maak een samenvattende PDF met Aspose.Pdf.AI en OpenAI in C#. Leer hoe
   je de OpenAI API‑sleutel instelt, een PDF‑samenvatting genereert en opties aanpast.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -249,5 +249,5 @@ class Program
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to create OpenAI client and generate a PDF summary in C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Generate a summary PDF with Aspose.Pdf.AI API in C# – step‑by‑step guide](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
+- [How to create OpenAI client and generate a PDF summary in C#](/pdf/nl/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Generate a summary PDF with Aspose.Pdf.AI API in C# – step‑by‑step guide](/pdf/nl/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

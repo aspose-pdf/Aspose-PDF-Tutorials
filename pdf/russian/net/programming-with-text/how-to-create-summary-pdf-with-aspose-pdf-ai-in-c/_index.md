@@ -276,5 +276,5 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как создать помеченные PDF с Aspose.PDF для .NET&#58; продвинутое руководство](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Как создать PDF‑портфолио с помощью Aspose.PDF для .NET&#58; полное руководство](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [Как создать помеченные PDF с Aspose.PDF для .NET&#58; продвинутое руководство](/pdf/ru/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Как создать PDF‑портфолио с помощью Aspose.PDF для .NET&#58; полное руководство](/pdf/ru/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

@@ -282,6 +282,6 @@ Máte další otázky ohledně **pdf to html c#** nebo narazíte na obtížné P
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod PDF do HTML pomocí Aspose.PDF pro .NET: Průvodce výstupem do streamu](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Převod PDF do HTML s Aspose.PDF pro .NET: Zachování fontů ve formátech TTF a WOFF](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
-- [Převod HTML do PDF v C# pomocí Aspose.PDF: Kompletní průvodce](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Převod PDF do HTML pomocí Aspose.PDF pro .NET: Průvodce výstupem do streamu](/pdf/cs/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Převod PDF do HTML s Aspose.PDF pro .NET: Zachování fontů ve formátech TTF a WOFF](/pdf/cs/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
+- [Převod HTML do PDF v C# pomocí Aspose.PDF: Kompletní průvodce](/pdf/cs/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)

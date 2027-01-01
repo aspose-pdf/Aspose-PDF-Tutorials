@@ -239,5 +239,5 @@ Lycka till med kodningen, och må dina PDF‑filer förbli manipulationsfria!
 
 ## Relaterade handledningar
 
-- [verify pdf signature i C# – Komplett guide för att validera digital signatur PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Mästra Aspose.PDF .NET: Hur man verifierar digitala signaturer i PDF‑filer](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [verify pdf signature i C# – Komplett guide för att validera digital signatur PDF](/pdf/sv/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Mästra Aspose.PDF .NET: Hur man verifierar digitala signaturer i PDF‑filer](/pdf/sv/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

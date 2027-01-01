@@ -267,5 +267,5 @@ Te rozszerzenia pozwalają budować kompleksowe pipeline’y inteligencji dokume
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć klienta OpenAI i wygenerować podsumowanie PDF w C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Jak przekonwertować PDF na podsumowanie przy użyciu Aspose.Pdf.AI w C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Jak utworzyć klienta OpenAI i wygenerować podsumowanie PDF w C#](/pdf/pl/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Jak przekonwertować PDF na podsumowanie przy użyciu Aspose.Pdf.AI w C#](/pdf/pl/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

@@ -287,5 +287,5 @@ Nyugodtan kísérletezz az értékekkel, nevezd át a grafikus állapotot, vagy
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Add a Page Stamp to PDFs Using Aspose.PDF for Java (2023 Guide)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
-- [How to Add a Text Stamp to PDF Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
+- [How to Add a Page Stamp to PDFs Using Aspose.PDF for Java (2023 Guide)](/pdf/hu/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
+- [How to Add a Text Stamp to PDF Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/hu/java/document-manipulation/aspose-pdf-java-add-text-stamp/)

@@ -216,6 +216,6 @@ Console.WriteLine(isCompliant
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Μετατροπή PDF/A σε Κανονικό PDF Χρησιμοποιώντας Aspose.PDF .NET : Ολοκληρωμένος Οδηγός](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
-- [Πώς να Ορίσετε Ημερομηνία Λήξης σε PDF χρησιμοποιώντας Aspose.PDF για .NET (C# Tutorial)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
-- [Comprehensive Guide&#58; Convert PDF to TIFF Using Aspose.PDF .NET for Seamless Document Conversion](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
+- [Μετατροπή PDF/A σε Κανονικό PDF Χρησιμοποιώντας Aspose.PDF .NET : Ολοκληρωμένος Οδηγός](/pdf/el/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
+- [Πώς να Ορίσετε Ημερομηνία Λήξης σε PDF χρησιμοποιώντας Aspose.PDF για .NET (C# Tutorial)](/pdf/el/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
+- [Comprehensive Guide&#58; Convert PDF to TIFF Using Aspose.PDF .NET for Seamless Document Conversion](/pdf/el/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)

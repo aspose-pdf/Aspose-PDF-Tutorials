@@ -1,10 +1,10 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: C# में बिना गुणवत्ता खोए इमेज कंप्रेशन के साथ PDF को ऑप्टिमाइज़ करना,
   खाली पेज डालना, PDF को HTML में एक्सपोर्ट करना, और डिजिटल सिग्नेचर जोड़ना—सब कुछ
   एक ही गाइड में सीखें।
-draft: false
 keywords:
 - how to optimize pdf
 - insert blank page

@@ -275,6 +275,6 @@ PDF/X‑1A zakazuje transparentnost. Příznak `ConvertErrorAction.Delete` autom
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést velikost stránky PDF na A4 pomocí Aspose.PDF .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [Jak převést PDF na XPS pomocí Aspose.PDF pro .NET: Průvodce pro vývojáře](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [Jak převést stránky PDF na obrázky pomocí Aspose.PDF pro .NET (průvodce krok za krokem)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Jak převést velikost stránky PDF na A4 pomocí Aspose.PDF .NET | Průvodce manipulací s dokumenty](/pdf/cs/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Jak převést PDF na XPS pomocí Aspose.PDF pro .NET: Průvodce pro vývojáře](/pdf/cs/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [Jak převést stránky PDF na obrázky pomocí Aspose.PDF pro .NET (průvodce krok za krokem)](/pdf/cs/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

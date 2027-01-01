@@ -263,6 +263,6 @@ A: Aspose.Pdf предлагает 30‑дневную пробную верси
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как добавить штампы страниц в PDF с помощью Aspose.PDF for .NET: Полное руководство](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Как добавить штампы номеров страниц в PDF с помощью Aspose.PDF for .NET | Водяные знаки и фоны](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Как добавить и настроить номера страниц в PDF с помощью Aspose.PDF for .NET | Руководство по манипуляции документами](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Как добавить штампы страниц в PDF с помощью Aspose.PDF for .NET: Полное руководство](/pdf/ru/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Как добавить штампы номеров страниц в PDF с помощью Aspose.PDF for .NET | Водяные знаки и фоны](/pdf/ru/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Как добавить и настроить номера страниц в PDF с помощью Aspose.PDF for .NET | Руководство по манипуляции документами](/pdf/ru/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

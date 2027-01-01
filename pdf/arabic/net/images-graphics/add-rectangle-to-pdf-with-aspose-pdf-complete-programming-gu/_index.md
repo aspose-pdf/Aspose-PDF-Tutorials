@@ -241,6 +241,6 @@ Console.WriteLine($"Signature OK: {signatureOk}, Border intact: {borderIntact}")
 
 ## دروس ذات صلة
 
-- [كيفية إضافة كائن خط في PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-- [كيفية إضافة طوابع صفحات في PDFs باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [كيفية إضافة تذييل طابع نصي في PDFs باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [كيفية إضافة كائن خط في PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/ar/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [كيفية إضافة طوابع صفحات في PDFs باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/ar/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [كيفية إضافة تذييل طابع نصي في PDFs باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/ar/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

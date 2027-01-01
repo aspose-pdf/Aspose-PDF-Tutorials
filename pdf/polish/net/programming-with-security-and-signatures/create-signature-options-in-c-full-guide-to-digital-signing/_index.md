@@ -298,6 +298,6 @@ Teraz wiesz, jak **utworzyć opcje podpisu** w C#, dodać **własną funkcję sk
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zmienić język podpisu PDF przy użyciu Aspose.PDF for .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Jak zmienić język podpisu PDF przy użyciu Aspose.PDF for .NET](/pdf/pl/net/digital-signatures/change-pdf-signature-language-aspose-net/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/pl/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/pl/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

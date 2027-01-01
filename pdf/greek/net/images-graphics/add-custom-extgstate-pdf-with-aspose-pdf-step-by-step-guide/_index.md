@@ -286,5 +286,5 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Προσθέσετε Σφραγίδα Σελίδας σε PDF Χρησιμοποιώντας Aspose.PDF για Java (Οδηγός 2023)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
-- [Πώς να Προσθέσετε Σφραγίδα Κειμένου σε PDF Χρησιμοποιώντας Aspose.PDF για Java: Ένας Περιεκτικός Οδηγός](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
+- [Πώς να Προσθέσετε Σφραγίδα Σελίδας σε PDF Χρησιμοποιώντας Aspose.PDF για Java (Οδηγός 2023)](/pdf/el/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
+- [Πώς να Προσθέσετε Σφραγίδα Κειμένου σε PDF Χρησιμοποιώντας Aspose.PDF για Java: Ένας Περιεκτικός Οδηγός](/pdf/el/java/document-manipulation/aspose-pdf-java-add-text-stamp/)

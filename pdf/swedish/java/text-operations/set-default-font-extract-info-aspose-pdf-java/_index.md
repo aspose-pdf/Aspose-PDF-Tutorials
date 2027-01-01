@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Lär dig hur du ställer in ett standardteckensnitt och extraherar metadata som sidantal från PDF-filer med Aspose.PDF för Java. Förbättra din dokumenthantering med dessa automatiserade lösningar."
 "title": "Ställ in standardteckensnitt och extrahera PDF-information med Aspose.PDF Java"

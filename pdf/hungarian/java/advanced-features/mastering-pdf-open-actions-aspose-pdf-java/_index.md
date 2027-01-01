@@ -238,4 +238,4 @@ Az Apache PDFBox és az iText képes manipulálni a nyitási műveleteket, de t�
 
 - [Aspose.PDF Java oktatóanyag: PDF-ek megnyitása, betöltése és XMP metaadatok hatékony elérése](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Táblázat létrehozása (TOC) PDF‑ekben az Aspose.PDF for Java használatával: Fejlesztői útmutató](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [Hogyan titkosítsuk a PDF‑eket AES‑256‑os kulccsal az Aspose.PDF for Java segítségével: Lépésről‑lépésre útmutató](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
+- Hogyan titkosítsuk a PDF‑eket AES‑256‑os kulccsal az Aspose.PDF for Java segítségével: Lépésről‑lépésre útmutató

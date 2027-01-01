@@ -197,5 +197,5 @@ Beim Ausführen des Programms wird die Klartext‑Zusammenfassung in der Konsole
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man den OpenAI‑API‑Client in C# mit Aspose.Pdf.AI initialisiert und PDFs mit KI zusammenfasst](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Wie man PDF in eine Zusammenfassung mit Aspose.Pdf.AI in C# konvertiert](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Wie man den OpenAI‑API‑Client in C# mit Aspose.Pdf.AI initialisiert und PDFs mit KI zusammenfasst](/pdf/de/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Wie man PDF in eine Zusammenfassung mit Aspose.Pdf.AI in C# konvertiert](/pdf/de/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

@@ -255,6 +255,6 @@ class PdfSummarizer
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة من الشيفرة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء PDF في C# – إضافة صفحة، رسم مستطيل وحفظ](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [تعلم كيفية إنشاء مستندات PDF باستخدام Aspose.PDF لـ .NET](/pdf/english/net/document-creation/)
-- [كيفية إنشاء ملفات PDF ذات وسوم باستخدام Aspose.PDF لـ .NET – تحسين إمكانية الوصول](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [كيفية إنشاء PDF في C# – إضافة صفحة، رسم مستطيل وحفظ](/pdf/ar/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [تعلم كيفية إنشاء مستندات PDF باستخدام Aspose.PDF لـ .NET](/pdf/ar/net/document-creation/)
+- [كيفية إنشاء ملفات PDF ذات وسوم باستخدام Aspose.PDF لـ .NET – تحسين إمكانية الوصول](/pdf/ar/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

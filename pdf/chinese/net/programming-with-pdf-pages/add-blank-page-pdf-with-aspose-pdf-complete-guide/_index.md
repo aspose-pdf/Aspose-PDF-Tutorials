@@ -173,6 +173,6 @@ pdf.Pages.Add(blank);
 
 以下教程涵盖与本指南技术紧密相关的主题，构建在本指南演示的技巧之上。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页的步骤指南](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [使用 Aspose.PDF for .NET 在 PDF 中添加分页符：完整指南](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-- [使用 Aspose.PDF for .NET 添加和自定义 PDF 页码 | 文档操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页的步骤指南](/pdf/zh/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [使用 Aspose.PDF for .NET 在 PDF 中添加分页符：完整指南](/pdf/zh/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [使用 Aspose.PDF for .NET 添加和自定义 PDF 页码 | 文档操作指南](/pdf/zh/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

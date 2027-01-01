@@ -233,6 +233,6 @@ Sekarang setiap halaman akan menampilkan `2023-CASE-00123`, `2023-CASE-00124`, d
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menambahkan dan Menyesuaikan Nomor Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET | Panduan Manipulasi Dokumen](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Cara Menambahkan Stempel Nomor Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Menambahkan Nomor Halaman ke PDF Menggunakan FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [Cara Menambahkan dan Menyesuaikan Nomor Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET | Panduan Manipulasi Dokumen](/pdf/id/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Cara Menambahkan Stempel Nomor Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET | Watermarks & Backgrounds](/pdf/id/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Menambahkan Nomor Halaman ke PDF Menggunakan FloatingBox](/pdf/id/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

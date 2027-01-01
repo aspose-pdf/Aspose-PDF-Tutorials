@@ -262,6 +262,6 @@ Experimentera med olika temperaturvärden, prompt‑design och anpassad efterbeh
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man extraherar PDF‑sidans egenskaper med Aspose.PDF .NET: En steg‑för‑steg‑guide](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [Hur man extraherar bilder från PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [Hur man extraherar hyperlänkar från PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [Hur man extraherar PDF‑sidans egenskaper med Aspose.PDF .NET: En steg‑för‑steg‑guide](/pdf/sv/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [Hur man extraherar bilder från PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [Hur man extraherar hyperlänkar från PDF‑filer med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

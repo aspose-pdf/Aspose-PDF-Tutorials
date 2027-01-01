@@ -252,6 +252,6 @@ Langkah selanjutnya yang dapat Anda jelajahi:
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membuat PDF Multi-Layer Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-- [Cara Menambahkan Beberapa File PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
-- [Cara Mengubah Kata Sandi PDF Menggunakan Aspose.PDF untuk .NET: Amankan Dokumen Anda dengan Mudah](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
+- [Cara Membuat PDF Multi-Layer Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/id/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Cara Menambahkan Beberapa File PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/id/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
+- [Cara Mengubah Kata Sandi PDF Menggunakan Aspose.PDF untuk .NET: Amankan Dokumen Anda dengan Mudah](/pdf/id/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)

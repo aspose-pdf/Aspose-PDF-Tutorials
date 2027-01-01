@@ -187,6 +187,6 @@ Sıcaklık ayarları, özel istemler veya toplu işleme ile denemeler yapmaktan 
 
 Aşağıdaki kılavuzlar, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.PDF for .NET ile MHT Dosyalarını PDF'ye Dönüştürme - Adım Adım Kılavuz](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET ile CGM Dosyalarını PDF'ye Dönüştürme](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
-- [Aspose.PDF for .NET ile CGM Dosyalarını PDF'ye Dönüştürme: Geliştirici Kılavuzu](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
+- [Aspose.PDF for .NET ile MHT Dosyalarını PDF'ye Dönüştürme - Adım Adım Kılavuz](/pdf/tr/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET ile CGM Dosyalarını PDF'ye Dönüştürme](/pdf/tr/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
+- [Aspose.PDF for .NET ile CGM Dosyalarını PDF'ye Dönüştürme: Geliştirici Kılavuzu](/pdf/tr/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)

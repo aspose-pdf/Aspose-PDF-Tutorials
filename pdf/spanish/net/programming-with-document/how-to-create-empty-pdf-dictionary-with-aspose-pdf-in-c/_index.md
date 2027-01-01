@@ -217,6 +217,6 @@ A continuación, explora temas relacionados como **manipulación de PDF C#**, a�
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear y rellenar rectángulos en PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [Cómo crear líneas discontinuas en PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Cómo añadir una página vacía al final de un PDF usando Aspose.PDF para .NET | Guía paso a paso](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Crear y rellenar rectángulos en PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Cómo crear líneas discontinuas en PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Cómo añadir una página vacía al final de un PDF usando Aspose.PDF para .NET | Guía paso a paso](/pdf/es/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

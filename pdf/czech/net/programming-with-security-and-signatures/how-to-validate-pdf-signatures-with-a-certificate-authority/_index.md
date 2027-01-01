@@ -248,4 +248,4 @@ Neváhejte experimentovat s různými CA, vlastními úložišti důvěry nebo a
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak ověřit PDF podpis v C# – Kompletní průvodce](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
+- [Jak ověřit PDF podpis v C# – Kompletní průvodce](/pdf/cs/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)

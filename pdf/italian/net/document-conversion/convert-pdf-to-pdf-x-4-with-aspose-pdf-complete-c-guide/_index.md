@@ -249,6 +249,6 @@ Ecco fatto! Ora sai come **convertire PDF in PDF/X-4** con Aspose.PDF, perché i
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come Convertire PDF in PDF/X-4 Usando Aspose.PDF per .NET: Guida Passo‑Passo](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Come Convertire PDF in TIFF Multi‑Pagina Usando Aspose.PDF .NET - Guida Passo‑Passo](/pdf/english/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
-- [Come Convertire Pagine PDF in Immagini Usando Aspose.PDF per .NET (Guida Passo‑Passo)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Come Convertire PDF in PDF/X-4 Usando Aspose.PDF per .NET: Guida Passo‑Passo](/pdf/it/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Come Convertire PDF in TIFF Multi‑Pagina Usando Aspose.PDF .NET - Guida Passo‑Passo](/pdf/it/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
+- [Come Convertire Pagine PDF in Immagini Usando Aspose.PDF per .NET (Guida Passo‑Passo)](/pdf/it/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

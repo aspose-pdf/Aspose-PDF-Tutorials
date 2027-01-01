@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-10"
 "description": "Naučte se, jak automatizovat vytváření PDF souborů v Javě pomocí Aspose.PDF pro .NET a dynamicky upravovat orientaci obrázku na základě rozměrů."
 "title": "Průvodce dynamickou orientací obrázků pro vývojáře .NET při tvorbě PDF v Javě pomocí Aspose"

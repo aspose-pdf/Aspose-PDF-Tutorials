@@ -218,6 +218,6 @@ Lo siguiente, podrías explorar añadir otros tipos de etiquetas como `DivElemen
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear PDFs etiquetados con Aspose.PDF para .NET: Mejorar la accesibilidad](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-- [Crear y gestionar PDFs etiquetados con Aspose.PDF para .NET: Mejorar la accesibilidad y SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Crear y validar PDFs etiquetados para accesibilidad con Aspose.PDF para .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
+- [Cómo crear PDFs etiquetados con Aspose.PDF para .NET: Mejorar la accesibilidad](/pdf/es/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Crear y gestionar PDFs etiquetados con Aspose.PDF para .NET: Mejorar la accesibilidad y SEO](/pdf/es/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Crear y validar PDFs etiquetados para accesibilidad con Aspose.PDF para .NET](/pdf/es/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)

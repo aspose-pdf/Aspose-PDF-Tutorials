@@ -171,6 +171,6 @@ Experimentieren Sie gern mit verschiedenen Seitenindizes, Grafikformen und Stilo
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF-Dokument mit Aspose.PDF erstellen – Seite hinzufügen, Form hinzufügen & speichern](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Wie man PDF in C# erstellt – Seite hinzufügen, Rechteck zeichnen & speichern](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Wie man am Ende eines PDFs eine leere Seite mit Aspose.PDF für .NET hinzufügt | Schritt-für-Schritt-Anleitung](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [PDF-Dokument mit Aspose.PDF erstellen – Seite hinzufügen, Form hinzufügen & speichern](/pdf/de/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Wie man PDF in C# erstellt – Seite hinzufügen, Rechteck zeichnen & speichern](/pdf/de/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Wie man am Ende eines PDFs eine leere Seite mit Aspose.PDF für .NET hinzufügt | Schritt-für-Schritt-Anleitung](/pdf/de/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

@@ -264,6 +264,6 @@ Experimentieren Sie mit verschiedenen Temperaturwerten, Prompt‑Engineering und
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man PDF‑Seiten‑Eigenschaften mit Aspose.PDF .NET extrahiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [Wie man Bilder aus PDFs mit Aspose.PDF für .NET extrahiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [Wie man Hyperlinks aus PDFs mit Aspose.PDF für .NET extrahiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [Wie man PDF‑Seiten‑Eigenschaften mit Aspose.PDF .NET extrahiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [Wie man Bilder aus PDFs mit Aspose.PDF für .NET extrahiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [Wie man Hyperlinks aus PDFs mit Aspose.PDF für .NET extrahiert: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

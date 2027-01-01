@@ -251,6 +251,6 @@ Volgende stappen die je kunt verkennen:
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe maak je multi‑layer PDF's met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-- [Hoe meerdere PDF‑bestanden toevoegen met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
-- [Hoe PDF‑wachtwoorden wijzigen met Aspose.PDF voor .NET: Beveilig je documenten eenvoudig](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
+- [Hoe maak je multi‑layer PDF's met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/nl/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Hoe meerdere PDF‑bestanden toevoegen met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
+- [Hoe PDF‑wachtwoorden wijzigen met Aspose.PDF voor .NET: Beveilig je documenten eenvoudig](/pdf/nl/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)

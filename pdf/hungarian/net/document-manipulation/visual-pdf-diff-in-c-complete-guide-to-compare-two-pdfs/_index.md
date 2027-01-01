@@ -244,5 +244,5 @@ Nyugodtan kísérletezz a küszöbértékekkel, színekkel és felbontásokkal �
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan emeljünk ki szöveget PDF‑ekben az Aspose.PDF .NET használatával: Átfogó útmutató](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
-- [PDF‑ek titkosítása és dekódolása Aspose.PDF for .NET segítségével: Könnyű dokumentumvédelem](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
+- [Hogyan emeljünk ki szöveget PDF‑ekben az Aspose.PDF .NET használatával: Átfogó útmutató](/pdf/hu/net/text-operations/highlight-text-aspose-pdf-net/)
+- [PDF‑ek titkosítása és dekódolása Aspose.PDF for .NET segítségével: Könnyű dokumentumvédelem](/pdf/hu/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)

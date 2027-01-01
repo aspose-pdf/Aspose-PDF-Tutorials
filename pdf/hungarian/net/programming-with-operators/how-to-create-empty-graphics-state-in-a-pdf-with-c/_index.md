@@ -235,6 +235,6 @@ Boldog PDF‑hackelést, és bátran fedezd fel a további **Aspose PDF grafikai
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre szaggatott vonalakat PDF‑ekben az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Hogyan távolítsunk el grafikákat PDF‑ekből az Aspose.PDF .NET‑vel: Teljes útmutató](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Hogyan hozzunk létre és töltsünk ki téglalapokat PDF‑ekben az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Hogyan hozzunk létre szaggatott vonalakat PDF‑ekben az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/hu/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Hogyan távolítsunk el grafikákat PDF‑ekből az Aspose.PDF .NET‑vel: Teljes útmutató](/pdf/hu/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Hogyan hozzunk létre és töltsünk ki téglalapokat PDF‑ekben az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/hu/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

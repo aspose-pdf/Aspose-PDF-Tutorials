@@ -222,5 +222,5 @@ Denemeler yapın—dikdörtgeni daireyle değiştirin, renkleri değiştirin ya 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose.PDF for .NET ile PDF’lerde Sayfa Numaralarını Ekleme ve Özelleştirme | Belge Manipülasyon Kılavuzu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [PDF Sayfa Boyutunu A4’e Dönüştürme – Aspose.PDF .NET | Belge Manipülasyon Kılavuzu](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Aspose.PDF for .NET ile PDF’lerde Sayfa Numaralarını Ekleme ve Özelleştirme | Belge Manipülasyon Kılavuzu](/pdf/tr/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [PDF Sayfa Boyutunu A4’e Dönüştürme – Aspose.PDF .NET | Belge Manipülasyon Kılavuzu](/pdf/tr/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)

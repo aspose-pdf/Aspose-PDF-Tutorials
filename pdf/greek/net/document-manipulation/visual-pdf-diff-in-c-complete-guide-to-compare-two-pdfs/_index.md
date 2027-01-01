@@ -243,5 +243,5 @@ class VisualPdfDiffDemo
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Επισημάνετε Κείμενο σε PDF Χρησιμοποιώντας Aspose.PDF .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
-- [Κρυπτογράφηση και Αποκρυπτογράφηση PDF Χρησιμοποιώντας Aspose.PDF για .NET: Ασφαλίστε τα Έγγραφά Σας Εύκολα](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
+- [Πώς να Επισημάνετε Κείμενο σε PDF Χρησιμοποιώντας Aspose.PDF .NET: Ένας Πλήρης Οδηγός](/pdf/el/net/text-operations/highlight-text-aspose-pdf-net/)
+- [Κρυπτογράφηση και Αποκρυπτογράφηση PDF Χρησιμοποιώντας Aspose.PDF για .NET: Ασφαλίστε τα Έγγραφά Σας Εύκολα](/pdf/el/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)

@@ -202,6 +202,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [إضافة عنصر هيكل إلى عنصر في PDF باستخدام Java](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
-- [كيفية إضافة نص إلى ملفات PDF باستخدام Aspose.PDF for Java: دليل شامل](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
-- [كيفية إضافة طوابع نصية إلى ملفات PDF باستخدام Aspose.PDF for Java](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
+- [إضافة عنصر هيكل إلى عنصر في PDF باستخدام Java](/pdf/ar/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
+- كيفية إضافة نص إلى ملفات PDF باستخدام Aspose.PDF for Java: دليل شامل
+- [كيفية إضافة طوابع نصية إلى ملفات PDF باستخدام Aspose.PDF for Java](/pdf/ar/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)

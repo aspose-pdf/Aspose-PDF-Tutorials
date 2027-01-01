@@ -1,8 +1,8 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 使用 Aspose.Pdf 在 PDF 中建立自訂圖形狀態。了解如何編輯 PDF 資源並在簡單的幾個步驟中加入透明度。
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:

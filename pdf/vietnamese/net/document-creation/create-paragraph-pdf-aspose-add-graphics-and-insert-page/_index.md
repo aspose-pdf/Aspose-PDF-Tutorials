@@ -169,6 +169,6 @@ Hãy tự do thử nghiệm với các chỉ số trang khác nhau, hình dạng
 
 Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Tạo tài liệu PDF với Aspose.PDF – Thêm trang, hình dạng & Lưu](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Cách tạo PDF trong C# – Thêm trang, vẽ hình chữ nhật & Lưu](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Cách thêm một trang trống vào cuối PDF bằng Aspose.PDF for .NET | Hướng dẫn từng bước](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Tạo tài liệu PDF với Aspose.PDF – Thêm trang, hình dạng & Lưu](/pdf/vi/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Cách tạo PDF trong C# – Thêm trang, vẽ hình chữ nhật & Lưu](/pdf/vi/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Cách thêm một trang trống vào cuối PDF bằng Aspose.PDF for .NET | Hướng dẫn từng bước](/pdf/vi/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

@@ -202,6 +202,6 @@ IsPdfValid(outputPath);
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีซ่อมแซมไฟล์ PDF – คู่มือ C# ฉบับสมบูรณ์กับ Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [วิธีรวมไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET: การต่อสตรีมและการรักษาโครงสร้างเชิงตรรกะ](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [วิธีต่อท้ายไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับครอบคลุม](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [วิธีซ่อมแซมไฟล์ PDF – คู่มือ C# ฉบับสมบูรณ์กับ Aspose.Pdf](/pdf/th/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [วิธีรวมไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET: การต่อสตรีมและการรักษาโครงสร้างเชิงตรรกะ](/pdf/th/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [วิธีต่อท้ายไฟล์ PDF ด้วย Aspose.PDF สำหรับ .NET: คู่มือฉบับครอบคลุม](/pdf/th/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

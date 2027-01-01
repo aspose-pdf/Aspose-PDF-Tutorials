@@ -248,6 +248,6 @@ Masz pytania lub trudny scenariusz? zostaw komentarz poniżej i powodzenia w kod
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak cyfrowo podpisać PDF przy użyciu Aspose.PDF dla .NET&#58; Kompletny przewodnik](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [Jak cyfrowo podpisać PDF z znacznikami czasu przy użyciu Aspose.PDF .NET | Przewodnik po bezpieczeństwie i uprawnieniach](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [Cyfrowe podpisywanie PDF z własnym wyglądem przy użyciu Aspose.PDF dla .NET&#58; Przewodnik krok po kroku](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [Jak cyfrowo podpisać PDF przy użyciu Aspose.PDF dla .NET&#58; Kompletny przewodnik](/pdf/pl/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [Jak cyfrowo podpisać PDF z znacznikami czasu przy użyciu Aspose.PDF .NET | Przewodnik po bezpieczeństwie i uprawnieniach](/pdf/pl/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [Cyfrowe podpisywanie PDF z własnym wyglądem przy użyciu Aspose.PDF dla .NET&#58; Przewodnik krok po kroku](/pdf/pl/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

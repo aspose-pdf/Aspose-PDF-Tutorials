@@ -210,6 +210,6 @@ Boldog kódolást, és legyenek a PDF‑eid mindig gyönyörűek és hozzáférh
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre címkézett PDF‑eket képekkel .NET‑ben az Aspose.PDF használatával](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [Hogyan hozzunk létre címkézett PDF‑eket az Aspose.PDF for .NET‑tel: Haladó útmutató](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Hogyan hozzunk létre címkézett PDF‑eket az Aspose.PDF for .NET‑tel: Hozzáférhetőség fokozása](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Hogyan hozzunk létre címkézett PDF‑eket képekkel .NET‑ben az Aspose.PDF használatával](/pdf/hu/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [Hogyan hozzunk létre címkézett PDF‑eket az Aspose.PDF for .NET‑tel: Haladó útmutató](/pdf/hu/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Hogyan hozzunk létre címkézett PDF‑eket az Aspose.PDF for .NET‑tel: Hozzáférhetőség fokozása](/pdf/hu/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

@@ -191,6 +191,6 @@ Haben Sie eine Variante, die Sie teilen möchten? Hinterlassen Sie einen Komment
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen Textstempel zu PDFs mit Aspose.PDF für .NET hinzufügt](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Wie man Textstempel in PDFs mit Aspose.PDF für .NET hinzufügt und ausrichtet | Wasserzeichen & Hintergründe](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Wie man einen Bildstempel zu einem PDF mit Aspose.PDF für .NET hinzufügt: Ein umfassender Leitfaden](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Wie man einen Textstempel zu PDFs mit Aspose.PDF für .NET hinzufügt](/pdf/de/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Wie man Textstempel in PDFs mit Aspose.PDF für .NET hinzufügt und ausrichtet | Wasserzeichen & Hintergründe](/pdf/de/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Wie man einen Bildstempel zu einem PDF mit Aspose.PDF für .NET hinzufügt: Ein umfassender Leitfaden](/pdf/de/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

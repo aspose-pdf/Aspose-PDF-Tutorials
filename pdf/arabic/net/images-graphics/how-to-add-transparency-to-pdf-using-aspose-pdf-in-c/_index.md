@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: أضف الشفافية إلى ملف PDF باستخدام Aspose.PDF لـ .NET، حرّر موارد PDF،
   واحفظ ملفات PDF المعدلة في مثال واحد قابل للتنفيذ.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -191,6 +191,6 @@ using (var document = new Document(pdfPath))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إضافة شفافية إلى PDF باستخدام Aspose.PDF – دليل كامل C#](/pdf/english/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
-- [كيفية إضافة طوابع صفحات في PDFs باستخدام Aspose.PDF لـ .NET: دليل كامل](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [كيفية إضافة صور إلى PDFs باستخدام Aspose.PDF لـ .NET: دليل كامل](/pdf/english/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)
+- [إضافة شفافية إلى PDF باستخدام Aspose.PDF – دليل كامل C#](/pdf/ar/net/programming-with-stamps-and-watermarks/add-transparency-to-pdf-with-aspose-pdf-complete-c-guide/)
+- [كيفية إضافة طوابع صفحات في PDFs باستخدام Aspose.PDF لـ .NET: دليل كامل](/pdf/ar/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [كيفية إضافة صور إلى PDFs باستخدام Aspose.PDF لـ .NET: دليل كامل](/pdf/ar/net/images-graphics/add-images-to-pdfs-using-aspose-pdf-net/)

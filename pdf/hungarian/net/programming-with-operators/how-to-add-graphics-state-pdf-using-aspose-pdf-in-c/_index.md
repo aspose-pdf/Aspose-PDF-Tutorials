@@ -192,6 +192,6 @@ Nyugodtan kísérletezzen különböző átlátszósági értékekkel, keverési
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan adjunk pecsétet PDF-hez az Aspose.Pdf‑vel – Lépésről‑lépésre útmutató](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Hogyan adjunk képeket PDF-ekhez az Aspose.PDF for .NET&#58; Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Hogyan távolítsunk el grafikákat PDF-ekből az Aspose.PDF .NET&#58; Teljes útmutató](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Hogyan adjunk pecsétet PDF-hez az Aspose.Pdf‑vel – Lépésről‑lépésre útmutató](/pdf/hu/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Hogyan adjunk képeket PDF-ekhez az Aspose.PDF for .NET&#58; Lépésről‑lépésre útmutató](/pdf/hu/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Hogyan távolítsunk el grafikákat PDF-ekből az Aspose.PDF .NET&#58; Teljes útmutató](/pdf/hu/net/images-graphics/remove-graphics-aspose-pdf-net/)

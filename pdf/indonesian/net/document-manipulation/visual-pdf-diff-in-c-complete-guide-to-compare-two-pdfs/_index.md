@@ -243,5 +243,5 @@ Silakan bereksperimen dengan ambang batas, warna, dan resolusi—setiap penyesua
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menyorot Teks dalam PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
-- [Enkripsi dan Dekripsi PDF Menggunakan Aspose.PDF untuk .NET: Amankan Dokumen Anda dengan Mudah](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
+- [Cara Menyorot Teks dalam PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/id/net/text-operations/highlight-text-aspose-pdf-net/)
+- [Enkripsi dan Dekripsi PDF Menggunakan Aspose.PDF untuk .NET: Amankan Dokumen Anda dengan Mudah](/pdf/id/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)

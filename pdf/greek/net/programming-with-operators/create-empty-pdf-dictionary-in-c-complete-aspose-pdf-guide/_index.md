@@ -250,5 +250,5 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Δημιουργήσετε Διακεκομμένες Γραμμές σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Δημιουργία & Γέμισμα Ορθογωνίων σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Πώς να Δημιουργήσετε Διακεκομμένες Γραμμές σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Δημιουργία & Γέμισμα Ορθογωνίων σε PDFs Χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

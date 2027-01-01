@@ -263,6 +263,6 @@ Si encontraste útil esta guía, compártela, deja un comentario o explora nuest
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo agregar sellos de página en PDFs usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Cómo agregar sellos de número de página en PDFs usando Aspose.PDF para .NET | Marcas de agua y fondos](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Cómo agregar y personalizar números de página en PDFs usando Aspose.PDF para .NET | Guía de manipulación de documentos](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Cómo agregar sellos de página en PDFs usando Aspose.PDF para .NET: Guía completa](/pdf/es/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Cómo agregar sellos de número de página en PDFs usando Aspose.PDF para .NET | Marcas de agua y fondos](/pdf/es/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Cómo agregar y personalizar números de página en PDFs usando Aspose.PDF para .NET | Guía de manipulación de documentos](/pdf/es/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

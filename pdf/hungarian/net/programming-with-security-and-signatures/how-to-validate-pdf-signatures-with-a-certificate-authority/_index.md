@@ -248,4 +248,4 @@ Nyugodtan kísérletezz különböző CA-kkal, egyedi megbízhatósági tároló
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [How to Verify PDF Signature in C# – Complete Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
+- [How to Verify PDF Signature in C# – Complete Guide](/pdf/hu/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)

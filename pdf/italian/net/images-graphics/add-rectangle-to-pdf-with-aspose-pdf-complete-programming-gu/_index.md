@@ -239,6 +239,6 @@ Prova queste idee, modifica le coordinate del rettangolo, o sostituisci il bordo
 
 ## Tutorial correlati
 
-- [Come aggiungere un oggetto Linea in PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-- [Come aggiungere timbri di pagina in PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Come aggiungere un piè di pagina timbro di testo in PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [Come aggiungere un oggetto Linea in PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/it/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Come aggiungere timbri di pagina in PDF usando Aspose.PDF per .NET: Guida completa](/pdf/it/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Come aggiungere un piè di pagina timbro di testo in PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/it/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

@@ -294,6 +294,6 @@ Signature verified successfully.
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF for .NET で PDF 署名言語を変更する方法](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
-- [Aspose PDF .NET デジタル署名チュートリアル（ドイツ語）](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-- [Aspose PDF .NET デジタル署名チュートリアル（フランス語）](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Aspose.PDF for .NET で PDF 署名言語を変更する方法](/pdf/ja/net/digital-signatures/change-pdf-signature-language-aspose-net/)
+- [Aspose PDF .NET デジタル署名チュートリアル（ドイツ語）](/pdf/ja/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Aspose PDF .NET デジタル署名チュートリアル（フランス語）](/pdf/ja/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

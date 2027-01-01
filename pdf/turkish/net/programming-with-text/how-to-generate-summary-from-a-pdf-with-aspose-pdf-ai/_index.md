@@ -236,4 +236,4 @@ Sıcaklık, parça boyutu veya çıktı formatını kendi kullanım senaryonuza 
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/tr/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

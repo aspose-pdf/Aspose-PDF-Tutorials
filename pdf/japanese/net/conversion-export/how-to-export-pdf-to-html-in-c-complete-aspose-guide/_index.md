@@ -269,6 +269,6 @@ C# で Aspose.Pdf を使用して PDF を HTML に **エクスポートする方
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF for .NET を使用して PDF を HTML に変換：ストリーム出力ガイド](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Aspose.PDF for .NET で PDF を HTML に変換：TTF と WOFF 形式のフォントを保持](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
-- [Aspose.PDF を使用した C# の HTML から PDF への変換：完全ガイド](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Aspose.PDF for .NET を使用して PDF を HTML に変換：ストリーム出力ガイド](/pdf/ja/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Aspose.PDF for .NET で PDF を HTML に変換：TTF と WOFF 形式のフォントを保持](/pdf/ja/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
+- [Aspose.PDF を使用した C# の HTML から PDF への変換：完全ガイド](/pdf/ja/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)

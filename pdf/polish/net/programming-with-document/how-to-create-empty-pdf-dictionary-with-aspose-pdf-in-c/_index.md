@@ -217,6 +217,6 @@ Następnie zgłęb tematy takie jak **PDF manipulation C#**, dodawanie niestanda
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz i wypełnij prostokąty w PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [Jak utworzyć przerywane linie w PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Jak dodać pustą stronę na końcu PDF przy użyciu Aspose.PDF dla .NET | Przewodnik krok po kroku](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Utwórz i wypełnij prostokąty w PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/pl/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Jak utworzyć przerywane linie w PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/pl/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Jak dodać pustą stronę na końcu PDF przy użyciu Aspose.PDF dla .NET | Przewodnik krok po kroku](/pdf/pl/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

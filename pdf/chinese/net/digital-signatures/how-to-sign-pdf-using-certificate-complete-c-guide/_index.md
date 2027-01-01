@@ -262,6 +262,6 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 
 以下教程涵盖与本指南技术紧密相关的主题，每个资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方式。
 
-- [如何使用 Aspose.PDF for .NET 对 PDF 进行数字签名：完整指南](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [如何使用 Aspose.PDF .NET 为 PDF 添加时间戳进行数字签名 | 安全与权限指南](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [使用 Aspose.PDF for .NET 为 PDF 添加自定义外观进行数字签名：分步指南](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [如何使用 Aspose.PDF for .NET 对 PDF 进行数字签名：完整指南](/pdf/zh/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [如何使用 Aspose.PDF .NET 为 PDF 添加时间戳进行数字签名 | 安全与权限指南](/pdf/zh/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [使用 Aspose.PDF for .NET 为 PDF 添加自定义外观进行数字签名：分步指南](/pdf/zh/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

@@ -233,6 +233,6 @@ Ty
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Konwersja HTML do PDF w C# przy użyciu Aspose.PDF: Kompletny przewodnik](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-- [Konwersja PDF do HTML przy użyciu Aspose.PDF dla .NET: Przewodnik wyjścia strumieniowego](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Konwersja PDF do HTML w .NET z niestandardowymi ścieżkami obrazów przy użyciu Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Konwersja HTML do PDF w C# przy użyciu Aspose.PDF: Kompletny przewodnik](/pdf/pl/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Konwersja PDF do HTML przy użyciu Aspose.PDF dla .NET: Przewodnik wyjścia strumieniowego](/pdf/pl/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Konwersja PDF do HTML w .NET z niestandardowymi ścieżkami obrazów przy użyciu Aspose.PDF](/pdf/pl/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)

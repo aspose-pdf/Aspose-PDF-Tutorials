@@ -1,9 +1,9 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Vytvořte souhrnný PDF pomocí Aspose.Pdf.AI a OpenAI v C#. Naučte se,
   jak nastavit klíč API OpenAI, vygenerovat souhrn PDF a přizpůsobit možnosti.
-draft: false
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -247,5 +247,5 @@ class Program
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit OpenAI klienta a vygenerovat PDF souhrn v C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Vytvořit souhrnný PDF pomocí Aspose.Pdf.AI API v C# – krok za krokem průvodce](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
+- [Jak vytvořit OpenAI klienta a vygenerovat PDF souhrn v C#](/pdf/cs/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Vytvořit souhrnný PDF pomocí Aspose.Pdf.AI API v C# – krok za krokem průvodce](/pdf/cs/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

@@ -233,6 +233,6 @@ bates.Separator = "-";
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Προσθέσετε και να Προσαρμόσετε Αριθμούς Σελίδων σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Πώς να Προσθέσετε Σφραγίδες Αριθμού Σελίδας σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET | Υδατογραφήματα & Υπόβαθρα](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Προσθήκη Αριθμών Σελίδων σε PDFs Χρησιμοποιώντας FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [Πώς να Προσθέσετε και να Προσαρμόσετε Αριθμούς Σελίδων σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET | Οδηγός Διαχείρισης Εγγράφων](/pdf/el/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Πώς να Προσθέσετε Σφραγίδες Αριθμού Σελίδας σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET | Υδατογραφήματα & Υπόβαθρα](/pdf/el/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Προσθήκη Αριθμών Σελίδων σε PDFs Χρησιμοποιώντας FloatingBox](/pdf/el/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

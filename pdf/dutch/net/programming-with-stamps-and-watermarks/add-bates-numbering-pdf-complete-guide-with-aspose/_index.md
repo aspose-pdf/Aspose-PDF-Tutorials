@@ -233,6 +233,6 @@ Nu leest elke pagina `2023-CASE-00123`, `2023-CASE-00124`, enz. Dit laat zien ho
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe paginanummers toe te voegen en aan te passen in PDF's met Aspose.PDF voor .NET | Document Manipulatiegids](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Hoe paginanummerstempels toe te voegen in PDF's met Aspose.PDF voor .NET | Watermerken & Achtergronden](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Paginanummers toevoegen aan PDF's met FloatingBox](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [Hoe paginanummers toe te voegen en aan te passen in PDF's met Aspose.PDF voor .NET | Document Manipulatiegids](/pdf/nl/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Hoe paginanummerstempels toe te voegen in PDF's met Aspose.PDF voor .NET | Watermerken & Achtergronden](/pdf/nl/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Paginanummers toevoegen aan PDF's met FloatingBox](/pdf/nl/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
