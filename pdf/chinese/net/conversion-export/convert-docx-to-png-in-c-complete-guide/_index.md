@@ -227,6 +227,6 @@ for (int i = 0; i < doc.PageCount; i++)
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
 
-- [将 PDF 页面转换为 PNG Aspose .NET](/pdf/german/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [将 PDF 页面转换为 PNG Aspose .NET](/pdf/french/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [将 PDF 页面转换为 PNG Aspose .NET](/pdf/spanish/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [将 PDF 页面转换为 PNG Aspose .NET](/pdf/zh/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [将 PDF 页面转换为 PNG Aspose .NET](/pdf/zh/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [将 PDF 页面转换为 PNG Aspose .NET](/pdf/zh/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)

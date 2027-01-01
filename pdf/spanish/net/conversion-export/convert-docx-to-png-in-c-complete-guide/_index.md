@@ -227,6 +227,6 @@ Pruébalo, ajusta el DPI y observa qué tan limpio queda el resultado con tus pr
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir página PDF a PNG Aspose .NET](/pdf/german/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Convertir página PDF a PNG Aspose .NET](/pdf/french/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Convertir página PDF a PNG Aspose .NET](/pdf/spanish/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Convertir página PDF a PNG Aspose .NET](/pdf/es/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Convertir página PDF a PNG Aspose .NET](/pdf/es/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Convertir página PDF a PNG Aspose .NET](/pdf/es/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)

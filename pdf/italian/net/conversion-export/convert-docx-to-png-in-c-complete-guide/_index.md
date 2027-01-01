@@ -227,6 +227,6 @@ Provalo, regola il DPI e osserva la pulizia dell'output per i tuoi file Word. Se
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti pagina PDF in PNG Aspose .NET](/pdf/german/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Converti pagina PDF in PNG Aspose .NET](/pdf/french/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Converti pagina PDF in PNG Aspose .NET](/pdf/spanish/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Converti pagina PDF in PNG Aspose .NET](/pdf/it/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Converti pagina PDF in PNG Aspose .NET](/pdf/it/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Converti pagina PDF in PNG Aspose .NET](/pdf/it/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)

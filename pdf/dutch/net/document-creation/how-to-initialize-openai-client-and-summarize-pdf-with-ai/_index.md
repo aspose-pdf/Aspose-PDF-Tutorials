@@ -201,5 +201,5 @@ Voel je vrij om te experimenteren met temperature‑waarden, aangepaste prompts,
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [PDF‑regio’s extraheren en converteren naar afbeeldingen met Aspose.PDF](/pdf/nl/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [PDF‑regio’s extraheren en converteren Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [PDF‑regio’s extraheren en converteren Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [PDF‑regio’s extraheren en converteren Aspose Net](/pdf/nl/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [PDF‑regio’s extraheren en converteren Aspose Net](/pdf/nl/net/images-graphics/extract-convert-pdf-regions-aspose-net/)

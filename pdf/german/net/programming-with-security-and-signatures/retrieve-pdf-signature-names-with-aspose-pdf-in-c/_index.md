@@ -244,5 +244,5 @@ Fühlen Sie sich frei zu experimentieren, die Konsolenausgabe anzupassen oder di
 ## Verwandte Tutorials
 
 - [Digitale Signaturinformationen aus PDFs mit Aspose.PDF extrahieren](/pdf/de/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Digitale Signaturinformationen aus PDFs mit Aspose PDF](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Digitale Signaturinformationen aus PDFs mit Aspose PDF](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Digitale Signaturinformationen aus PDFs mit Aspose PDF](/pdf/de/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Digitale Signaturinformationen aus PDFs mit Aspose PDF](/pdf/de/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)

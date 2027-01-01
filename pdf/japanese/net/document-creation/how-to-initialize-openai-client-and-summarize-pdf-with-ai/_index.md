@@ -199,5 +199,5 @@ temperature の値やカスタムプロンプト、多言語要約を試して�
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得し、プロジェクトでの代替実装アプローチを探求するのに役立ちます。
 
 - [Aspose.PDF を使用した PDF 領域の抽出と画像への変換](/pdf/ja/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Aspose Net で PDF 領域を抽出・変換](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Aspose Net で PDF 領域を抽出・変換（フランス語）](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Aspose Net で PDF 領域を抽出・変換](/pdf/ja/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Aspose Net で PDF 領域を抽出・変換（フランス語）](/pdf/ja/net/images-graphics/extract-convert-pdf-regions-aspose-net/)

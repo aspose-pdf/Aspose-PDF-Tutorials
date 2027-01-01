@@ -228,4 +228,4 @@ Signature ID: 1, Compromised: False
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/ar/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Aspose Pdf Net Verify Digital Signature](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Aspose Pdf Net Verify Digital Signature](/pdf/ar/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

@@ -229,6 +229,6 @@ for (int i = 0; i < doc.PageCount; i++)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Convert Pdf Page To Png Aspose Dotnet](/pdf/german/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Convert Pdf Page To Png Aspose Dotnet](/pdf/french/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Convert Pdf Page To Png Aspose Dotnet](/pdf/spanish/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Convert Pdf Page To Png Aspose Dotnet](/pdf/el/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Convert Pdf Page To Png Aspose Dotnet](/pdf/el/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Convert Pdf Page To Png Aspose Dotnet](/pdf/el/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)

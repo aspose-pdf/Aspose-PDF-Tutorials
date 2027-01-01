@@ -223,6 +223,6 @@ Próbáld ki, finomhangold a DPI‑t, és nézd meg, milyen tiszta a kimenet a s
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Convert Pdf Page To Png Aspose Dotnet](/pdf/german/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Convert Pdf Page To Png Aspose Dotnet](/pdf/french/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Convert Pdf Page To Png Aspose Dotnet](/pdf/spanish/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Convert Pdf Page To Png Aspose Dotnet](/pdf/hu/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Convert Pdf Page To Png Aspose Dotnet](/pdf/hu/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Convert Pdf Page To Png Aspose Dotnet](/pdf/hu/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)

@@ -225,6 +225,6 @@ for (int i = 0; i < doc.PageCount; i++)
 
 Следующие учебники охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Конвертировать страницу PDF в PNG Aspose .NET](/pdf/german/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Конвертировать страницу PDF в PNG Aspose .NET](/pdf/french/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [Конвертировать страницу PDF в PNG Aspose .NET](/pdf/spanish/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Конвертировать страницу PDF в PNG Aspose .NET](/pdf/ru/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Конвертировать страницу PDF в PNG Aspose .NET](/pdf/ru/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [Конвертировать страницу PDF в PNG Aspose .NET](/pdf/ru/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)

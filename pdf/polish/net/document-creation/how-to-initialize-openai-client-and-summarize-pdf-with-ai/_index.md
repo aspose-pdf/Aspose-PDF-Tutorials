@@ -202,5 +202,5 @@ Następnie możesz zbadać:
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Extract & Convert PDF Regions to Images with Aspose.PDF](/pdf/pl/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Extract Convert Pdf Regions Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Extract Convert Pdf Regions Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Extract Convert Pdf Regions Aspose Net](/pdf/pl/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Extract Convert Pdf Regions Aspose Net](/pdf/pl/net/images-graphics/extract-convert-pdf-regions-aspose-net/)

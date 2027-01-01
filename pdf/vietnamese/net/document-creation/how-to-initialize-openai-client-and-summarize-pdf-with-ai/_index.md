@@ -201,5 +201,5 @@ Bạn có thể thoải mái thử nghiệm các giá trị nhiệt độ, promp
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Trích xuất & Chuyển đổi vùng PDF thành hình ảnh với Aspose.PDF](/pdf/vi/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Trích xuất và Chuyển đổi Vùng PDF Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Trích xuất và Chuyển đổi Vùng PDF Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Trích xuất và Chuyển đổi Vùng PDF Aspose Net](/pdf/vi/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Trích xuất và Chuyển đổi Vùng PDF Aspose Net](/pdf/vi/net/images-graphics/extract-convert-pdf-regions-aspose-net/)

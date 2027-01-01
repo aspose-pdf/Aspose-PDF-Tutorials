@@ -299,5 +299,5 @@ Voel je vrij om de code aan te passen aan je eigen beveiligingsbeleid, en deel j
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken uit deze gids. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
 - [Hoe PDF-handtekeningtaal wijzigen met Aspose.PDF voor .NET](/pdf/nl/net/digital-signatures/change-pdf-signature-language-aspose-net/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/nl/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/nl/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

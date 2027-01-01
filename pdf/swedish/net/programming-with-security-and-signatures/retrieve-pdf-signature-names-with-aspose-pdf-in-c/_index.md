@@ -245,5 +245,5 @@ Känn dig fri att experimentera, justera konsolutskriften eller integrera logike
 ## Relaterade handledningar
 
 - [Extrahera digital signaturinformation från PDF‑filer med Aspose.PDF](/pdf/sv/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Extrahera digital signaturinformation från PDF‑filer Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Extrahera digital signaturinformation från PDF‑filer Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extrahera digital signaturinformation från PDF‑filer Aspose Pdf](/pdf/sv/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extrahera digital signaturinformation från PDF‑filer Aspose Pdf](/pdf/sv/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)

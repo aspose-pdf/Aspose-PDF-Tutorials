@@ -246,5 +246,5 @@ Deneyler yapmaktan, konsol çıktısını özelleştirmekten veya mantığı bir
 ## İlgili Öğreticiler
 
 - [Extract Digital Signature Info from PDFs with Aspose.PDF](/pdf/tr/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/tr/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/tr/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)

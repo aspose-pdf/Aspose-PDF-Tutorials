@@ -299,5 +299,5 @@ Signature verified successfully.
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
 - [How to Change PDF Signature Language with Aspose.PDF for .NET](/pdf/ru/net/digital-signatures/change-pdf-signature-language-aspose-net/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/ru/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/ru/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

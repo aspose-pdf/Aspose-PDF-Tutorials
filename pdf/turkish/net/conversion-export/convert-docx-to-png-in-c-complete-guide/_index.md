@@ -229,6 +229,6 @@ Deneyin, DPI'yi ayarlayın ve kendi Word dosyalarınızda çıktının ne kadar 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [PDF Sayfasını PNG'ye Dönüştür Aspose .NET](/pdf/german/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [PDF Sayfasını PNG'ye Dönüştür Aspose .NET](/pdf/french/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
-- [PDF Sayfasını PNG'ye Dönüştür Aspose .NET](/pdf/spanish/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [PDF Sayfasını PNG'ye Dönüştür Aspose .NET](/pdf/tr/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [PDF Sayfasını PNG'ye Dönüştür Aspose .NET](/pdf/tr/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)
+- [PDF Sayfasını PNG'ye Dönüştür Aspose .NET](/pdf/tr/net/images-graphics/convert-pdf-page-to-png-aspose-dotnet/)

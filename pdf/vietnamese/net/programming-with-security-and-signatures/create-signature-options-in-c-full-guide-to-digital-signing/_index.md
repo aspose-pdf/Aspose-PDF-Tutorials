@@ -297,5 +297,5 @@ Hãy tự do điều chỉnh mã cho các chính sách bảo mật của bạn, 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách thay đổi ngôn ngữ chữ ký PDF với Aspose.PDF cho .NET](/pdf/vi/net/digital-signatures/change-pdf-signature-language-aspose-net/)
-- [Hướng dẫn chữ ký số Aspose Pdf Net](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
-- [Hướng dẫn chữ ký số Aspose Pdf Net](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Hướng dẫn chữ ký số Aspose Pdf Net](/pdf/vi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Hướng dẫn chữ ký số Aspose Pdf Net](/pdf/vi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

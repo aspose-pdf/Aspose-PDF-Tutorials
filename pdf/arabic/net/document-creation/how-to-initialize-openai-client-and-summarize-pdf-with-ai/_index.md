@@ -201,5 +201,5 @@ Summary saved to Summary_out.pdf
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [استخراج وتحويل مناطق PDF إلى صور باستخدام Aspose.PDF](/pdf/ar/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [استخراج وتحويل مناطق PDF Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [استخراج وتحويل مناطق PDF Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [استخراج وتحويل مناطق PDF Aspose Net](/pdf/ar/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [استخراج وتحويل مناطق PDF Aspose Net](/pdf/ar/net/images-graphics/extract-convert-pdf-regions-aspose-net/)

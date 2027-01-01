@@ -247,5 +247,5 @@ Masz pomysł, który chciałbyś wypróbować? Może potrzebujesz przetworzyć w
 ## Powiązane samouczki
 
 - [Extract Digital Signature Info from PDFs with Aspose.PDF](/pdf/pl/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/pl/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Extract Digital Signature Info From Pdfs Aspose Pdf](/pdf/pl/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)

@@ -244,5 +244,5 @@ Voel je vrij om te experimenteren, de console‑output aan te passen, of de logi
 ## Gerelateerde tutorials
 
 - [Digitale handtekeninginformatie uit PDF’s extraheren met Aspose.PDF](/pdf/nl/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Digitale handtekeninginformatie uit PDF’s extraheren Aspose Pdf](/pdf/german/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
-- [Digitale handtekeninginformatie uit PDF’s extraheren Aspose Pdf](/pdf/french/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Digitale handtekeninginformatie uit PDF’s extraheren Aspose Pdf](/pdf/nl/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)
+- [Digitale handtekeninginformatie uit PDF’s extraheren Aspose Pdf](/pdf/nl/net/digital-signatures/extract-digital-signature-info-from-pdfs-aspose-pdf/)

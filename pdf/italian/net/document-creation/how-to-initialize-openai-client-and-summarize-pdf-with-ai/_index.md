@@ -203,5 +203,5 @@ Sentiti libero di sperimentare con valori di temperatura, prompt personalizzati 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Estrarre e convertire regioni PDF in immagini con Aspose.PDF](/pdf/it/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Estrarre e convertire regioni PDF Aspose Net](/pdf/german/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
-- [Estrarre e convertire regioni PDF Aspose Net](/pdf/french/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Estrarre e convertire regioni PDF Aspose Net](/pdf/it/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
+- [Estrarre e convertire regioni PDF Aspose Net](/pdf/it/net/images-graphics/extract-convert-pdf-regions-aspose-net/)
