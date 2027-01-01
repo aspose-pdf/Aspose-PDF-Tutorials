@@ -235,6 +235,6 @@ namespace AsposeSpanDemo
 
 아래 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-- [Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility](/pdf/ko/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO](/pdf/ko/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET](/pdf/ko/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)

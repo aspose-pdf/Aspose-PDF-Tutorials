@@ -238,6 +238,6 @@ foreach (var layer in layers.Where(l => l.Id % 2 == 0))
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσθήκη Στρωμάτων σε Αρχείο PDF](/pdf/english/net/programming-with-document/addlayers/)
-- [Προσθήκη Χρωματιστών Γραμμικών Στρωμάτων σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [Πώς να δημιουργήσετε στρώματα pdf με Aspose.PDF για Java – Οδηγός Βήμα-Βήμα](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Προσθήκη Στρωμάτων σε Αρχείο PDF](/pdf/el/net/programming-with-document/addlayers/)
+- [Προσθήκη Χρωματιστών Γραμμικών Στρωμάτων σε PDF χρησιμοποιώντας Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/el/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [Πώς να δημιουργήσετε στρώματα pdf με Aspose.PDF για Java – Οδηγός Βήμα-Βήμα](/pdf/el/java/advanced-features/create-pdf-layers-aspose-java/)

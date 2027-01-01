@@ -141,6 +141,6 @@ A három lépés összevonásával egy önálló programot kapsz, amelyet beille
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan állítsuk be az ICC-t az Aspose PDF konverzióban – Teljes útmutató](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
-- [Hogyan konvertáljunk PDF‑ket PDF/A‑ra az Aspose.PDF for Java‑val : Lépésről‑lépésre útmutató](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Hogyan kövessük a PDF konverzió előrehaladását az Aspose.PDF for .NET‑tel : Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Hogyan állítsuk be az ICC-t az Aspose PDF konverzióban – Teljes útmutató](/pdf/hu/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
+- [Hogyan konvertáljunk PDF‑ket PDF/A‑ra az Aspose.PDF for Java‑val : Lépésről‑lépésre útmutató](/pdf/hu/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
+- [Hogyan kövessük a PDF konverzió előrehaladását az Aspose.PDF for .NET‑tel : Lépésről‑lépésre útmutató](/pdf/hu/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

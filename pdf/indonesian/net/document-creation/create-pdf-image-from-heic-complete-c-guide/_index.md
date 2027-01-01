@@ -276,6 +276,6 @@ Silakan bereksperimen, bagikan temuan Anda, atau ajukan pertanyaan di komentar. 
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Add an Image Header to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Add Image Stamp to PDF Footer Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [How to Add an Image Header to PDFs Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/id/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/id/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Add Image Stamp to PDF Footer Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/id/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

@@ -236,4 +236,4 @@ Känn dig fri att ändra temperatur, chunk‑storlek eller utdataformat för att
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man konverterar PDF till sammanfattning med Aspose.Pdf.AI i C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Hur man konverterar PDF till sammanfattning med Aspose.Pdf.AI i C#](/pdf/sv/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

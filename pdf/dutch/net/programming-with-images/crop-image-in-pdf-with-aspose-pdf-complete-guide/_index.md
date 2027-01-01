@@ -250,6 +250,6 @@ Heb je meer scenario's waar je nieuwsgierig naar bent? Laat een reactie achter, 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe afbeeldinggrootte instellen in een PDF met Aspose.PDF voor .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Hoe een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET&#58; Een uitgebreide gids](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Hoe afbeeldingsinformatie uit PDF's te extraheren met Aspose.PDF voor .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Hoe afbeeldinggrootte instellen in een PDF met Aspose.PDF voor .NET](/pdf/nl/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Hoe een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF voor .NET&#58; Een uitgebreide gids](/pdf/nl/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Hoe afbeeldingsinformatie uit PDF's te extraheren met Aspose.PDF voor .NET](/pdf/nl/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

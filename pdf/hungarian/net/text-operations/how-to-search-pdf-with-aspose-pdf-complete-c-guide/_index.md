@@ -259,6 +259,6 @@ Van egy bonyolult PDF‑szcenáriód, amivel küzdesz? Hagyj megjegyzést alább
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan nyerjünk ki szöveget meghatározott területekről PDF‑ekben az Aspose.PDF for .NET használatával](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [Hogyan nyerjünk ki kiemelt szöveget PDF‑ekből az Aspose.PDF for .NET használatával](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [Hogyan nyerjünk ki PDF metaadatokat az Aspose.PDF for .NET (C# oktatóanyag) segítségével](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [Hogyan nyerjünk ki szöveget meghatározott területekről PDF‑ekben az Aspose.PDF for .NET használatával](/pdf/hu/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [Hogyan nyerjünk ki kiemelt szöveget PDF‑ekből az Aspose.PDF for .NET használatával](/pdf/hu/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [Hogyan nyerjünk ki PDF metaadatokat az Aspose.PDF for .NET (C# oktatóanyag) segítségével](/pdf/hu/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

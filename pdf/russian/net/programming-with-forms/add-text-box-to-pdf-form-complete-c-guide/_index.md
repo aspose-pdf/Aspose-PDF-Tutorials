@@ -260,6 +260,6 @@ Document doc = new Document(inputPath, new LoadOptions { Password = "secret" });
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как добавить поля TextBox в PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Как добавить и извлечь поля формы PDF с помощью Aspose.PDF for .NET: комплексное руководство](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-- [Как добавить всплывающие подсказки к тексту PDF с помощью Aspose.PDF for .NET (Forms & Annotations)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
+- [Как добавить поля TextBox в PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/ru/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Как добавить и извлечь поля формы PDF с помощью Aspose.PDF for .NET: комплексное руководство](/pdf/ru/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Как добавить всплывающие подсказки к тексту PDF с помощью Aspose.PDF for .NET (Forms & Annotations)](/pdf/ru/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)

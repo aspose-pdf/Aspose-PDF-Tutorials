@@ -224,6 +224,6 @@ Hai un caso d'uso diverso? Forse devi mantenere alcuni font mentre ne rimuovi al
 
 ## Tutorial correlati
 
-- [Rimuovere i font incorporati nei PDF usando Aspose.PDF per .NET: ridurre le dimensioni del file e migliorare le prestazioni](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [Come incorporare e sottogruppare i font nei PDF usando Aspose.PDF per .NET - Guida completa](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [Come rimuovere tutti gli allegati da un PDF usando Aspose.PDF .NET: Guida completa](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Rimuovere i font incorporati nei PDF usando Aspose.PDF per .NET: ridurre le dimensioni del file e migliorare le prestazioni](/pdf/it/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [Come incorporare e sottogruppare i font nei PDF usando Aspose.PDF per .NET - Guida completa](/pdf/it/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [Come rimuovere tutti gli allegati da un PDF usando Aspose.PDF .NET: Guida completa](/pdf/it/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

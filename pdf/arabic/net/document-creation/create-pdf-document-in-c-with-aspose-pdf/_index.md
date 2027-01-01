@@ -217,6 +217,6 @@ PDF created successfully at: C:\YourProject\bin\Debug\net6.0\output.pdf
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [كيفية إضافة صفحة فارغة في نهاية PDF باستخدام Aspose.PDF لـ .NET | دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [كيفية إضافة ختم نصي إلى PDF باستخدام Aspose.PDF .NET&#58; دليل شامل](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/ar/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [كيفية إضافة صفحة فارغة في نهاية PDF باستخدام Aspose.PDF لـ .NET | دليل خطوة بخطوة](/pdf/ar/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [كيفية إضافة ختم نصي إلى PDF باستخدام Aspose.PDF .NET&#58; دليل شامل](/pdf/ar/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

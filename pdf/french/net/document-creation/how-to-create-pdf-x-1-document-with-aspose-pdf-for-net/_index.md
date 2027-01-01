@@ -194,6 +194,6 @@ Bon codage, et profitez de la certitude que vos PDF respectent désormais la nor
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET&#58; Step-by-Step Guide](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [How to Convert PDF to XML Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [How to Convert PDFs to PDF/X-4 Using Aspose.PDF for .NET&#58; Step-by-Step Guide](/pdf/fr/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [How to Convert PDF to XML Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/fr/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [How to Convert PDF Pages to Images Using Aspose.PDF for .NET (Step-by-Step Guide)](/pdf/fr/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

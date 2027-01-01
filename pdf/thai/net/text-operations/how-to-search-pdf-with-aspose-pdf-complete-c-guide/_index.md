@@ -259,6 +259,6 @@ Aspose.Pdf จะอ่านตามลำดับข้อความเช
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to Extract Text from Specific Regions in PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [How to Extract PDF Metadata Using Aspose.PDF for .NET (C# Tutorial)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [How to Extract Text from Specific Regions in PDFs Using Aspose.PDF for .NET](/pdf/th/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET](/pdf/th/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [How to Extract PDF Metadata Using Aspose.PDF for .NET (C# Tutorial)](/pdf/th/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

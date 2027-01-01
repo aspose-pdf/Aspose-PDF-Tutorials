@@ -200,4 +200,4 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
+- [How to create empty graphics state in a PDF with C#](/pdf/ar/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

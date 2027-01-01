@@ -264,6 +264,6 @@ Experimenteer met verschillende temperatuurwaarden, prompt‑engineering en aang
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF‑pagina‑eigenschappen extraheren met Aspose.PDF .NET: Een stapsgewijze gids](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [Hoe afbeeldingen uit PDF's extraheren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [Hoe hyperlinks uit PDF's extraheren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [Hoe PDF‑pagina‑eigenschappen extraheren met Aspose.PDF .NET: Een stapsgewijze gids](/pdf/nl/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [Hoe afbeeldingen uit PDF's extraheren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [Hoe hyperlinks uit PDF's extraheren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

@@ -250,6 +250,6 @@ Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Hogyan konvertáljunk PDF‑et XML‑re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Hogyan konvertáljunk PDF oldalakat képekké az Aspose.PDF for .NET segítségével (Lépésről‑lépésre útmutató)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [Hogyan konvertáljunk PDF‑et TIFF‑re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [Hogyan konvertáljunk PDF‑et XML‑re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/hu/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Hogyan konvertáljunk PDF oldalakat képekké az Aspose.PDF for .NET segítségével (Lépésről‑lépésre útmutató)](/pdf/hu/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Hogyan konvertáljunk PDF‑et TIFF‑re az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/hu/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

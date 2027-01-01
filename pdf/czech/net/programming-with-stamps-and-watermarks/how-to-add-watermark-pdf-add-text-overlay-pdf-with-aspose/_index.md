@@ -277,6 +277,6 @@ Poté přidejte `customStamp` na požadované stránky stejně jako předtím. T
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přidat a zarovnat textová razítka v PDF pomocí Aspose.PDF for .NET \| Vodoznaky a pozadí](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Jak přidat rotující obrázkový vodoznak do PDF pomocí Aspose.PDF for .NET](/pdf/english/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
-- [Jak přidat textové razítko do PDF pomocí Aspose.PDF .NET: Kompletní průvodce](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Jak přidat a zarovnat textová razítka v PDF pomocí Aspose.PDF for .NET \| Vodoznaky a pozadí](/pdf/cs/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Jak přidat rotující obrázkový vodoznak do PDF pomocí Aspose.PDF for .NET](/pdf/cs/net/watermarks-backgrounds/add-rotating-image-watermark-aspose-pdf/)
+- [Jak přidat textové razítko do PDF pomocí Aspose.PDF .NET: Kompletní průvodce](/pdf/cs/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

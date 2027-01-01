@@ -239,5 +239,5 @@ Redo för nästa utmaning? Prova att kombinera denna teknik med **Aspose.Pdf opa
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Ändra PDF-opacitet med Aspose.PDF – Komplett C#‑guide](/pdf/english/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-- [Hur man ändrar PDF-transparens i C# med Aspose.Pdf](/pdf/english/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
+- [Ändra PDF-opacitet med Aspose.PDF – Komplett C#‑guide](/pdf/sv/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
+- [Hur man ändrar PDF-transparens i C# med Aspose.Pdf](/pdf/sv/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)

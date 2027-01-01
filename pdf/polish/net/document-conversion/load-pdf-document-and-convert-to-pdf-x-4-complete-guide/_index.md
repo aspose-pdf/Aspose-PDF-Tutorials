@@ -215,5 +215,5 @@ Masz więcej pytań dotyczących konwersji PDF lub napotkałeś przypadek brzego
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak konwertować PDF‑y do PDF/X-4 przy użyciu Aspose.PDF for .NET: przewodnik krok po kroku](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Jak konwertować strony PDF na obrazy przy użyciu Aspose.PDF for .NET (przewodnik krok po kroku)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Jak konwertować PDF‑y do PDF/X-4 przy użyciu Aspose.PDF for .NET: przewodnik krok po kroku](/pdf/pl/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Jak konwertować strony PDF na obrazy przy użyciu Aspose.PDF for .NET (przewodnik krok po kroku)](/pdf/pl/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

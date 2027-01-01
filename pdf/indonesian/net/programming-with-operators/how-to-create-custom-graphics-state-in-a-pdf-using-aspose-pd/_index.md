@@ -202,4 +202,4 @@ Silakan sesuaikan kode untuk dokumen multi‑halaman, nilai opacity yang berbeda
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat empty graphics state dalam PDF dengan C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
+- [Cara membuat empty graphics state dalam PDF dengan C#](/pdf/id/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

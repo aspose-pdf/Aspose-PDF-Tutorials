@@ -275,5 +275,5 @@ Dále můžete zkoumat pokročilé funkce, jako je vícejazykové shrnování, v
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [Jak vytvořit označené PDF pomocí Aspose.PDF pro .NET: Pokročilý průvodce](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Jak vytvořit PDF portfolio pomocí Aspose.PDF pro .NET: Komplexní průvodce](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [Jak vytvořit označené PDF pomocí Aspose.PDF pro .NET: Pokročilý průvodce](/pdf/cs/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Jak vytvořit PDF portfolio pomocí Aspose.PDF pro .NET: Komplexní průvodce](/pdf/cs/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

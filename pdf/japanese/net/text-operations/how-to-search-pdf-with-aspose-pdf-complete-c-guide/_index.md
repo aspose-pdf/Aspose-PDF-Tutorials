@@ -258,6 +258,6 @@ Aspose.Pdf は論理的なテキスト順序を読み取り、デフォルトで
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Aspose.PDF for .NET を使用して PDF の特定領域からテキストを抽出する方法](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [Aspose.PDF for .NET を使用して PDF からハイライトされたテキストを抽出する方法](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [Aspose.PDF for .NET (C# チュートリアル) を使用して PDF メタデータを抽出する方法](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET を使用して PDF の特定領域からテキストを抽出する方法](/pdf/ja/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [Aspose.PDF for .NET を使用して PDF からハイライトされたテキストを抽出する方法](/pdf/ja/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [Aspose.PDF for .NET (C# チュートリアル) を使用して PDF メタデータを抽出する方法](/pdf/ja/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

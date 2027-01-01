@@ -204,6 +204,6 @@ Boldog kódolást, és nyugodtan hagyjon megjegyzést, ha valami nem teljesen vi
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Struktúraelem hozzáadása elemhez PDF-ben Java használatával](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
-- [Hogyan adjunk szöveget PDF-ekhez Aspose.PDF for Java használatával: Átfogó útmutató](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
-- [Hogyan adjunk szöveges pecséteket PDF-ekhez Aspose.PDF for Java használatával](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
+- [Struktúraelem hozzáadása elemhez PDF-ben Java használatával](/pdf/hu/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
+- [Hogyan adjunk szöveget PDF-ekhez Aspose.PDF for Java használatával: Átfogó útmutató](/pdf/hu/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
+- [Hogyan adjunk szöveges pecséteket PDF-ekhez Aspose.PDF for Java használatával](/pdf/hu/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)

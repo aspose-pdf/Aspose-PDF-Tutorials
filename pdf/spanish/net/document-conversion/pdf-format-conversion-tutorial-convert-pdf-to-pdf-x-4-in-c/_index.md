@@ -239,5 +239,5 @@ En este **pdf format conversion tutorial** cubrimos todo lo que necesitas saber 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to Convert PDF to XML Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [How to Track PDF Conversion Progress with Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [How to Convert PDF to XML Using Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/es/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [How to Track PDF Conversion Progress with Aspose.PDF for .NET&#58; A Step-by-Step Guide](/pdf/es/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

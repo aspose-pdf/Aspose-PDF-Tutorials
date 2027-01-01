@@ -247,5 +247,5 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装を検討したりする際に役立ちます。
 
-- [C# で OpenAI クライアントを作成し、PDF 要約を生成する方法](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Aspose.Pdf.AI API を使った C# の要約 PDF 作成 – ステップバイステップガイド](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
+- [C# で OpenAI クライアントを作成し、PDF 要約を生成する方法](/pdf/ja/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Aspose.Pdf.AI API を使った C# の要約 PDF 作成 – ステップバイステップガイド](/pdf/ja/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

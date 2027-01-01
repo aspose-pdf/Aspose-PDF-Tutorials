@@ -232,6 +232,6 @@ Odtud můžete:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit čárkované čáry v PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Jak odstranit grafiku z PDF pomocí Aspose.PDF .NET: kompletní průvodce](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Vytvořit a vyplnit obdélníky v PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Jak vytvořit čárkované čáry v PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/cs/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Jak odstranit grafiku z PDF pomocí Aspose.PDF .NET: kompletní průvodce](/pdf/cs/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Vytvořit a vyplnit obdélníky v PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/cs/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

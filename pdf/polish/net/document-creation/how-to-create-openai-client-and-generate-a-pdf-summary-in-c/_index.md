@@ -257,6 +257,6 @@ Jeśli podsumowanie wydaje się niekompletne:
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak utworzyć PDF w C# – Dodaj stronę, rysuj prostokąt i zapisz](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Dowiedz się, jak generować dokumenty PDF przy użyciu Aspose.PDF dla .NET](/pdf/english/net/document-creation/)
-- [Jak tworzyć oznaczone PDF‑y przy użyciu Aspose.PDF dla .NET – zwiększ dostępność](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Jak utworzyć PDF w C# – Dodaj stronę, rysuj prostokąt i zapisz](/pdf/pl/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Dowiedz się, jak generować dokumenty PDF przy użyciu Aspose.PDF dla .NET](/pdf/pl/net/document-creation/)
+- [Jak tworzyć oznaczone PDF‑y przy użyciu Aspose.PDF dla .NET – zwiększ dostępność](/pdf/pl/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

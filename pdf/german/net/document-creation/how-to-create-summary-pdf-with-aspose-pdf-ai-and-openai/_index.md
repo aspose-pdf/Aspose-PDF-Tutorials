@@ -250,5 +250,5 @@ class Program
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man einen OpenAI‑Client erstellt und eine PDF‑Zusammenfassung in C# generiert](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Ein Zusammenfassungs‑PDF mit Aspose.Pdf.AI API in C# erstellen – Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)
+- [Wie man einen OpenAI‑Client erstellt und eine PDF‑Zusammenfassung in C# generiert](/pdf/de/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Ein Zusammenfassungs‑PDF mit Aspose.Pdf.AI API in C# erstellen – Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/advanced-features/create-summary-pdf-with-aspose-pdf-ai-step-by-step-guide/)

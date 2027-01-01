@@ -275,5 +275,5 @@ Selamat coding, dan nikmati mengubah PDF tebal menjadi ringkasan yang singkat da
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/id/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/id/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

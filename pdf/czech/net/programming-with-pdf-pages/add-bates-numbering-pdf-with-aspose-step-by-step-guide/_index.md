@@ -259,6 +259,6 @@ Další kroky, které můžete prozkoumat:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak přidat a přizpůsobit čísla stránek v PDF pomocí Aspose.PDF pro .NET \| Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET \| Krok za krokem průvodce](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Vytvořit PDF dokument pomocí Aspose.PDF – Přidat stránku, tvar a uložit](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Jak přidat a přizpůsobit čísla stránek v PDF pomocí Aspose.PDF pro .NET \| Průvodce manipulací s dokumenty](/pdf/cs/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET \| Krok za krokem průvodce](/pdf/cs/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Vytvořit PDF dokument pomocí Aspose.PDF – Přidat stránku, tvar a uložit](/pdf/cs/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

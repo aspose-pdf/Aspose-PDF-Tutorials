@@ -248,4 +248,4 @@ Silakan bereksperimen dengan berbagai CA, penyimpanan kepercayaan khusus, atau p
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Memverifikasi Tanda Tangan PDF di C# – Panduan Lengkap](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
+- [Cara Memverifikasi Tanda Tangan PDF di C# – Panduan Lengkap](/pdf/id/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)

@@ -268,5 +268,5 @@ Ezek a kiegészítések lehetővé teszik, hogy végponttól végpontig terjedő
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozz létre OpenAI klienst és generálj PDF összefoglalót C#-ban](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Hogyan konvertálj PDF-et összefoglalóvá az Aspose.Pdf.AI-val C#-ban](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Hogyan hozz létre OpenAI klienst és generálj PDF összefoglalót C#-ban](/pdf/hu/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Hogyan konvertálj PDF-et összefoglalóvá az Aspose.Pdf.AI-val C#-ban](/pdf/hu/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

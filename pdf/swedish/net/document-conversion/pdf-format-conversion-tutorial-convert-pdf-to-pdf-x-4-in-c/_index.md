@@ -239,5 +239,5 @@ Lycka till med kodandet, och må dina PDF‑filer alltid vara tryckklara!
 
 De följande tutorialerna behandlar närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta, fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
-- [Hur man konverterar PDF till XML med Aspose.PDF för .NET&#58; En steg-för-steg guide](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Hur man spårar PDF‑konverteringsprogress med Aspose.PDF för .NET&#58; En steg-för-steg guide](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Hur man konverterar PDF till XML med Aspose.PDF för .NET&#58; En steg-för-steg guide](/pdf/sv/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Hur man spårar PDF‑konverteringsprogress med Aspose.PDF för .NET&#58; En steg-för-steg guide](/pdf/sv/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

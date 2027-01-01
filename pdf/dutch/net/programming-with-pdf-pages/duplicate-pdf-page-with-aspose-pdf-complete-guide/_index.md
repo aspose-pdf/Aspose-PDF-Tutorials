@@ -240,6 +240,6 @@ Voel je vrij om de code aan te passen, vragen te stellen in de reacties, of je e
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Insert an Empty Page in PDF using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
-- [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Add Page Breaks in PDF Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Insert an Empty Page in PDF using Aspose.PDF .NET&#58; A Comprehensive Guide](/pdf/nl/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
+- [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/nl/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Add Page Breaks in PDF Using Aspose.PDF for .NET&#58; A Complete Guide](/pdf/nl/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)

@@ -191,6 +191,6 @@ Voel je vrij om te experimenteren met verschillende opacity‑waarden, blend‑m
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een stempel aan een PDF toe te voegen met Aspose.Pdf – Stapsgewijze handleiding](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Hoe afbeeldingen aan PDF’s toe te voegen met Aspose.PDF for .NET: Een stapsgewijze handleiding](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Hoe graphics uit PDF’s te verwijderen met Aspose.PDF .NET: Een volledige gids](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Hoe een stempel aan een PDF toe te voegen met Aspose.Pdf – Stapsgewijze handleiding](/pdf/nl/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Hoe afbeeldingen aan PDF’s toe te voegen met Aspose.PDF for .NET: Een stapsgewijze handleiding](/pdf/nl/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Hoe graphics uit PDF’s te verwijderen met Aspose.PDF .NET: Een volledige gids](/pdf/nl/net/images-graphics/remove-graphics-aspose-pdf-net/)

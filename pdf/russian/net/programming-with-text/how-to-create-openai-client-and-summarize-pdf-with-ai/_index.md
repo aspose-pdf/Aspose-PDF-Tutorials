@@ -233,5 +233,5 @@ catch (Exception ex)
 
 Следующие учебники охватывают близкие темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [How to initialize OpenAI API client in C# with Aspose.Pdf.AI and summarize PDF with AI](/pdf/ru/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [How to convert PDF to summary with Aspose.Pdf.AI in C#](/pdf/ru/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

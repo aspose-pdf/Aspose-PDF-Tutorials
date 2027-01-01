@@ -258,6 +258,6 @@ PDF가 서명 이후 변조된 경우 첫 번째 줄에 `Signature compromised? 
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.PDF .NET을 사용한 PDF 서명 정보 추출 방법: 단계별 가이드](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Aspose.PDF for .NET을 사용한 PDF 서명 필드에서 이미지 추출 방법: 단계별 가이드](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
+- [Aspose.PDF .NET을 사용한 PDF 서명 정보 추출 방법: 단계별 가이드](/pdf/ko/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Aspose.PDF for .NET을 사용한 PDF 서명 필드에서 이미지 추출 방법: 단계별 가이드](/pdf/ko/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digital Signature Aspose Pdf Net 튜토리얼](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

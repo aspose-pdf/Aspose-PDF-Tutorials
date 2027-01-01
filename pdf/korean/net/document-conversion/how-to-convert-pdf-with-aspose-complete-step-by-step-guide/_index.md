@@ -201,6 +201,6 @@ PDF/A‑4 saved to: C:\MyFiles\out_pdfa4.pdf
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 제공해 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
 
-- [Aspose.PDF for Java를 사용해 PDF를 XML로 변환하는 방법: 단계별 가이드](/pdf/english/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-- [Aspose.PDF for Java를 사용해 PDF를 Excel로 변환하는 방법: 단계별 가이드](/pdf/english/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
-- [Aspose.PDF for Java를 사용해 PDF를 EMF로 변환하는 포괄적인 가이드](/pdf/english/java/conversion-export/convert-pdf-to-emf-aspose-java/)
+- [Aspose.PDF for Java를 사용해 PDF를 XML로 변환하는 방법: 단계별 가이드](/pdf/ko/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
+- [Aspose.PDF for Java를 사용해 PDF를 Excel로 변환하는 방법: 단계별 가이드](/pdf/ko/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
+- [Aspose.PDF for Java를 사용해 PDF를 EMF로 변환하는 포괄적인 가이드](/pdf/ko/java/conversion-export/convert-pdf-to-emf-aspose-java/)

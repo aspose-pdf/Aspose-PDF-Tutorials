@@ -143,6 +143,6 @@ Door de drie stappen samen te voegen krijg je een zelfstandige applicatie die je
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe ICC in Aspose PDF-conversie in te stellen – Complete gids](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
-- [Hoe PDF's te converteren naar PDF/A met Aspose.PDF voor Java : Een stapsgewijze gids](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Hoe de voortgang van PDF-conversie te volgen met Aspose.PDF voor .NET : Een stapsgewijze gids](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Hoe ICC in Aspose PDF-conversie in te stellen – Complete gids](/pdf/nl/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
+- [Hoe PDF's te converteren naar PDF/A met Aspose.PDF voor Java : Een stapsgewijze gids](/pdf/nl/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
+- [Hoe de voortgang van PDF-conversie te volgen met Aspose.PDF voor .NET : Een stapsgewijze gids](/pdf/nl/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

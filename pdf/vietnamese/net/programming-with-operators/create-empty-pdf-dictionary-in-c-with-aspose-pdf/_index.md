@@ -259,6 +259,6 @@ class Program
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ mã hoàn chỉnh cùng giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Đường Gạch Đứt trong PDF bằng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Cách Xóa Đồ Họa khỏi PDF bằng Aspose.PDF .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Cách Tạo PDF Đa Lớp bằng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Cách Tạo Đường Gạch Đứt trong PDF bằng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/vi/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Cách Xóa Đồ Họa khỏi PDF bằng Aspose.PDF .NET: Hướng Dẫn Toàn Diện](/pdf/vi/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Cách Tạo PDF Đa Lớp bằng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/vi/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)

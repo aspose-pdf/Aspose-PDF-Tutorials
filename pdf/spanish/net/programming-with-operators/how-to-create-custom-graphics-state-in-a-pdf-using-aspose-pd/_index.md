@@ -202,4 +202,4 @@ Siéntete libre de adaptar el código para documentos de varias páginas, difere
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
+- [How to create empty graphics state in a PDF with C#](/pdf/es/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

@@ -189,6 +189,6 @@ Następnie możesz zbadać:
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak dodać pieczątkę do PDF przy użyciu Aspose.Pdf – przewodnik krok po kroku](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Jak dodać obrazy do PDF przy użyciu Aspose.PDF for .NET&#58; przewodnik krok po kroku](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Jak usunąć grafikę z PDF przy użyciu Aspose.PDF .NET&#58; kompletny przewodnik](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Jak dodać pieczątkę do PDF przy użyciu Aspose.Pdf – przewodnik krok po kroku](/pdf/pl/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Jak dodać obrazy do PDF przy użyciu Aspose.PDF for .NET&#58; przewodnik krok po kroku](/pdf/pl/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Jak usunąć grafikę z PDF przy użyciu Aspose.PDF .NET&#58; kompletny przewodnik](/pdf/pl/net/images-graphics/remove-graphics-aspose-pdf-net/)

@@ -248,6 +248,6 @@ using (var pdfDocument = new Document(inputPath))
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ.
 
-- [วิธีเพิ่มสแตมป์ข้อความใน PDF ด้วย Aspose.PDF .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [วิธีเพิ่มสแตมป์หน้าใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [วิธีเพิ่มวัตถุเส้นใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [วิธีเพิ่มสแตมป์ข้อความใน PDF ด้วย Aspose.PDF .NET: คู่มือฉบับสมบูรณ์](/pdf/th/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [วิธีเพิ่มสแตมป์หน้าใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/th/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [วิธีเพิ่มวัตถุเส้นใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/th/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

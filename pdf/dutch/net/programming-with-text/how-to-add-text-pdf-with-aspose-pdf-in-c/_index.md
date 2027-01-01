@@ -199,6 +199,6 @@ Klaar om meer te ontdekken? Probeer afbeeldingen toe te voegen, vormen te tekene
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een tekststempel toevoegen aan PDF met Aspose.PDF .NET: Uitgebreide gids](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Hoe tekst roteren in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Tekst toevoegen, bewerken en extraheren met Aspose.PDF voor .NET](/pdf/english/net/programming-with-text/)
+- [Hoe een tekststempel toevoegen aan PDF met Aspose.PDF .NET: Uitgebreide gids](/pdf/nl/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Hoe tekst roteren in PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Tekst toevoegen, bewerken en extraheren met Aspose.PDF voor .NET](/pdf/nl/net/programming-with-text/)

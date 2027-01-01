@@ -248,4 +248,4 @@ Känn dig fri att experimentera med olika CA:n, anpassade betrodda lagringar ell
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [How to Verify PDF Signature in C# – Complete Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
+- [How to Verify PDF Signature in C# – Complete Guide](/pdf/sv/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)

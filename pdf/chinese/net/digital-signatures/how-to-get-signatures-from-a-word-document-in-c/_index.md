@@ -232,5 +232,5 @@ class SignatureReader
 
 以下教程与本指南所示技术密切相关，帮助您进一步掌握 API 的其他功能并探索替代实现方式：
 
-- [打开已签名 PDF – 如何读取其数字签名](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
-- [如何在 C# 中提取 PDF 的签名 – 步骤指南](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
+- [打开已签名 PDF – 如何读取其数字签名](/pdf/zh/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
+- [如何在 C# 中提取 PDF 的签名 – 步骤指南](/pdf/zh/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)

@@ -244,5 +244,5 @@ N’hésitez pas à expérimenter avec les seuils, les couleurs et les résoluti
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment mettre en évidence du texte dans les PDF avec Aspose.PDF .NET : Guide complet](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
-- [Chiffrer et déchiffrer des PDF avec Aspose.PDF pour .NET : sécurisez vos documents facilement](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
+- [Comment mettre en évidence du texte dans les PDF avec Aspose.PDF .NET : Guide complet](/pdf/fr/net/text-operations/highlight-text-aspose-pdf-net/)
+- [Chiffrer et déchiffrer des PDF avec Aspose.PDF pour .NET : sécurisez vos documents facilement](/pdf/fr/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)

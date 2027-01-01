@@ -217,6 +217,6 @@ Dále prozkoumejte související témata, jako je **přidávání obrázků do P
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření PDF dokumentu s Aspose.PDF – Přidání stránky, tvaru a uložení](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET | Průvodce krok za krokem](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Jak přidat textový razítko do PDF pomocí Aspose.PDF .NET&#58; Komplexní průvodce](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Vytvoření PDF dokumentu s Aspose.PDF – Přidání stránky, tvaru a uložení](/pdf/cs/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET | Průvodce krok za krokem](/pdf/cs/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Jak přidat textový razítko do PDF pomocí Aspose.PDF .NET&#58; Komplexní průvodce](/pdf/cs/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

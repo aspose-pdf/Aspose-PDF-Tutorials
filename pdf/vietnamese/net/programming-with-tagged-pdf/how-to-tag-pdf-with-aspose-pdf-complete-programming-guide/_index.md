@@ -262,6 +262,6 @@ Bạn có cách tiếp cận nào khác? Hãy chia sẻ trong phần bình luậ
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
-- [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
-- [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
+- [How to Tag PDF with Aspose.PDF for Java - Accessible PDFs](/pdf/vi/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
+- [How to Tag PDF in Java using Aspose.PDF: A Complete Guide for Accessibility and Structuring](/pdf/vi/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
+- [How to Create Accessible PDFs with Images Using Aspose.PDF for Java](/pdf/vi/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)

@@ -240,5 +240,5 @@ Miłego kodowania i niech Twoje PDF‑y zawsze będą gotowe do druku!
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak przekonwertować PDF do XML przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Jak śledzić postęp konwersji PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Jak przekonwertować PDF do XML przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/pl/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Jak śledzić postęp konwersji PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/pl/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

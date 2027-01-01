@@ -266,6 +266,6 @@ Có thêm câu hỏi nào về Aspose.Pdf hoặc việc in PDF không?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Thêm Ấn Ảnh vào PDF bằng Aspose.PDF for .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Cách Thêm Header Ảnh vào PDF bằng Aspose.PDF for .NET: Hướng Dẫn Từng Bước](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Cách Thêm Footer Ảnh vào PDF bằng Aspose.PDF .NET trong C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [Cách Thêm Ấn Ảnh vào PDF bằng Aspose.PDF for .NET: Hướng Dẫn Toàn Diện](/pdf/vi/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Cách Thêm Header Ảnh vào PDF bằng Aspose.PDF for .NET: Hướng Dẫn Từng Bước](/pdf/vi/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Cách Thêm Footer Ảnh vào PDF bằng Aspose.PDF .NET trong C#](/pdf/vi/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

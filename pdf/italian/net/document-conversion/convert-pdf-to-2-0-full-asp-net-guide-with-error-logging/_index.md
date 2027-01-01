@@ -249,6 +249,6 @@ Buon coding, e sentiti libero di lasciare un commento se incontri difficoltà!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come convertire PDF in XML usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Come convertire le pagine PDF in immagini usando Aspose.PDF per .NET (Guida passo‑passo)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [Come convertire PDF in TIFF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [Come convertire PDF in XML usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/it/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Come convertire le pagine PDF in immagini usando Aspose.PDF per .NET (Guida passo‑passo)](/pdf/it/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Come convertire PDF in TIFF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/it/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

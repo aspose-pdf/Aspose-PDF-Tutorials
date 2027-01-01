@@ -205,6 +205,6 @@ Di seguito trovi il programma completo, pronto per il copia‑incolla. Compila c
 
 ## Tutorial correlati
 
-- [Creare moduli PDF interattivi con Aspose.PDF Java: Guida completa](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
+- [Creare moduli PDF interattivi con Aspose.PDF Java: Guida completa](/pdf/it/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Creare timbri PDF personalizzati con Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Creare tabelle personalizzate nei PDF con Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)

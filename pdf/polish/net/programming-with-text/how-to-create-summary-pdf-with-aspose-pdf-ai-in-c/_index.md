@@ -276,5 +276,5 @@ Miłego kodowania i ciesz się przekształcaniem dużych PDF‑ów w zwięzłe, 
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak tworzyć oznaczone PDF‑y przy użyciu Aspose.PDF dla .NET: zaawansowany przewodnik](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Jak tworzyć portfolio PDF przy użyciu Aspose.PDF dla .NET: kompleksowy przewodnik](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [Jak tworzyć oznaczone PDF‑y przy użyciu Aspose.PDF dla .NET: zaawansowany przewodnik](/pdf/pl/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Jak tworzyć portfolio PDF przy użyciu Aspose.PDF dla .NET: kompleksowy przewodnik](/pdf/pl/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

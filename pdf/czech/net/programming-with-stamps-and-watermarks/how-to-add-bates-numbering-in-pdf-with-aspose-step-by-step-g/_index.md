@@ -257,6 +257,6 @@ Pokud vám tento návod přišel užitečný, sdílejte ho, zanechte komentář 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok za krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak přidat razítka stránek do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Jak přidat číslování stránek do PDF pomocí Aspose.PDF pro .NET | Vodoznaky a pozadí](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Jak přidat a přizpůsobit číslování stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Jak přidat razítka stránek do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/cs/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Jak přidat číslování stránek do PDF pomocí Aspose.PDF pro .NET | Vodoznaky a pozadí](/pdf/cs/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Jak přidat a přizpůsobit číslování stránek v PDF pomocí Aspose.PDF pro .NET | Průvodce manipulací s dokumenty](/pdf/cs/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

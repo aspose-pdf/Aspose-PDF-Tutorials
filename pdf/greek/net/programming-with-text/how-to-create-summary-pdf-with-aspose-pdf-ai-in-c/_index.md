@@ -276,5 +276,5 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε Tagged PDFs με Aspose.PDF για .NET: Ένας προχωρημένος οδηγός](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Πώς να δημιουργήσετε ένα PDF Portfolio χρησιμοποιώντας Aspose.PDF για .NET: Ένας ολοκληρωμένος οδηγός](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [Πώς να δημιουργήσετε Tagged PDFs με Aspose.PDF για .NET: Ένας προχωρημένος οδηγός](/pdf/el/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Πώς να δημιουργήσετε ένα PDF Portfolio χρησιμοποιώντας Aspose.PDF για .NET: Ένας ολοκληρωμένος οδηγός](/pdf/el/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

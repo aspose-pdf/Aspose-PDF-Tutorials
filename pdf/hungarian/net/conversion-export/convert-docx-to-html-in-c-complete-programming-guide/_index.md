@@ -233,6 +233,6 @@ You
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Convert HTML to PDF in C# using Aspose.PDF&#58; A Complete Guide](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-- [Convert PDF to HTML Using Aspose.PDF for .NET&#58; Stream Output Guide](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Convert HTML to PDF in C# using Aspose.PDF&#58; A Complete Guide](/pdf/hu/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Convert PDF to HTML Using Aspose.PDF for .NET&#58; Stream Output Guide](/pdf/hu/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/hu/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)

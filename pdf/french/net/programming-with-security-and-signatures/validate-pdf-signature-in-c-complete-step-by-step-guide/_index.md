@@ -224,5 +224,5 @@ N’hésitez pas à ajuster le point de terminaison OCSP, brancher votre propre 
 
 ## Tutoriels associés
 
-- [vérifier la signature PDF en C# – Guide complet pour valider la signature numérique PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [vérifier la signature PDF en C# – Guide complet pour valider la signature numérique PDF](/pdf/fr/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Vérifier la signature numérique](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

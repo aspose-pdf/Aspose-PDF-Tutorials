@@ -277,6 +277,6 @@ PDF/X‑1A ไม่อนุญาตความโปร่งใส แฟ�
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีแปลงขนาดหน้า PDF เป็น A4 ด้วย Aspose.PDF .NET | คู่มือการจัดการเอกสาร](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [วิธีแปลง PDF เป็น XPS ด้วย Aspose.PDF for .NET: คู่มือสำหรับนักพัฒนา](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [วิธีแปลงหน้าของ PDF เป็นภาพด้วย Aspose.PDF for .NET (คู่มือขั้นตอน) ](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [วิธีแปลงขนาดหน้า PDF เป็น A4 ด้วย Aspose.PDF .NET | คู่มือการจัดการเอกสาร](/pdf/th/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [วิธีแปลง PDF เป็น XPS ด้วย Aspose.PDF for .NET: คู่มือสำหรับนักพัฒนา](/pdf/th/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [วิธีแปลงหน้าของ PDF เป็นภาพด้วย Aspose.PDF for .NET (คู่มือขั้นตอน) ](/pdf/th/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

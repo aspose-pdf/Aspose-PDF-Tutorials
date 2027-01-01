@@ -224,5 +224,5 @@ Od tego momentu możesz rozważyć:
 
 ## Powiązane samouczki
 
-- [weryfikacja podpisu PDF w C# – Kompletny przewodnik po walidacji cyfrowego podpisu PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [weryfikacja podpisu PDF w C# – Kompletny przewodnik po walidacji cyfrowego podpisu PDF](/pdf/pl/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Weryfikacja cyfrowego podpisu](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

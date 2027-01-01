@@ -192,6 +192,6 @@ Ahora sabes cómo **crear un documento PDF/X‑1** de forma programática con As
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir PDFs a PDF/X-4 usando Aspose.PDF para .NET&#58; Guía paso a paso](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Cómo convertir PDF a XML usando Aspose.PDF para .NET&#58; Guía paso a paso](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Cómo convertir páginas PDF a imágenes usando Aspose.PDF para .NET (Guía paso a paso)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Cómo convertir PDFs a PDF/X-4 usando Aspose.PDF para .NET&#58; Guía paso a paso](/pdf/es/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Cómo convertir PDF a XML usando Aspose.PDF para .NET&#58; Guía paso a paso](/pdf/es/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Cómo convertir páginas PDF a imágenes usando Aspose.PDF para .NET (Guía paso a paso)](/pdf/es/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

@@ -202,4 +202,4 @@ Wiesz już, jak **utworzyć niestandardowy stan graficzny** w PDF przy użyciu A
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [How to create empty graphics state in a PDF with C#](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
+- [How to create empty graphics state in a PDF with C#](/pdf/pl/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

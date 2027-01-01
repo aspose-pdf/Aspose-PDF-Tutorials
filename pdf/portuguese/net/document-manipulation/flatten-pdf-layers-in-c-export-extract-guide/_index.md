@@ -237,6 +237,6 @@ Se você encontrar algum
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Adicionar Camadas a Arquivo PDF](/pdf/english/net/programming-with-document/addlayers/)
-- [Adicionar Camadas de Linhas Coloridas a PDFs Usando Aspose.PDF para .NET: Um Guia Abrangente](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [Como criar camadas PDF com Aspose.PDF para Java – Guia Passo a Passo](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Adicionar Camadas a Arquivo PDF](/pdf/pt/net/programming-with-document/addlayers/)
+- [Adicionar Camadas de Linhas Coloridas a PDFs Usando Aspose.PDF para .NET: Um Guia Abrangente](/pdf/pt/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [Como criar camadas PDF com Aspose.PDF para Java – Guia Passo a Passo](/pdf/pt/java/advanced-features/create-pdf-layers-aspose-java/)

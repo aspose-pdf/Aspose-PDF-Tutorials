@@ -249,5 +249,5 @@ This document outlines the quarterly performance metrics, highlighting a 12% inc
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как преобразовать PDF в резюме с помощью Aspose.Pdf.AI на C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [Как создать брошюру PDF с использованием Aspose.PDF .NET: Полное руководство](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
+- [Как преобразовать PDF в резюме с помощью Aspose.Pdf.AI на C#](/pdf/ru/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Как создать брошюру PDF с использованием Aspose.PDF .NET: Полное руководство](/pdf/ru/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)

@@ -236,6 +236,6 @@ Hãy thoải mái thử nghiệm, điều chỉnh kích thước hình chữ nh�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Xóa Chú Thích PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Toàn Diện](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [Cách Xóa Siêu Dữ Liệu Cụ Thể khỏi PDF Sử Dụng Aspose.PDF cho Java&#58; Hướng Dẫn Toàn Diện](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [Cách Xóa Tất Cả Tệp Đính Kèm khỏi PDF Sử Dụng Aspose.PDF .NET&#58; Hướng Dẫn Toàn Diện](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Cách Xóa Chú Thích PDF Sử Dụng Aspose.PDF cho .NET&#58; Hướng Dẫn Toàn Diện](/pdf/vi/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [Cách Xóa Siêu Dữ Liệu Cụ Thể khỏi PDF Sử Dụng Aspose.PDF cho Java&#58; Hướng Dẫn Toàn Diện](/pdf/vi/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [Cách Xóa Tất Cả Tệp Đính Kèm khỏi PDF Sử Dụng Aspose.PDF .NET&#58; Hướng Dẫn Toàn Diện](/pdf/vi/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

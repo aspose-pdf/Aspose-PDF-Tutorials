@@ -273,5 +273,5 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/ko/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/ko/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

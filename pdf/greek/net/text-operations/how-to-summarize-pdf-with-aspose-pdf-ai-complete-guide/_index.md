@@ -260,6 +260,6 @@ var options = OpenAISummaryCopilotOptions.Create()
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να εξάγετε ιδιότητες σελίδας PDF χρησιμοποιώντας Aspose.PDF .NET: Οδηγός βήμα προς βήμα](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [Πώς να εξάγετε εικόνες από PDFs χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα προς βήμα](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [Πώς να εξάγετε υπερσυνδέσμους από PDFs χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα προς βήμα](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [Πώς να εξάγετε ιδιότητες σελίδας PDF χρησιμοποιώντας Aspose.PDF .NET: Οδηγός βήμα προς βήμα](/pdf/el/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [Πώς να εξάγετε εικόνες από PDFs χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα προς βήμα](/pdf/el/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [Πώς να εξάγετε υπερσυνδέσμους από PDFs χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα προς βήμα](/pdf/el/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

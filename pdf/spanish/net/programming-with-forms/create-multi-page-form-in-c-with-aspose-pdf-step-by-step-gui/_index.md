@@ -222,4 +222,4 @@ Todos estos se basan en los mismos conceptos que cubrimos al **crear formulario 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo añadir y extraer campos de formulario PDF usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Cómo añadir y extraer campos de formulario PDF usando Aspose.PDF para .NET: Guía completa](/pdf/es/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)

@@ -256,6 +256,6 @@ Wat is de volgende stap in je leertraject? Probeer ondersteuning voor meerdere h
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF Handtekeninginformatie te Extraheren met Aspose.PDF .NET: Een Stapsgewijze Gids](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Hoe Afbeeldingen uit PDF Handtekeningvelden te Extraheren met Aspose.PDF voor .NET: Een Stapsgewijze Gids](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
+- [Hoe PDF Handtekeninginformatie te Extraheren met Aspose.PDF .NET: Een Stapsgewijze Gids](/pdf/nl/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Hoe Afbeeldingen uit PDF Handtekeningvelden te Extraheren met Aspose.PDF voor .NET: Een Stapsgewijze Gids](/pdf/nl/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Digitale Handtekening Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

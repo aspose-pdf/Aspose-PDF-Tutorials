@@ -143,6 +143,6 @@ Menggabungkan ketiga langkah menghasilkan program mandiri yang dapat Anda salin�
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara mengatur ICC dalam konversi PDF Aspose – Panduan Lengkap](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
-- [Cara Mengonversi PDF ke PDF/A Menggunakan Aspose.PDF untuk Java : Panduan Langkah‑ demi‑Langkah](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Cara Melacak Kemajuan Konversi PDF dengan Aspose.PDF untuk .NET : Panduan Langkah‑ demi‑Langkah](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Cara mengatur ICC dalam konversi PDF Aspose – Panduan Lengkap](/pdf/id/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
+- [Cara Mengonversi PDF ke PDF/A Menggunakan Aspose.PDF untuk Java : Panduan Langkah‑ demi‑Langkah](/pdf/id/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
+- [Cara Melacak Kemajuan Konversi PDF dengan Aspose.PDF untuk .NET : Panduan Langkah‑ demi‑Langkah](/pdf/id/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

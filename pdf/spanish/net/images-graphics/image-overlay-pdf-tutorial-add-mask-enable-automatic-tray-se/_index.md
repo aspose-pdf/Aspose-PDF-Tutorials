@@ -270,6 +270,6 @@ Ahora tienes una solución sólida de **image overlay pdf** de extremo a extremo
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo agregar una marca de imagen a un PDF usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Cómo agregar un encabezado de imagen a PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Cómo agregar pies de página con imágenes a PDFs usando Aspose.PDF .NET en C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [Cómo agregar una marca de imagen a un PDF usando Aspose.PDF para .NET: Guía completa](/pdf/es/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Cómo agregar un encabezado de imagen a PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Cómo agregar pies de página con imágenes a PDFs usando Aspose.PDF .NET en C#](/pdf/es/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

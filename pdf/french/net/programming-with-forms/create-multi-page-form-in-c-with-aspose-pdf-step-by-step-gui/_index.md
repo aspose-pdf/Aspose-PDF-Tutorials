@@ -222,4 +222,4 @@ Vous avez une variante à partager ? Laissez un commentaire ci‑dessous, et b
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment ajouter et extraire des champs de formulaire PDF en utilisant Aspose.PDF pour .NET : Guide complet](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Comment ajouter et extraire des champs de formulaire PDF en utilisant Aspose.PDF pour .NET : Guide complet](/pdf/fr/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)

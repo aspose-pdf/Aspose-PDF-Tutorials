@@ -255,6 +255,6 @@ Program tamamlandıktan sonra, herhangi bir PDF görüntüleyicide `Summary_out.
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [C#'ta PDF Oluşturma – Sayfa Ekle, Dikdörtgen Çiz ve Kaydet](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Aspose.PDF for .NET ile PDF Belgeleri Oluşturmayı Öğrenin](/pdf/english/net/document-creation/)
-- [Aspose.PDF for .NET ile Etiketli PDF'ler Oluşturma – Erişilebilirliği Artırma](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [C#'ta PDF Oluşturma – Sayfa Ekle, Dikdörtgen Çiz ve Kaydet](/pdf/tr/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Aspose.PDF for .NET ile PDF Belgeleri Oluşturmayı Öğrenin](/pdf/tr/net/document-creation/)
+- [Aspose.PDF for .NET ile Etiketli PDF'ler Oluşturma – Erişilebilirliği Artırma](/pdf/tr/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

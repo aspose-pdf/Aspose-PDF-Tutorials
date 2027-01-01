@@ -234,5 +234,5 @@ Sonraki adım olarak şunları keşfedebilirsiniz:
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Açık İmzalı PDF – Dijital İmzalarını Nasıl Okursunuz](/pdf/english/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
-- [PDF'den İmzaları C#'ta Nasıl Çıkarırsınız – Adım‑Adım Kılavuz](/pdf/english/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)
+- [Açık İmzalı PDF – Dijital İmzalarını Nasıl Okursunuz](/pdf/tr/net/programming-with-security-and-signatures/open-signed-pdf-how-to-read-its-digital-signatures/)
+- [PDF'den İmzaları C#'ta Nasıl Çıkarırsınız – Adım‑Adım Kılavuz](/pdf/tr/net/digital-signatures/how-to-extract-signatures-from-a-pdf-in-c-step-by-step-guide/)

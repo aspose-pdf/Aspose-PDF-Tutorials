@@ -228,6 +228,6 @@ Nyugodtan kísérletezz, módosítsd a téglalap méreteit, vagy kombináld ezt 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan távolítsuk el a PDF annotációkat az Aspose.PDF for .NET: Teljes útmutató](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [Hogyan távolítsuk el a specifikus metaadatokat PDF‑ekből az Aspose.PDF for Java: Átfogó útmutató](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [Hogyan távolítsuk el az összes mellékletet egy PDF‑ből az Aspose.PDF .NET‑tel: Átfogó útmutató](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Hogyan távolítsuk el a PDF annotációkat az Aspose.PDF for .NET: Teljes útmutató](/pdf/hu/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [Hogyan távolítsuk el a specifikus metaadatokat PDF‑ekből az Aspose.PDF for Java: Átfogó útmutató](/pdf/hu/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [Hogyan távolítsuk el az összes mellékletet egy PDF‑ből az Aspose.PDF .NET‑tel: Átfogó útmutató](/pdf/hu/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

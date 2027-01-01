@@ -282,6 +282,6 @@ Có thêm câu hỏi về **pdf to html c#** hoặc gặp PDF khó xử lý? Hã
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên có ví dụ mã đầy đủ, kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển đổi PDF sang HTML bằng Aspose.PDF cho .NET: Hướng dẫn xuất luồng](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Chuyển đổi PDF sang HTML với Aspose.PDF cho .NET: Bảo tồn phông chữ ở định dạng TTF và WOFF](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
-- [Chuyển đổi HTML sang PDF trong C# bằng Aspose.PDF: Hướng dẫn đầy đủ](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Chuyển đổi PDF sang HTML bằng Aspose.PDF cho .NET: Hướng dẫn xuất luồng](/pdf/vi/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Chuyển đổi PDF sang HTML với Aspose.PDF cho .NET: Bảo tồn phông chữ ở định dạng TTF và WOFF](/pdf/vi/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
+- [Chuyển đổi HTML sang PDF trong C# bằng Aspose.PDF: Hướng dẫn đầy đủ](/pdf/vi/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)

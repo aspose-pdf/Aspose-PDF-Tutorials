@@ -255,6 +255,6 @@ Nếu bản tóm tắt xuất hiện không đầy đủ:
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách tạo PDF trong C# – Thêm trang, Vẽ hình chữ nhật & Lưu](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Học cách tạo tài liệu PDF với Aspose.PDF cho .NET](/pdf/english/net/document-creation/)
-- [Cách tạo PDF có thẻ với Aspose.PDF cho .NET – Nâng cao khả năng truy cập](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Cách tạo PDF trong C# – Thêm trang, Vẽ hình chữ nhật & Lưu](/pdf/vi/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Học cách tạo tài liệu PDF với Aspose.PDF cho .NET](/pdf/vi/net/document-creation/)
+- [Cách tạo PDF có thẻ với Aspose.PDF cho .NET – Nâng cao khả năng truy cập](/pdf/vi/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

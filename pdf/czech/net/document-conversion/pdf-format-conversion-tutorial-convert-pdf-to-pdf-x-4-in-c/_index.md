@@ -238,5 +238,5 @@ Co dál? Zkuste vyměnit `PdfFormat.PDF_X_4` za jiné standardy jako PDF/A‑2B,
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak převést PDF na XML pomocí Aspose.PDF pro .NET: průvodce krok za krokem](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Jak sledovat průběh převodu PDF pomocí Aspose.PDF pro .NET: průvodce krok za krokem](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Jak převést PDF na XML pomocí Aspose.PDF pro .NET: průvodce krok za krokem](/pdf/cs/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Jak sledovat průběh převodu PDF pomocí Aspose.PDF pro .NET: průvodce krok za krokem](/pdf/cs/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

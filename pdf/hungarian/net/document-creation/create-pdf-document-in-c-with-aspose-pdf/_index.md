@@ -219,6 +219,6 @@ Boldog kódolást!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek az ebben az útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF dokumentum létrehozása Aspose.PDF – oldal hozzáadása, alakzat és mentés](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Üres oldal hozzáadása a PDF végéhez az Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Szövegbélyeg hozzáadása PDF-hez az Aspose.PDF .NET&#58; Átfogó útmutató](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [PDF dokumentum létrehozása Aspose.PDF – oldal hozzáadása, alakzat és mentés](/pdf/hu/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Üres oldal hozzáadása a PDF végéhez az Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/hu/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Szövegbélyeg hozzáadása PDF-hez az Aspose.PDF .NET&#58; Átfogó útmutató](/pdf/hu/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

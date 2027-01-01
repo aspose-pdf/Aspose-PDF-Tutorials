@@ -238,6 +238,6 @@ Haben Sie eine eigene Idee, die Sie ausprobieren? Teilen Sie sie in den Kommenta
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Wie man getaggte PDFs mit Aspose.PDF für .NET erstellt : Barrierefreiheit verbessern](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-- [Erstellen und Verwalten getaggter PDFs mit Aspose.PDF für .NET : Barrierefreiheit und SEO verbessern](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Getaggte PDFs für Barrierefreiheit erstellen & validieren mit Aspose.PDF für .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
+- [Wie man getaggte PDFs mit Aspose.PDF für .NET erstellt : Barrierefreiheit verbessern](/pdf/de/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Erstellen und Verwalten getaggter PDFs mit Aspose.PDF für .NET : Barrierefreiheit und SEO verbessern](/pdf/de/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Getaggte PDFs für Barrierefreiheit erstellen & validieren mit Aspose.PDF für .NET](/pdf/de/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)

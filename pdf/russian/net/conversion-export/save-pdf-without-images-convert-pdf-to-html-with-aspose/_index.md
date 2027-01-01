@@ -238,6 +238,6 @@ class PdfToHtmlWithoutImages
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Конвертация PDF в HTML с помощью Aspose.PDF .NET: Сохранить изображения как внешние PNG](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Конвертировать PDF в HTML в .NET с пользовательскими путями к изображениям с помощью Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-- [Полное руководство: Конвертировать PDF в HTML с помощью Aspose.PDF .NET с пользовательскими стратегиями](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
+- [Конвертация PDF в HTML с помощью Aspose.PDF .NET: Сохранить изображения как внешние PNG](/pdf/ru/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
+- [Конвертировать PDF в HTML в .NET с пользовательскими путями к изображениям с помощью Aspose.PDF](/pdf/ru/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Полное руководство: Конвертировать PDF в HTML с помощью Aspose.PDF .NET с пользовательскими стратегиями](/pdf/ru/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)

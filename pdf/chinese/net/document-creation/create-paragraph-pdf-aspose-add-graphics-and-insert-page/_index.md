@@ -169,6 +169,6 @@ Aspose 的页面索引从零开始，因此第二页的索引为 `1`。在插入
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助您在项目中进一步扩展 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/zh/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/zh/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/zh/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

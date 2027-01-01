@@ -263,6 +263,6 @@ Vragen of een lastig scenario? Laat een reactie achter, en happy coding!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF’s digitaal ondertekenen met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [Hoe PDF’s digitaal ondertekenen met tijdstempels met Aspose.PDF .NET | Beveiliging‑ & permissiegids](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [PDF digitaal ondertekenen met aangepaste weergave met Aspose.PDF voor .NET: Een stapsgewijze handleiding](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [Hoe PDF’s digitaal ondertekenen met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/nl/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [Hoe PDF’s digitaal ondertekenen met tijdstempels met Aspose.PDF .NET | Beveiliging‑ & permissiegids](/pdf/nl/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [PDF digitaal ondertekenen met aangepaste weergave met Aspose.PDF voor .NET: Een stapsgewijze handleiding](/pdf/nl/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

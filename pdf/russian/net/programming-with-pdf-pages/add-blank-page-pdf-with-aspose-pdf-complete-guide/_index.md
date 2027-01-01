@@ -178,6 +178,6 @@ pdf.Pages.Add(blank);
 
 Следующие руководства охватывают близкие темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Add Page Breaks in PDF Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-- [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [How to Add an Empty Page at the End of a PDF Using Aspose.PDF for .NET | Step-by-Step Guide](/pdf/ru/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Add Page Breaks in PDF Using Aspose.PDF for .NET: A Complete Guide](/pdf/ru/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/ru/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

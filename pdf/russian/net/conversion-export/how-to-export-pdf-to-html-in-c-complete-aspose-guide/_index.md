@@ -282,6 +282,6 @@ A: Да — Aspose также предлагает `SvgSaveOptions`. Рабоч�
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Конвертация PDF в HTML с использованием Aspose.PDF для .NET: Руководство по выводу в поток](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Конвертация PDF в HTML с Aspose.PDF для .NET: Сохранение шрифтов в форматах TTF и WOFF](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
-- [Конвертация HTML в PDF на C# с использованием Aspose.PDF: Полное руководство](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Конвертация PDF в HTML с использованием Aspose.PDF для .NET: Руководство по выводу в поток](/pdf/ru/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Конвертация PDF в HTML с Aspose.PDF для .NET: Сохранение шрифтов в форматах TTF и WOFF](/pdf/ru/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
+- [Конвертация HTML в PDF на C# с использованием Aspose.PDF: Полное руководство](/pdf/ru/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)

@@ -239,6 +239,6 @@ Aspose.PDF を使って **PDF に矩形を追加** し、**PDF に図形を描�
 
 ## 関連チュートリアル
 
-- [Aspose.PDF for .NET を使用して PDF に直線オブジェクトを追加する方法：ステップバイステップガイド](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-- [Aspose.PDF for .NET を使用して PDF にページスタンプを追加する方法：完全ガイド](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Aspose.PDF for .NET を使用して PDF にテキストスタンプフッターを追加する方法：ステップバイステップガイド](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [Aspose.PDF for .NET を使用して PDF に直線オブジェクトを追加する方法：ステップバイステップガイド](/pdf/ja/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Aspose.PDF for .NET を使用して PDF にページスタンプを追加する方法：完全ガイド](/pdf/ja/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Aspose.PDF for .NET を使用して PDF にテキストスタンプフッターを追加する方法：ステップバイステップガイド](/pdf/ja/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

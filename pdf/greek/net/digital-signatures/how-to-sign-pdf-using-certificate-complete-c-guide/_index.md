@@ -247,6 +247,6 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
 
-- [Πώς να Υπογράψετε Ψηφιακά PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [Πώς να Υπογράψετε Ψηφιακά PDFs με Χρονικές Σφραγίδες χρησιμοποιώντας Aspose.PDF .NET | Οδηγός Ασφαλείας & Δικαιωμάτων](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [Ψηφιακή Υπογραφή PDF με Προσαρμοσμένη Εμφάνιση Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [Πώς να Υπογράψετε Ψηφιακά PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/el/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [Πώς να Υπογράψετε Ψηφιακά PDFs με Χρονικές Σφραγίδες χρησιμοποιώντας Aspose.PDF .NET | Οδηγός Ασφαλείας & Δικαιωμάτων](/pdf/el/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [Ψηφιακή Υπογραφή PDF με Προσαρμοσμένη Εμφάνιση Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

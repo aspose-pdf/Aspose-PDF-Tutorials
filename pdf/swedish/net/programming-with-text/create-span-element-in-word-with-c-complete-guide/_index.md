@@ -204,6 +204,6 @@ Lycka till med kodandet, och tveka inte att lämna en kommentar om något inte �
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till strukturelement i element i PDF med Java](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
-- [Hur man lägger till text i PDF‑filer med Aspose.PDF för Java: En omfattande guide](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
-- [Hur man lägger till textstämplar i PDF‑filer med Aspose.PDF för Java](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
+- [Lägg till strukturelement i element i PDF med Java](/pdf/sv/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
+- [Hur man lägger till text i PDF‑filer med Aspose.PDF för Java: En omfattande guide](/pdf/sv/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
+- [Hur man lägger till textstämplar i PDF‑filer med Aspose.PDF för Java](/pdf/sv/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)

@@ -224,5 +224,5 @@ OCSP uç noktasını özelleştirmek, kendi sertifika deponuzu eklemek veya logl
 
 ## İlgili Öğreticiler
 
-- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/tr/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

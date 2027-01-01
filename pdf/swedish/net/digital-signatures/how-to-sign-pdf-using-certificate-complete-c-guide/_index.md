@@ -246,6 +246,6 @@ Har du frågor eller ett knepigt scenario? Lämna en kommentar nedan, och lycka 
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man digitalt signerar PDF-filer med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [Hur man digitalt signerar PDF-filer med tidsstämplar med Aspose.PDF .NET | Säkerhet & behörighetsguide](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [Digitalt signera en PDF med anpassat utseende med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [Hur man digitalt signerar PDF-filer med Aspose.PDF för .NET: En omfattande guide](/pdf/sv/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [Hur man digitalt signerar PDF-filer med tidsstämplar med Aspose.PDF .NET | Säkerhet & behörighetsguide](/pdf/sv/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [Digitalt signera en PDF med anpassat utseende med Aspose.PDF för .NET: En steg‑för‑steg‑guide](/pdf/sv/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

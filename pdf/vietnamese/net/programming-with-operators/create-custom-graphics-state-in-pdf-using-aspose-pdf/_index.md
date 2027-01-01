@@ -239,5 +239,5 @@ class Program
 
 Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Tạo Bảng Tùy Chỉnh trong PDF bằng Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [Cách Tạo Bảng Tùy Chỉnh trong PDF bằng Aspose.PDF .NET](/pdf/vi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Tạo Dấu PDF Tùy Chỉnh Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

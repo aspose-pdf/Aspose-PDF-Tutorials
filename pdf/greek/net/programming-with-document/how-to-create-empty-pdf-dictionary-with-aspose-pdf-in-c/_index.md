@@ -219,6 +219,6 @@ class Program
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Δημιουργία & Γέμισμα Ορθογωνίων σε PDF χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα‑βήμα](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [Πώς να δημιουργήσετε διακεκομμένες γραμμές σε PDF χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα‑βήμα](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Πώς να προσθέσετε μια κενή σελίδα στο τέλος ενός PDF χρησιμοποιώντας Aspose.PDF for .NET | Οδηγός βήμα‑βήμα](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Δημιουργία & Γέμισμα Ορθογωνίων σε PDF χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα‑βήμα](/pdf/el/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Πώς να δημιουργήσετε διακεκομμένες γραμμές σε PDF χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα‑βήμα](/pdf/el/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Πώς να προσθέσετε μια κενή σελίδα στο τέλος ενός PDF χρησιμοποιώντας Aspose.PDF for .NET | Οδηγός βήμα‑βήμα](/pdf/el/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

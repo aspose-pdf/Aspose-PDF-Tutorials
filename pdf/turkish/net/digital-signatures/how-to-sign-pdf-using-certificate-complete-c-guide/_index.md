@@ -261,6 +261,6 @@ Sorularınız veya zorlayıcı bir senaryonuz varsa aşağıya yorum bırakın, 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF for .NET ile PDF’leri Dijital Olarak İmzalama: Kapsamlı Rehber](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [Aspose.PDF .NET ile Zaman Damgası Ekleyerek PDF’leri Dijital Olarak İmzalama | Güvenlik & İzinler Rehberi](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [Aspose.PDF for .NET ile Özel Görünüm Kullanarak PDF’yi Dijital İmzalama: Adım Adım Kılavuz](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [Aspose.PDF for .NET ile PDF’leri Dijital Olarak İmzalama: Kapsamlı Rehber](/pdf/tr/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [Aspose.PDF .NET ile Zaman Damgası Ekleyerek PDF’leri Dijital Olarak İmzalama | Güvenlik & İzinler Rehberi](/pdf/tr/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [Aspose.PDF for .NET ile Özel Görünüm Kullanarak PDF’yi Dijital İmzalama: Adım Adım Kılavuz](/pdf/tr/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

@@ -223,4 +223,4 @@ Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz poniżej i
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak dodać i wyodrębnić pola formularza PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Jak dodać i wyodrębnić pola formularza PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/pl/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)

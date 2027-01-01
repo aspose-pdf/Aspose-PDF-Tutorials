@@ -145,6 +145,6 @@ Die drei Schritte zusammen ergeben ein eigenständiges Programm, das Sie in Visu
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man ICC in Aspose PDF‑Konvertierung einstellt – Komplett‑Leitfaden](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
-- [Wie man PDFs in PDF/A mit Aspose.PDF für Java konvertiert : Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Wie man den Fortschritt der PDF‑Konvertierung mit Aspose.PDF für .NET verfolgt : Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Wie man ICC in Aspose PDF‑Konvertierung einstellt – Komplett‑Leitfaden](/pdf/de/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
+- [Wie man PDFs in PDF/A mit Aspose.PDF für Java konvertiert : Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
+- [Wie man den Fortschritt der PDF‑Konvertierung mit Aspose.PDF für .NET verfolgt : Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

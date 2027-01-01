@@ -241,5 +241,5 @@ class Program
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Membuat Tabel Kustom dalam PDF Menggunakan Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [Cara Membuat Tabel Kustom dalam PDF Menggunakan Aspose.PDF .NET](/pdf/id/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Buat Stempel PDF Kustom Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

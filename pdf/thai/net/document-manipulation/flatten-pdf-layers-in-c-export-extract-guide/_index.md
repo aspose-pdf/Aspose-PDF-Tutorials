@@ -237,6 +237,6 @@ foreach (var layer in layers.Where(l => l.Id % 2 == 0))
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบทางเลือกในโครงการของคุณ
 
-- [เพิ่มชั้นลงในไฟล์ PDF](/pdf/english/net/programming-with-document/addlayers/)
-- [เพิ่มชั้นเส้นสีใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [วิธีสร้างชั้น PDF ด้วย Aspose.PDF สำหรับ Java – คู่มือขั้นตอน](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [เพิ่มชั้นลงในไฟล์ PDF](/pdf/th/net/programming-with-document/addlayers/)
+- [เพิ่มชั้นเส้นสีใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/th/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [วิธีสร้างชั้น PDF ด้วย Aspose.PDF สำหรับ Java – คู่มือขั้นตอน](/pdf/th/java/advanced-features/create-pdf-layers-aspose-java/)

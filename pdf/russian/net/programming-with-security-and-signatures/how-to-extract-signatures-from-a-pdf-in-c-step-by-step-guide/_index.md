@@ -239,6 +239,6 @@ class Program
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to Implement Digital Signatures in .NET with Aspose.PDF: A Comprehensive Guide](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
-- [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [How to Implement Digital Signatures in .NET with Aspose.PDF: A Comprehensive Guide](/pdf/ru/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
+- [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/ru/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/ru/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

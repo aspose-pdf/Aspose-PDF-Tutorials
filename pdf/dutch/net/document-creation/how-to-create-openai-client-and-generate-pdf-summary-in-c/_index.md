@@ -195,5 +195,5 @@ Het uitvoeren van het programma print de platte‑tekst samenvatting naar de con
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OpenAI API-client initialiseren in C# met Aspose.Pdf.AI en PDF samenvatten met AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Hoe PDF converteren naar samenvatting met Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Hoe OpenAI API-client initialiseren in C# met Aspose.Pdf.AI en PDF samenvatten met AI](/pdf/nl/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Hoe PDF converteren naar samenvatting met Aspose.Pdf.AI in C#](/pdf/nl/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

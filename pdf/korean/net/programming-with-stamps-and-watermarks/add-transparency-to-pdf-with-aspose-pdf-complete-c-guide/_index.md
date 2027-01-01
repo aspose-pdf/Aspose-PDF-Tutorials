@@ -248,6 +248,6 @@ Open `output.pdf` in any viewer (Adobe Reader, Foxit, etc.). Any shape drawn aft
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose.PDF .NET을 사용하여 PDF에 텍스트 스탬프 추가 방법: 종합 가이드](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET을 사용하여 PDF에 페이지 스탬프 추가 방법: 완전 가이드](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Aspose.PDF for .NET을 사용하여 PDF에 라인 객체 추가 방법: 단계별 가이드](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Aspose.PDF .NET을 사용하여 PDF에 텍스트 스탬프 추가 방법: 종합 가이드](/pdf/ko/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET을 사용하여 PDF에 페이지 스탬프 추가 방법: 완전 가이드](/pdf/ko/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Aspose.PDF for .NET을 사용하여 PDF에 라인 객체 추가 방법: 단계별 가이드](/pdf/ko/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

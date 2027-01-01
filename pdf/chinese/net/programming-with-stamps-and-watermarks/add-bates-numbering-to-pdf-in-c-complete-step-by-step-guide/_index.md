@@ -195,6 +195,6 @@ class Program
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现方式：
 
-- [Add page numbers pdf with C# – Full Step‑by‑Step Guide](/pdf/english/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
-- [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/english/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)
+- [Add page numbers pdf with C# – Full Step‑by‑Step Guide](/pdf/zh/net/programming-with-pdf-pages/add-page-numbers-pdf-with-c-full-step-by-step-guide/)
+- [How to Add and Customize Page Numbers in PDFs Using Aspose.PDF for .NET | Document Manipulation Guide](/pdf/zh/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Add Images & Page Numbers to PDFs Using Aspose.PDF for .NET: A Complete Guide](/pdf/zh/net/document-manipulation/enhance-pdfs-images-page-numbers-aspose-pdf/)

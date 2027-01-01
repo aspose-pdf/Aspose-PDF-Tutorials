@@ -265,5 +265,5 @@ Tyto rozšíření vám umožní vytvořit end‑to‑end pipeline pro inteligen
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit OpenAI klienta a vygenerovat PDF souhrn v C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Jak převést PDF na souhrn s Aspose.Pdf.AI v C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Jak vytvořit OpenAI klienta a vygenerovat PDF souhrn v C#](/pdf/cs/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Jak převést PDF na souhrn s Aspose.Pdf.AI v C#](/pdf/cs/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

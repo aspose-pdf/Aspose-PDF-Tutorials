@@ -239,5 +239,5 @@ Buon coding, e che i tuoi PDF rimangano privi di manomissioni!
 
 ## Tutorial correlati
 
-- [verifica firma PDF in C# – Guida completa per convalidare la firma digitale PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Padroneggiare Aspose.PDF .NET: Come verificare le firme digitali nei file PDF](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [verifica firma PDF in C# – Guida completa per convalidare la firma digitale PDF](/pdf/it/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Padroneggiare Aspose.PDF .NET: Come verificare le firme digitali nei file PDF](/pdf/it/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

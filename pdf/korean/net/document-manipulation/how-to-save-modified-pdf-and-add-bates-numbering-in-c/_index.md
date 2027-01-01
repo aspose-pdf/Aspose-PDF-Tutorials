@@ -239,5 +239,5 @@ namespace PdfProcessingDemo
 
 다음 튜토리얼은 이 가이드에서 배운 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 돕습니다.
 
-- [How to Add Shape to PDF with Aspose.PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [How to Add Shape to PDF with Aspose.PDF in C# – Step‑by‑Step Guide](/pdf/ko/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Create PDF Document with Aspose.PDF – Add Page, Shape & Save](/pdf/ko/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

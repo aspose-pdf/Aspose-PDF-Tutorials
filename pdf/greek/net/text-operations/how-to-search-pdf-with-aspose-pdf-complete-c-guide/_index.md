@@ -259,6 +259,6 @@ if (match.Success)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Εξάγετε Κείμενο από Συγκεκριμένες Περιοχές σε PDF χρησιμοποιώντας Aspose.PDF για .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [Πώς να Εξάγετε Επισημασμένο Κείμενο από PDF χρησιμοποιώντας Aspose.PDF για .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [Πώς να Εξάγετε Μεταδεδομένα PDF χρησιμοποιώντας Aspose.PDF για .NET (Οδηγός C#)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [Πώς να Εξάγετε Κείμενο από Συγκεκριμένες Περιοχές σε PDF χρησιμοποιώντας Aspose.PDF για .NET](/pdf/el/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [Πώς να Εξάγετε Επισημασμένο Κείμενο από PDF χρησιμοποιώντας Aspose.PDF για .NET](/pdf/el/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [Πώς να Εξάγετε Μεταδεδομένα PDF χρησιμοποιώντας Aspose.PDF για .NET (Οδηγός C#)](/pdf/el/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

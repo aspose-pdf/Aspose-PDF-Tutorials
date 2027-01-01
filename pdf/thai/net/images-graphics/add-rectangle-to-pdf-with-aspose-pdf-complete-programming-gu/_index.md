@@ -241,6 +241,6 @@ Console.WriteLine($"Signature OK: {signatureOk}, Border intact: {borderIntact}")
 
 ## บทแนะนำที่เกี่ยวข้อง
 
-- [วิธีเพิ่มวัตถุเส้นใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
-- [วิธีเพิ่มสแตมป์หน้าใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [วิธีเพิ่มสแตมป์ข้อความส่วนท้ายใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/english/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)
+- [วิธีเพิ่มวัตถุเส้นใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/th/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [วิธีเพิ่มสแตมป์หน้าใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/th/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [วิธีเพิ่มสแตมป์ข้อความส่วนท้ายใน PDF ด้วย Aspose.PDF for .NET: คู่มือขั้นตอนโดยละเอียด](/pdf/th/net/document-manipulation/add-text-stamp-footer-aspose-pdf-net/)

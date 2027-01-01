@@ -217,6 +217,6 @@ class Program
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 밀접한 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.PDF for .NET을 사용한 PDF에서 사각형 만들기 및 채우기: 단계별 가이드](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
-- [Aspose.PDF for .NET을 사용한 PDF에서 점선 만들기: 단계별 가이드](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Aspose.PDF for .NET을 사용해 PDF 끝에 빈 페이지 추가하기 | 단계별 가이드](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Aspose.PDF for .NET을 사용한 PDF에서 사각형 만들기 및 채우기: 단계별 가이드](/pdf/ko/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Aspose.PDF for .NET을 사용한 PDF에서 점선 만들기: 단계별 가이드](/pdf/ko/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Aspose.PDF for .NET을 사용해 PDF 끝에 빈 페이지 추가하기 | 단계별 가이드](/pdf/ko/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

@@ -238,6 +238,6 @@ Deneyimlerinizi yorumlarda paylaşın, mutlu kodlamalar!
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, tam çalışan kod örnekleri ve adım adım açıklamalar içerir; böylece API’nin ek özelliklerini kavrayabilir ve projelerinizde alternatif yaklaşımları keşfedebilirsiniz.
 
-- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
-- [Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET](/pdf/english/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility](/pdf/tr/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Create and Manage Tagged PDFs with Aspose.PDF for .NET&#58; Enhance Accessibility and SEO](/pdf/tr/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Create & Validate Tagged PDFs for Accessibility with Aspose.PDF for .NET](/pdf/tr/net/pdfa-compliance/creating-validating-tagged-pdfs-aspose-net/)

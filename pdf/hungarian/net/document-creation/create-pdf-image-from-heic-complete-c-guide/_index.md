@@ -279,6 +279,6 @@ Nyugodtan kísérletezz, oszd meg eredményeidet, vagy tegyél fel kérdéseket 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel a saját projektjeidben.
 
-- [Hogyan adjunk képfelsőlapot PDF‑ekhez az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Hogyan adjunk képmászkát PDF‑hez az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Képmászka hozzáadása PDF láblaphoz az Aspose.PDF .NET‑vel: Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Hogyan adjunk képfelsőlapot PDF‑ekhez az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/hu/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Hogyan adjunk képmászkát PDF‑hez az Aspose.PDF for .NET‑vel: Lépésről‑lépésre útmutató](/pdf/hu/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Képmászka hozzáadása PDF láblaphoz az Aspose.PDF .NET‑vel: Lépésről‑lépésre útmutató](/pdf/hu/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

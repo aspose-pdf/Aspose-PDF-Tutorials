@@ -254,6 +254,6 @@ Beim Ausführen des Programms entsteht `tagged_out.pdf`, ein PDF, das nun ein Pa
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Erstellen von getaggten PDFs mit Aspose.PDF für .NET: Ein vollständiger Leitfaden zur Verbesserung von Zugänglichkeit und Dokumentenstruktur](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Erstellen und Verwalten von getaggten PDFs mit Aspose.PDF für .NET: Zugänglichkeit und SEO verbessern](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: PDF‑Zugänglichkeit durch Tagging verbessern](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [Erstellen von getaggten PDFs mit Aspose.PDF für .NET: Ein vollständiger Leitfaden zur Verbesserung von Zugänglichkeit und Dokumentenstruktur](/pdf/de/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [Erstellen und Verwalten von getaggten PDFs mit Aspose.PDF für .NET: Zugänglichkeit und SEO verbessern](/pdf/de/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: PDF‑Zugänglichkeit durch Tagging verbessern](/pdf/de/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

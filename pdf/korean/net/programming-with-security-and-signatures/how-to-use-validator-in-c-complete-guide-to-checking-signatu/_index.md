@@ -247,5 +247,5 @@ Now that you’ve mastered the basics, consider extending the tutorial:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [C#에서 PDF 서명 검증 – 디지털 서명 PDF 검증 완전 가이드](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Aspose.PDF .NET로 PDF 서명 정보 추출 방법: 단계별 가이드](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [C#에서 PDF 서명 검증 – 디지털 서명 PDF 검증 완전 가이드](/pdf/ko/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Aspose.PDF .NET로 PDF 서명 정보 추출 방법: 단계별 가이드](/pdf/ko/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)

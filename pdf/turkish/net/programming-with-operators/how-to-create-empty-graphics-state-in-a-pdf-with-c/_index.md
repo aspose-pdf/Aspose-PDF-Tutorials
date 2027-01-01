@@ -233,6 +233,6 @@ Bundan sonra şunları yapabilirsiniz:
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
 
-- [Aspose.PDF for .NET ile PDF'lerde Kesikli Çizgiler Nasıl Oluşturulur: Adım Adım Kılavuz](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Aspose.PDF .NET ile PDF'lerden Grafik Nasıl Kaldırılır: Tam Kılavuz](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Aspose.PDF for .NET ile PDF'lerde Dikdörtgen Oluşturma ve Doldurma: Adım Adım Kılavuz](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [Aspose.PDF for .NET ile PDF'lerde Kesikli Çizgiler Nasıl Oluşturulur: Adım Adım Kılavuz](/pdf/tr/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Aspose.PDF .NET ile PDF'lerden Grafik Nasıl Kaldırılır: Tam Kılavuz](/pdf/tr/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Aspose.PDF for .NET ile PDF'lerde Dikdörtgen Oluşturma ve Doldurma: Adım Adım Kılavuz](/pdf/tr/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

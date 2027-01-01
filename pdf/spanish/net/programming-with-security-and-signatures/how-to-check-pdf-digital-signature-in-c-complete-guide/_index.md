@@ -255,6 +255,6 @@ En esta guía hemos respondido **how to check pdf digital signature** usando Asp
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo extraer información de firma PDF usando Aspose.PDF .NET: Guía paso a paso](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Cómo extraer imágenes de campos de firma PDF usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
+- [Cómo extraer información de firma PDF usando Aspose.PDF .NET: Guía paso a paso](/pdf/es/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Cómo extraer imágenes de campos de firma PDF usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Tutorial de firma digital Aspose Pdf Net](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

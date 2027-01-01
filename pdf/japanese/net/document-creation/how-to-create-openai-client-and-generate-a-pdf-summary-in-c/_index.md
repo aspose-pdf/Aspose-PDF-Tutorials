@@ -253,6 +253,6 @@ class PdfSummarizer
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や独自実装の代替アプローチ探索に役立ちます。
 
-- [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Learn How to Generate PDF Documents with Aspose.PDF for .NET](/pdf/english/net/document-creation/)
-- [How to Create Tagged PDFs with Aspose.PDF for .NET – Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [How to Create PDF in C# – Add Page, Draw Rectangle & Save](/pdf/ja/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Learn How to Generate PDF Documents with Aspose.PDF for .NET](/pdf/ja/net/document-creation/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET – Enhance Accessibility](/pdf/ja/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

@@ -189,6 +189,6 @@ Nyugodtan kísérletezz a hőmérséklet beállításokkal, egyedi promptokkal v
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan konvertáljunk MHT fájlokat PDF-be az Aspose.PDF for .NET használatával – Lépésről‑lépésre útmutató](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
-- [Hogyan konvertáljunk CGM fájlokat PDF-be az Aspose.PDF for .NET használatával](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
-- [Hogyan konvertáljunk CGM fájlokat PDF-be az Aspose.PDF for .NET: Fejlesztői útmutató](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
+- [Hogyan konvertáljunk MHT fájlokat PDF-be az Aspose.PDF for .NET használatával – Lépésről‑lépésre útmutató](/pdf/hu/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
+- [Hogyan konvertáljunk CGM fájlokat PDF-be az Aspose.PDF for .NET használatával](/pdf/hu/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
+- [Hogyan konvertáljunk CGM fájlokat PDF-be az Aspose.PDF for .NET: Fejlesztői útmutató](/pdf/hu/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)

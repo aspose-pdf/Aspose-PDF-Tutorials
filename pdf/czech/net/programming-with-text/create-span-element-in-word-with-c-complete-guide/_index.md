@@ -202,6 +202,6 @@ Co dál? Zkuste nahradit prostý text logem, poexperimentujte s různými souřa
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Add Structure Element into Element in PDF using Java](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
-- [How to Add Text to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
-- [How to Add Text Stamps to PDFs Using Aspose.PDF for Java](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
+- [Add Structure Element into Element in PDF using Java](/pdf/cs/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
+- [How to Add Text to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/cs/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
+- [How to Add Text Stamps to PDFs Using Aspose.PDF for Java](/pdf/cs/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)

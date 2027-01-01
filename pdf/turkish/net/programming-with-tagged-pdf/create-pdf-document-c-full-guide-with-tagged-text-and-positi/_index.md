@@ -177,5 +177,5 @@ Koordinatları, yazı tiplerini değiştirin ya da etiket hiyerarşisini genişl
 
 ## İlgili Öğreticiler
 
-- [Aspose.PDF ile PDF Belgesi Oluşturma – Sayfa, Şekil Ekleme ve Kaydetme](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Aspose.PDF for .NET ile Etiketli PDF’ler Oluşturma: Erişilebilirlik ve Belge Yapısını Geliştirme İçin Tam Kılavuz](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF ile PDF Belgesi Oluşturma – Sayfa, Şekil Ekleme ve Kaydetme](/pdf/tr/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Aspose.PDF for .NET ile Etiketli PDF’ler Oluşturma: Erişilebilirlik ve Belge Yapısını Geliştirme İçin Tam Kılavuz](/pdf/tr/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)

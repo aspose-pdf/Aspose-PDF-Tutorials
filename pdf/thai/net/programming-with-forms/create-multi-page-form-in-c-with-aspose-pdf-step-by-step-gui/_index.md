@@ -220,4 +220,4 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ในโปรเจกต์ของคุณเอง
 
-- [วิธีเพิ่มและดึงฟิลด์ฟอร์ม PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [วิธีเพิ่มและดึงฟิลด์ฟอร์ม PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/th/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)

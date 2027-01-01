@@ -266,5 +266,5 @@ Bu genişletmeler, uçtan uca belge zekâsı boru hatları oluşturmanıza olana
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [C#'ta OpenAI istemcisi oluşturma ve PDF özeti üretme](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [C#'ta Aspose.Pdf.AI ile PDF'yi özetleme](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [C#'ta OpenAI istemcisi oluşturma ve PDF özeti üretme](/pdf/tr/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [C#'ta Aspose.Pdf.AI ile PDF'yi özetleme](/pdf/tr/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

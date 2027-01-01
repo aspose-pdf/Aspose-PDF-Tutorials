@@ -192,5 +192,5 @@ class Program
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจคของคุณ
 
-- [วิธีเริ่มต้น OpenAI API client ใน C# ด้วย Aspose.Pdf.AI และสรุป PDF ด้วย AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [วิธีแปลง PDF เป็นสรุปด้วย Aspose.Pdf.AI ใน C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [วิธีเริ่มต้น OpenAI API client ใน C# ด้วย Aspose.Pdf.AI และสรุป PDF ด้วย AI](/pdf/th/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [วิธีแปลง PDF เป็นสรุปด้วย Aspose.Pdf.AI ใน C#](/pdf/th/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

@@ -202,6 +202,6 @@ Bon codage, et que vos PDF restent toujours nets !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un document PDF avec Aspose.PDF – Ajouter une page, une forme et enregistrer](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Comment ajouter un tampon d'image à un PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Comment ajouter un en‑tête d'image aux PDF avec Aspose.PDF pour .NET : Guide étape par étape](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Créer un document PDF avec Aspose.PDF – Ajouter une page, une forme et enregistrer](/pdf/fr/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Comment ajouter un tampon d'image à un PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/fr/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Comment ajouter un en‑tête d'image aux PDF avec Aspose.PDF pour .NET : Guide étape par étape](/pdf/fr/net/images-graphics/add-image-header-pdf-aspose-dotnet/)

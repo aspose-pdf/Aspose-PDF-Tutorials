@@ -207,6 +207,6 @@ Neváhejte upravit souřadnice rectangle, vyměnit skrytý text za viditelnou vo
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl ovládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
-- [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/cs/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/cs/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/cs/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

@@ -265,6 +265,6 @@ Si vous avez trouvé ce guide utile, partagez‑le, laissez un commentaire, ou e
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment ajouter des tampons de page dans les PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Comment ajouter des tampons de numéros de page dans les PDF avec Aspose.PDF pour .NET | Filigranes & arrière‑plans](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Comment ajouter et personnaliser les numéros de page dans les PDF avec Aspose.PDF pour .NET | Guide de manipulation de documents](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Comment ajouter des tampons de page dans les PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/fr/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Comment ajouter des tampons de numéros de page dans les PDF avec Aspose.PDF pour .NET | Filigranes & arrière‑plans](/pdf/fr/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Comment ajouter et personnaliser les numéros de page dans les PDF avec Aspose.PDF pour .NET | Guide de manipulation de documents](/pdf/fr/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

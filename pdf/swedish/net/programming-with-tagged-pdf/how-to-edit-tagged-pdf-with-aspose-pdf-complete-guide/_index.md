@@ -207,6 +207,6 @@ Lycka till med kodandet, och må dina PDF‑er alltid vara både vackra och till
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [How to Create Tagged PDFs with Images in .NET Using Aspose.PDF](/pdf/sv/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET: An Advanced Guide](/pdf/sv/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET: Enhance Accessibility](/pdf/sv/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

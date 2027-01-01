@@ -231,6 +231,6 @@ Jetzt wird jede Seite `2023-CASE-00123`, `2023-CASE-00124` usw. anzeigen. Das ze
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man Seitenzahlen in PDFs mit Aspose.PDF für .NET hinzufügt und anpasst | Leitfaden zur Dokumentenmanipulation](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Wie man Seitenzahl‑Stempel in PDFs mit Aspose.PDF für .NET hinzufügt | Wasserzeichen & Hintergründe](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Seitenzahlen zu PDFs mit FloatingBox hinzufügen](/pdf/english/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)
+- [Wie man Seitenzahlen in PDFs mit Aspose.PDF für .NET hinzufügt und anpasst | Leitfaden zur Dokumentenmanipulation](/pdf/de/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Wie man Seitenzahl‑Stempel in PDFs mit Aspose.PDF für .NET hinzufügt | Wasserzeichen & Hintergründe](/pdf/de/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Seitenzahlen zu PDFs mit FloatingBox hinzufügen](/pdf/de/net/text-operations/aspose-pdf-net-floatingbox-page-numbering/)

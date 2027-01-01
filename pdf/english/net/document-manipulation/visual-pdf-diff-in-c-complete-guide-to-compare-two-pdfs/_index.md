@@ -242,5 +242,5 @@ Feel free to experiment with thresholds, colors, and resolutions—each tweak ca
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Highlight Text in PDFs Using Aspose.PDF .NET: A Comprehensive Guide](/pdf/english/net/text-operations/highlight-text-aspose-pdf-net/)
-- [Encrypt and Decrypt PDFs Using Aspose.PDF for .NET: Secure Your Documents Easily](/pdf/english/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)
+- [How to Highlight Text in PDFs Using Aspose.PDF .NET: A Comprehensive Guide](/pdf/net/text-operations/highlight-text-aspose-pdf-net/)
+- [Encrypt and Decrypt PDFs Using Aspose.PDF for .NET: Secure Your Documents Easily](/pdf/net/security-permissions/encrypt-decrypt-pdfs-aspose-pdf-dotnet/)

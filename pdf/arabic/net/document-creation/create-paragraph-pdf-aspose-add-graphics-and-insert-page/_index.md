@@ -169,6 +169,6 @@ class Program
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [كيفية إنشاء PDF في C# – إضافة صفحة، رسم مستطيل وحفظ](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [كيفية إضافة صفحة فارغة في نهاية PDF باستخدام Aspose.PDF for .NET | دليل خطوة بخطوة](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [إنشاء مستند PDF باستخدام Aspose.PDF – إضافة صفحة، شكل وحفظ](/pdf/ar/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [كيفية إنشاء PDF في C# – إضافة صفحة، رسم مستطيل وحفظ](/pdf/ar/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [كيفية إضافة صفحة فارغة في نهاية PDF باستخدام Aspose.PDF for .NET | دليل خطوة بخطوة](/pdf/ar/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

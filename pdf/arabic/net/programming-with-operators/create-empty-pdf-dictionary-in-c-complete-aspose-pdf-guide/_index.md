@@ -248,5 +248,5 @@ using (var pdfDocument = new Document("YOUR_DIRECTORY/input.pdf"))
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات إضافية في الـ API واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء خطوط متقطعة في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [إنشاء وتعبئة المستطيلات في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)
+- [كيفية إنشاء خطوط متقطعة في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/ar/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [إنشاء وتعبئة المستطيلات في ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/ar/net/images-graphics/create-fill-rectangle-aspose-pdf-net/)

@@ -253,6 +253,6 @@ Próximos pasos que podrías explorar:
 
 Los tutoriales siguientes tratan temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo crear PDFs multilayer usando Aspose.PDF para .NET: Guía completa](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-- [Cómo anexar varios archivos PDF usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
-- [Cómo cambiar contraseñas de PDF usando Aspose.PDF para .NET: Protege tus documentos fácilmente](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
+- [Cómo crear PDFs multilayer usando Aspose.PDF para .NET: Guía completa](/pdf/es/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Cómo anexar varios archivos PDF usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
+- [Cómo cambiar contraseñas de PDF usando Aspose.PDF para .NET: Protege tus documentos fácilmente](/pdf/es/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)

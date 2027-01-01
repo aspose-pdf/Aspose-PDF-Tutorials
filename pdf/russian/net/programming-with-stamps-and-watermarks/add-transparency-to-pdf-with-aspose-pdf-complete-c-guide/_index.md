@@ -250,6 +250,6 @@ using (var pdfDocument = new Document(inputPath))
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Как добавить текстовый штамп в PDF с помощью Aspose.PDF .NET&#58; Полное руководство](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Как добавить штампы страниц в PDF с помощью Aspose.PDF for .NET&#58; Полное руководство](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Как добавить объект линии в PDF с помощью Aspose.PDF for .NET&#58; Пошаговое руководство](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Как добавить текстовый штамп в PDF с помощью Aspose.PDF .NET&#58; Полное руководство](/pdf/ru/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Как добавить штампы страниц в PDF с помощью Aspose.PDF for .NET&#58; Полное руководство](/pdf/ru/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Как добавить объект линии в PDF с помощью Aspose.PDF for .NET&#58; Пошаговое руководство](/pdf/ru/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

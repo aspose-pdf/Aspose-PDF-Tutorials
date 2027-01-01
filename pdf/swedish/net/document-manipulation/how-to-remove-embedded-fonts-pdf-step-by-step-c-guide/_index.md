@@ -224,6 +224,6 @@ Har du ett annat användningsfall? Kanske behöver du behålla vissa teckensnitt
 
 ## Relaterade handledningar
 
-- [Ta bort inbäddade teckensnitt i PDF‑filer med Aspose.PDF för .NET&#58; Minska filstorlek och förbättra prestanda](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [Hur man bäddar in och delmängdar teckensnitt i PDF‑filer med Aspose.PDF för .NET - En omfattande guide](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [Hur man tar bort alla bilagor från en PDF med Aspose.PDF .NET&#58; En omfattande guide](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Ta bort inbäddade teckensnitt i PDF‑filer med Aspose.PDF för .NET&#58; Minska filstorlek och förbättra prestanda](/pdf/sv/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [Hur man bäddar in och delmängdar teckensnitt i PDF‑filer med Aspose.PDF för .NET - En omfattande guide](/pdf/sv/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [Hur man tar bort alla bilagor från en PDF med Aspose.PDF .NET&#58; En omfattande guide](/pdf/sv/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

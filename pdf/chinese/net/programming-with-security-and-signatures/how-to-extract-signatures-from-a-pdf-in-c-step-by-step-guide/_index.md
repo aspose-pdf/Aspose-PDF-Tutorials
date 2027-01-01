@@ -236,6 +236,6 @@ class Program
 
 以下教程涵盖与本指南技术紧密相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
-- [How to Implement Digital Signatures in .NET with Aspose.PDF: A Comprehensive Guide](/pdf/english/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
-- [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
-- [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [How to Implement Digital Signatures in .NET with Aspose.PDF: A Comprehensive Guide](/pdf/zh/net/digital-signatures/implement-pdf-signatures-dotnet-aspose-pdf-guide/)
+- [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/zh/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [How to Remove PDF Digital Signatures Using Aspose.PDF .NET | Complete Guide](/pdf/zh/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

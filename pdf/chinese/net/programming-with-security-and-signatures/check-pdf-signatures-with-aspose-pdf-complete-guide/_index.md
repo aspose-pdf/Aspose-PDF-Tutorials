@@ -239,5 +239,5 @@ if (info.Certificate != null)
 
 ## 相关教程
 
-- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/english/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/zh/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [Mastering Aspose.PDF .NET: How to Verify Digital Signatures in PDF Files](/pdf/zh/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

@@ -250,4 +250,4 @@ Sinta‑se à vontade para experimentar diferentes CAs, repositórios de confian
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [How to Verify PDF Signature in C# – Complete Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
+- [How to Verify PDF Signature in C# – Complete Guide](/pdf/pt/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)

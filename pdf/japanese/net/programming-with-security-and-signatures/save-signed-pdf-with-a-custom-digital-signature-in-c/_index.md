@@ -202,6 +202,6 @@ PDF を保護する準備はできましたか？コードを実装し、プレ�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
-- [How to Verify Signature in PDF using C# – Complete Aspose Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Validate Digital Signature PDF in C# – Complete Aspose-Pdf Guide](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [How to Verify Signature in PDF using C# – Complete Aspose Guide](/pdf/ja/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [How to Extract PDF Signature Information Using Aspose.PDF .NET&#58; A Step-by-Step Guide](/pdf/ja/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Validate Digital Signature PDF in C# – Complete Aspose-Pdf Guide](/pdf/ja/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

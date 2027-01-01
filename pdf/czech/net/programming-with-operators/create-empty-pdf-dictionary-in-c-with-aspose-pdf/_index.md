@@ -260,6 +260,6 @@ class Program
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak vytvořit čárkované čáry v PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Jak odstranit grafiku z PDF pomocí Aspose.PDF .NET: kompletní průvodce](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Jak vytvořit vícevrstvé PDF pomocí Aspose.PDF pro .NET: komplexní průvodce](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Jak vytvořit čárkované čáry v PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/cs/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Jak odstranit grafiku z PDF pomocí Aspose.PDF .NET: kompletní průvodce](/pdf/cs/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Jak vytvořit vícevrstvé PDF pomocí Aspose.PDF pro .NET: komplexní průvodce](/pdf/cs/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)

@@ -256,6 +256,6 @@ Saved Bates-numbered PDF to 'C:\Temp\BatesNumbered.pdf'.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [วิธีเพิ่ม Page Stamps ใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [วิธีเพิ่ม Page Number Stamps ใน PDF ด้วย Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
-- [วิธีเพิ่มและปรับแต่ง Page Numbers ใน PDF ด้วย Aspose.PDF for .NET | คู่มือการจัดการเอกสาร](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [วิธีเพิ่ม Page Stamps ใน PDF ด้วย Aspose.PDF for .NET: คู่มือฉบับสมบูรณ์](/pdf/th/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [วิธีเพิ่ม Page Number Stamps ใน PDF ด้วย Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/th/net/watermarks-backgrounds/add-page-number-stamp-using-aspose-pdf-dotnet/)
+- [วิธีเพิ่มและปรับแต่ง Page Numbers ใน PDF ด้วย Aspose.PDF for .NET | คู่มือการจัดการเอกสาร](/pdf/th/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

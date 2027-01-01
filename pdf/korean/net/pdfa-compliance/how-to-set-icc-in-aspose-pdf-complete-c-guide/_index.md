@@ -246,6 +246,6 @@ Happy coding, and may your PDFs always print perfectly!
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Aspose.PDF 라이선스를 .NET에서 임베디드 리소스로 설정하는 방법](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
-- [Aspose.PDF for .NET을 사용해 PDF 변환 진행 상황을 추적하는 단계별 가이드](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-- [Aspose.PDF로 PDF에 XMP 메타데이터 설정하기](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
+- [Aspose.PDF 라이선스를 .NET에서 임베디드 리소스로 설정하는 방법](/pdf/ko/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
+- [Aspose.PDF for .NET을 사용해 PDF 변환 진행 상황을 추적하는 단계별 가이드](/pdf/ko/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Aspose.PDF로 PDF에 XMP 메타데이터 설정하기](/pdf/ko/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)

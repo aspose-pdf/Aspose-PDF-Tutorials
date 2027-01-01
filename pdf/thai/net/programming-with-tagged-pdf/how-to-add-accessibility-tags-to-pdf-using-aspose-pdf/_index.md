@@ -252,6 +252,6 @@ namespace PdfTagger
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณเอง
 
-- [สร้าง PDF ที่มีแท็กด้วย Aspose.PDF for .NET: คู่มือครบถ้วนเพื่อเพิ่มการเข้าถึงและโครงสร้างเอกสาร](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [สร้างและจัดการ PDF ที่มีแท็กด้วย Aspose.PDF for .NET: เพิ่มการเข้าถึงและ SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: การเพิ่มการเข้าถึง PDF ผ่านการแท็ก](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [สร้าง PDF ที่มีแท็กด้วย Aspose.PDF for .NET: คู่มือครบถ้วนเพื่อเพิ่มการเข้าถึงและโครงสร้างเอกสาร](/pdf/th/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [สร้างและจัดการ PDF ที่มีแท็กด้วย Aspose.PDF for .NET: เพิ่มการเข้าถึงและ SEO](/pdf/th/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: การเพิ่มการเข้าถึง PDF ผ่านการแท็ก](/pdf/th/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

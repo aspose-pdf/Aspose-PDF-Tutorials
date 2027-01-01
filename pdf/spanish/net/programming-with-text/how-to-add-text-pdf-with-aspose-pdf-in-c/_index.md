@@ -201,6 +201,6 @@ Ahora sabes **cómo agregar texto a PDF** usando Aspose.PDF, cómo **posicionar 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo agregar una marca de texto a PDF usando Aspose.PDF .NET: Guía completa](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Cómo rotar texto en PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Agregar, editar y extraer texto usando Aspose.PDF para .NET](/pdf/english/net/programming-with-text/)
+- [Cómo agregar una marca de texto a PDF usando Aspose.PDF .NET: Guía completa](/pdf/es/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Cómo rotar texto en PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Agregar, editar y extraer texto usando Aspose.PDF para .NET](/pdf/es/net/programming-with-text/)

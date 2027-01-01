@@ -194,6 +194,6 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ.
 
-- [วิธีตรวจสอบลายเซ็นใน PDF ด้วย C# – คู่มือ Aspose ฉบับสมบูรณ์](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [วิธีดึงข้อมูลลายเซ็น PDF ด้วย Aspose.PDF .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [ตรวจสอบความถูกต้องของลายเซ็นดิจิทัล PDF ใน C# – คู่มือ Aspose-Pdf ฉบับสมบูรณ์](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [วิธีตรวจสอบลายเซ็นใน PDF ด้วย C# – คู่มือ Aspose ฉบับสมบูรณ์](/pdf/th/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [วิธีดึงข้อมูลลายเซ็น PDF ด้วย Aspose.PDF .NET: คู่มือขั้นตอนต่อขั้นตอน](/pdf/th/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [ตรวจสอบความถูกต้องของลายเซ็นดิจิทัล PDF ใน C# – คู่มือ Aspose-Pdf ฉบับสมบูรณ์](/pdf/th/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

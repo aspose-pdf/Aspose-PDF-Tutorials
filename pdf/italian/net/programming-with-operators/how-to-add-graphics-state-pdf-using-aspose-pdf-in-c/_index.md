@@ -193,6 +193,6 @@ Sentiti libero di sperimentare con valori di opacità diversi, modalità di fusi
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come aggiungere un timbro a PDF con Aspose.Pdf – Guida passo‑passo](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Come aggiungere immagini a PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Come rimuovere grafiche da PDF usando Aspose.PDF .NET: Guida completa](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Come aggiungere un timbro a PDF con Aspose.Pdf – Guida passo‑passo](/pdf/it/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Come aggiungere immagini a PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/it/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Come rimuovere grafiche da PDF usando Aspose.PDF .NET: Guida completa](/pdf/it/net/images-graphics/remove-graphics-aspose-pdf-net/)

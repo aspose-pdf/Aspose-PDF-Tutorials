@@ -250,6 +250,6 @@ class ConvertToPdfX4
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как конвертировать PDF в PDF/X-4 с помощью Aspose.PDF для .NET: пошаговое руководство](/pdf/english/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
-- [Как конвертировать PDF в многостраничный TIFF с помощью Aspose.PDF .NET — пошаговое руководство](/pdf/english/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
-- [Как конвертировать страницы PDF в изображения с помощью Aspose.PDF для .NET (пошаговое руководство)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Как конвертировать PDF в PDF/X-4 с помощью Aspose.PDF для .NET: пошаговое руководство](/pdf/ru/net/pdfa-compliance/convert-pdfs-to-pdf-x4-aspose-dotnet-guide/)
+- [Как конвертировать PDF в многостраничный TIFF с помощью Aspose.PDF .NET — пошаговое руководство](/pdf/ru/net/conversion-export/convert-pdf-to-multi-page-tiff-aspose-dotnet/)
+- [Как конвертировать страницы PDF в изображения с помощью Aspose.PDF для .NET (пошаговое руководство)](/pdf/ru/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

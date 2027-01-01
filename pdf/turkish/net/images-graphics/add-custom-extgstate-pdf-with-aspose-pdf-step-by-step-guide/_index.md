@@ -286,5 +286,5 @@ Değerlerle denemeler yapmaktan, grafik durumunun adını değiştirmekten veya
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [PDF'lere Sayfa Damgası Ekleme Aspose.PDF for Java ile (2023 Kılavuzu)](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
-- [PDF'ye Metin Damgası Ekleme Aspose.PDF for Java ile: Kapsamlı Kılavuz](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
+- [PDF'lere Sayfa Damgası Ekleme Aspose.PDF for Java ile (2023 Kılavuzu)](/pdf/tr/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
+- [PDF'ye Metin Damgası Ekleme Aspose.PDF for Java ile: Kapsamlı Kılavuz](/pdf/tr/java/document-manipulation/aspose-pdf-java-add-text-stamp/)

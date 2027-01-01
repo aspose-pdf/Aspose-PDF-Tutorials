@@ -143,6 +143,6 @@ Unir los tres pasos produce un programa autónomo que puede copiar y pegar en Vi
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarle a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en sus propios proyectos.
 
-- [Cómo establecer ICC en la conversión de PDF de Aspose – Guía completa](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
-- [Cómo convertir PDFs a PDF/A usando Aspose.PDF para Java : Guía paso a paso](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Cómo rastrear el progreso de la conversión de PDF con Aspose.PDF para .NET : Guía paso a paso](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Cómo establecer ICC en la conversión de PDF de Aspose – Guía completa](/pdf/es/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
+- [Cómo convertir PDFs a PDF/A usando Aspose.PDF para Java : Guía paso a paso](/pdf/es/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
+- [Cómo rastrear el progreso de la conversión de PDF con Aspose.PDF para .NET : Guía paso a paso](/pdf/es/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

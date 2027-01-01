@@ -285,5 +285,5 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを探求したりする際に役立ちます。
 
-- [Aspose.PDF for Java を使用して PDF にページスタンプを追加する方法（2023 ガイド）](/pdf/english/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
-- [Aspose.PDF for Java を使用して PDF にテキストスタンプを追加する包括的ガイド](/pdf/english/java/document-manipulation/aspose-pdf-java-add-text-stamp/)
+- [Aspose.PDF for Java を使用して PDF にページスタンプを追加する方法（2023 ガイド）](/pdf/ja/java/watermarks-backgrounds/add-page-stamp-aspose-pdf-java/)
+- [Aspose.PDF for Java を使用して PDF にテキストスタンプを追加する包括的ガイド](/pdf/ja/java/document-manipulation/aspose-pdf-java-add-text-stamp/)

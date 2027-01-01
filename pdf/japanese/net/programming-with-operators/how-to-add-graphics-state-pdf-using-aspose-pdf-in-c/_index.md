@@ -185,6 +185,6 @@ pdfDocument.Save(outputPath);
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連したトピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.Pdf を使用した PDF へのスタンプ追加方法 – ステップバイステップガイド](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Aspose.PDF for .NET を使用した PDF への画像追加方法：ステップバイステップガイド](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Aspose.PDF .NET を使用した PDF からのグラフィック除去方法：完全ガイド](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Aspose.Pdf を使用した PDF へのスタンプ追加方法 – ステップバイステップガイド](/pdf/ja/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Aspose.PDF for .NET を使用した PDF への画像追加方法：ステップバイステップガイド](/pdf/ja/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Aspose.PDF .NET を使用した PDF からのグラフィック除去方法：完全ガイド](/pdf/ja/net/images-graphics/remove-graphics-aspose-pdf-net/)

@@ -230,5 +230,5 @@ Veel programmeerplezier!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OpenAI API-client te initialiseren in C# met Aspose.Pdf.AI en PDF samen te vatten met AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Hoe PDF te converteren naar samenvatting met Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Hoe OpenAI API-client te initialiseren in C# met Aspose.Pdf.AI en PDF samen te vatten met AI](/pdf/nl/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Hoe PDF te converteren naar samenvatting met Aspose.Pdf.AI in C#](/pdf/nl/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

@@ -259,6 +259,6 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 확장하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.PDF for Java로 PDF에 태그 지정하기 - 접근 가능한 PDF](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
-- [Aspose.PDF를 사용한 Java PDF 태그 지정: 접근성 및 구조화를 위한 완전 가이드](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
-- [Aspose.PDF for Java를 사용해 이미지가 포함된 접근 가능한 PDF 만들기](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
+- [Aspose.PDF for Java로 PDF에 태그 지정하기 - 접근 가능한 PDF](/pdf/ko/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
+- [Aspose.PDF를 사용한 Java PDF 태그 지정: 접근성 및 구조화를 위한 완전 가이드](/pdf/ko/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
+- [Aspose.PDF for Java를 사용해 이미지가 포함된 접근 가능한 PDF 만들기](/pdf/ko/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)

@@ -187,6 +187,6 @@ Summary PDF saved to: C:\Path\To\PdfSummaryDemo\summary_out.pdf
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να μετατρέψετε αρχεία MHT σε PDF χρησιμοποιώντας το Aspose.PDF για .NET - Οδηγός βήμα προς βήμα](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
-- [Πώς να μετατρέψετε αρχεία CGM σε PDF χρησιμοποιώντας το Aspose.PDF για .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
-- [Πώς να μετατρέψετε αρχεία CGM σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός προγραμματιστή](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
+- [Πώς να μετατρέψετε αρχεία MHT σε PDF χρησιμοποιώντας το Aspose.PDF για .NET - Οδηγός βήμα προς βήμα](/pdf/el/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
+- [Πώς να μετατρέψετε αρχεία CGM σε PDF χρησιμοποιώντας το Aspose.PDF για .NET](/pdf/el/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
+- [Πώς να μετατρέψετε αρχεία CGM σε PDF χρησιμοποιώντας το Aspose.PDF για .NET: Οδηγός προγραμματιστή](/pdf/el/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)

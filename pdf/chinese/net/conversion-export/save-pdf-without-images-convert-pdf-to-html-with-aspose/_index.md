@@ -236,6 +236,6 @@ class PdfToHtmlWithoutImages
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 的其他功能，并在项目中探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
 
-- [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-- [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
+- [PDF to HTML Conversion Using Aspose.PDF .NET&#58; Save Images as External PNGs](/pdf/zh/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
+- [Convert PDF to HTML in .NET with Custom Image Paths Using Aspose.PDF](/pdf/zh/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Comprehensive Guide&#58; Convert PDF to HTML Using Aspose.PDF .NET with Custom Strategies](/pdf/zh/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)

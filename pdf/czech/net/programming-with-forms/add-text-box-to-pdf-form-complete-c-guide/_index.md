@@ -258,6 +258,6 @@ Všechny tyto techniky staví na stejných základních konceptech, které jsme 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak přidat TextBox pole do PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/english/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Jak přidat a extrahovat PDF formulářová pole pomocí Aspose.PDF pro .NET: komplexní průvodce](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
-- [Jak přidat tooltipy do PDF textu pomocí Aspose.PDF pro .NET (Formuláře a anotace)](/pdf/english/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)
+- [Jak přidat TextBox pole do PDF pomocí Aspose.PDF pro .NET: krok za krokem](/pdf/cs/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Jak přidat a extrahovat PDF formulářová pole pomocí Aspose.PDF pro .NET: komplexní průvodce](/pdf/cs/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Jak přidat tooltipy do PDF textu pomocí Aspose.PDF pro .NET (Formuláře a anotace)](/pdf/cs/net/forms-annotations/aspose-pdf-net-add-tooltips-pdfs/)

@@ -175,6 +175,6 @@ Có câu hỏi nào về các trường hợp đặc biệt hoặc cần trợ g
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Thêm Trang Trống Vào Cuối PDF Sử Dụng Aspose.PDF cho .NET | Hướng Dẫn Từng Bước](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Thêm Ngắt Trang trong PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-- [Cách Thêm và Tùy Chỉnh Số Trang trong PDF Sử Dụng Aspose.PDF cho .NET | Hướng Dẫn Manipulation Tài Liệu](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Cách Thêm Trang Trống Vào Cuối PDF Sử Dụng Aspose.PDF cho .NET | Hướng Dẫn Từng Bước](/pdf/vi/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Thêm Ngắt Trang trong PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/vi/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Cách Thêm và Tùy Chỉnh Số Trang trong PDF Sử Dụng Aspose.PDF cho .NET | Hướng Dẫn Manipulation Tài Liệu](/pdf/vi/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

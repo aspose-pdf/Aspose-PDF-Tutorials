@@ -250,6 +250,6 @@ Van még olyan szituáció, ami érdekel? Hagyd meg a kommentet, és jó kódol�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Hogyan állítsuk be a kép méretét PDF-ben az Aspose.PDF for .NET használatával](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Hogyan adjunk hozzá képmásolatot PDF-hez az Aspose.PDF for .NET&#58; Átfogó útmutató](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Hogyan nyerjünk ki képinformációkat PDF-ekből az Aspose.PDF for .NET használatával](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Hogyan állítsuk be a kép méretét PDF-ben az Aspose.PDF for .NET használatával](/pdf/hu/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Hogyan adjunk hozzá képmásolatot PDF-hez az Aspose.PDF for .NET&#58; Átfogó útmutató](/pdf/hu/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Hogyan nyerjünk ki képinformációkat PDF-ekből az Aspose.PDF for .NET használatával](/pdf/hu/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

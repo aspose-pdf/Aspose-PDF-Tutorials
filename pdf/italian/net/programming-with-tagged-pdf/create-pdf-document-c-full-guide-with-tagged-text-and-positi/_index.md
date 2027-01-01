@@ -176,5 +176,5 @@ Buon coding!
 
 ## Tutorial correlati
 
-- [Crea documento PDF con Aspose.PDF – Aggiungi pagina, forma e salva](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Crea PDF taggati con Aspose.PDF per .NET&#58; Guida completa per migliorare l'accessibilità e la struttura del documento](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
+- [Crea documento PDF con Aspose.PDF – Aggiungi pagina, forma e salva](/pdf/it/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Crea PDF taggati con Aspose.PDF per .NET&#58; Guida completa per migliorare l'accessibilità e la struttura del documento](/pdf/it/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)

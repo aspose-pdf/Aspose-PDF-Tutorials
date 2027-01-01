@@ -246,6 +246,6 @@ Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn in ra hoàn h�
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với hướng dẫn từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách thiết lập giấy phép Aspose.PDF qua Embedded Resource trong .NET](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
-- [Cách theo dõi tiến độ chuyển đổi PDF với Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-- [Cách thiết lập siêu dữ liệu XMP trong PDF bằng Aspose.PDF](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
+- [Cách thiết lập giấy phép Aspose.PDF qua Embedded Resource trong .NET](/pdf/vi/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
+- [Cách theo dõi tiến độ chuyển đổi PDF với Aspose.PDF cho .NET: Hướng dẫn từng bước](/pdf/vi/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Cách thiết lập siêu dữ liệu XMP trong PDF bằng Aspose.PDF](/pdf/vi/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)

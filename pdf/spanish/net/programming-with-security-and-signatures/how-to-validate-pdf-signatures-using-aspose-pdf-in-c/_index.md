@@ -229,4 +229,4 @@ Ahora sabes **how to validate pdf** archivos con Aspose.PDF para .NET, cómo **r
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo extraer información de la firma PDF usando Aspose.PDF .NET: Guía paso a paso](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Cómo extraer información de la firma PDF usando Aspose.PDF .NET: Guía paso a paso](/pdf/es/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)

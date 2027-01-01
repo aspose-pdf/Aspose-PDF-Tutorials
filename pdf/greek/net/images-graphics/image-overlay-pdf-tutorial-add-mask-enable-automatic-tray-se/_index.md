@@ -271,6 +271,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [Πώς να Προσθέσετε Σφραγίδα Εικόνας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Πώς να Προσθέσετε Κεφαλίδα Εικόνας σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Πώς να Προσθέσετε Υποσέλιδα Εικόνας σε PDFs Χρησιμοποιώντας Aspose.PDF .NET σε C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [Πώς να Προσθέσετε Σφραγίδα Εικόνας σε PDF Χρησιμοποιώντας Aspose.PDF για .NET: Ένας Πλήρης Οδηγός](/pdf/el/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Πώς να Προσθέσετε Κεφαλίδα Εικόνας σε PDFs Χρησιμοποιώντας Aspose.PDF για .NET: Οδηγός Βήμα‑Βήμα](/pdf/el/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Πώς να Προσθέσετε Υποσέλιδα Εικόνας σε PDFs Χρησιμοποιώντας Aspose.PDF .NET σε C#](/pdf/el/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

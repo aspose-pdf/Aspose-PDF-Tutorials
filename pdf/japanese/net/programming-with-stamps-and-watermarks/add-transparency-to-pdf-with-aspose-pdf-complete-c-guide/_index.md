@@ -246,6 +246,6 @@ using (var pdfDocument = new Document(inputPath))
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF .NET を使用して PDF にテキストスタンプを追加する方法：包括的ガイド](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET を使用して PDF にページスタンプを追加する方法：完全ガイド](/pdf/english/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
-- [Aspose.PDF for .NET を使用して PDF にラインオブジェクトを追加する方法：ステップバイステップガイド](/pdf/english/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)
+- [Aspose.PDF .NET を使用して PDF にテキストスタンプを追加する方法：包括的ガイド](/pdf/ja/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET を使用して PDF にページスタンプを追加する方法：完全ガイド](/pdf/ja/net/watermarks-backgrounds/add-page-stamp-aspose-pdf-dotnet-guide/)
+- [Aspose.PDF for .NET を使用して PDF にラインオブジェクトを追加する方法：ステップバイステップガイド](/pdf/ja/net/document-manipulation/add-line-aspose-pdf-dotnet-tutorial/)

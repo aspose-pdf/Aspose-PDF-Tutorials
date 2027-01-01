@@ -193,6 +193,6 @@ Heb je een twist die je wilt delen? Laat een reactie achter, of start een nieuw 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe een tekststempel toevoegen aan PDF‑s met Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Hoe tekststempels toevoegen en uitlijnen in PDF‑s met Aspose.PDF for .NET | Watermerken & Achtergronden](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Hoe een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF for .NET: Een uitgebreide gids](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Hoe een tekststempel toevoegen aan PDF‑s met Aspose.PDF for .NET](/pdf/nl/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Hoe tekststempels toevoegen en uitlijnen in PDF‑s met Aspose.PDF for .NET | Watermerken & Achtergronden](/pdf/nl/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Hoe een afbeeldingstempel toevoegen aan een PDF met Aspose.PDF for .NET: Een uitgebreide gids](/pdf/nl/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

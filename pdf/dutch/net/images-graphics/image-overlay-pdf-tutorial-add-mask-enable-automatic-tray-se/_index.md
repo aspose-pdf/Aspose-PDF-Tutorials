@@ -267,6 +267,6 @@ Heb je meer vragen over Aspose.Pdf of PDF‑afdrukken
 
 ## Wat moet je hierna leren?
 
-- [Hoe een afbeeldingstempel toe te voegen aan een PDF met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Hoe een afbeeldingheader toe te voegen aan PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Hoe afbeeldingvoetteksten toe te voegen aan PDF's met Aspose.PDF .NET in C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [Hoe een afbeeldingstempel toe te voegen aan een PDF met Aspose.PDF voor .NET: Een uitgebreide gids](/pdf/nl/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Hoe een afbeeldingheader toe te voegen aan PDF's met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Hoe afbeeldingvoetteksten toe te voegen aan PDF's met Aspose.PDF .NET in C#](/pdf/nl/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

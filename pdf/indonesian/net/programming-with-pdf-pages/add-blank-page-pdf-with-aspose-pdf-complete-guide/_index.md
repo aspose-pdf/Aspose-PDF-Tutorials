@@ -178,6 +178,6 @@ Ada pertanyaan tentang kasus tepi atau butuh bantuan dengan tata letak PDF terte
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menambahkan Halaman Kosong di Akhir PDF Menggunakan Aspose.PDF untuk .NET | Panduan Langkah demi Langkah](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Menambahkan Pemisah Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
-- [Cara Menambahkan dan Menyesuaikan Nomor Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET | Panduan Manipulasi Dokumen](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Cara Menambahkan Halaman Kosong di Akhir PDF Menggunakan Aspose.PDF untuk .NET | Panduan Langkah demi Langkah](/pdf/id/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Menambahkan Pemisah Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET: Panduan Lengkap](/pdf/id/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Cara Menambahkan dan Menyesuaikan Nomor Halaman dalam PDF Menggunakan Aspose.PDF untuk .NET | Panduan Manipulasi Dokumen](/pdf/id/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)

@@ -239,6 +239,6 @@ If you hit any
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Add Layers To PDF File](/pdf/english/net/programming-with-document/addlayers/)
-- [Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Add Layers To PDF File](/pdf/tr/net/programming-with-document/addlayers/)
+- [Add Colored Line Layers to PDFs Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/tr/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [How to create pdf layers with Aspose.PDF for Java – Step-by-Step Guide](/pdf/tr/java/advanced-features/create-pdf-layers-aspose-java/)

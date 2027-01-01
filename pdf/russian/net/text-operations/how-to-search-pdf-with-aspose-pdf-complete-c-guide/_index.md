@@ -261,6 +261,6 @@ Aspose.Pdf читает логический порядок текста, по �
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Extract Text from Specific Regions in PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [How to Extract PDF Metadata Using Aspose.PDF for .NET (C# Tutorial)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [How to Extract Text from Specific Regions in PDFs Using Aspose.PDF for .NET](/pdf/ru/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET](/pdf/ru/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [How to Extract PDF Metadata Using Aspose.PDF for .NET (C# Tutorial)](/pdf/ru/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

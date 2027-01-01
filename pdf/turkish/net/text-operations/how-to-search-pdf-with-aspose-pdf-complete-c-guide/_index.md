@@ -261,6 +261,6 @@ Zor bir PDF senaryonuz mu var? Aşağıya yorum bırakın, birlikte çözümleye
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.PDF for .NET ile PDF’lerde Belirli Bölgelerden Metin Çıkarma](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [Aspose.PDF for .NET ile PDF’lerde Vurgulanan Metni Çıkarma](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [Aspose.PDF for .NET (C# Tutorial) ile PDF Metaverisini Çıkarma](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET ile PDF’lerde Belirli Bölgelerden Metin Çıkarma](/pdf/tr/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [Aspose.PDF for .NET ile PDF’lerde Vurgulanan Metni Çıkarma](/pdf/tr/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [Aspose.PDF for .NET (C# Tutorial) ile PDF Metaverisini Çıkarma](/pdf/tr/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

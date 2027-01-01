@@ -193,6 +193,6 @@ pdfDocument.Save(outputPath);
 
 Οι παρακάτω εκπαιδευτικές οδηγίες καλύπτουν στενά συνδεδεμένα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να προσθέσετε σφραγίδα σε PDF με Aspose.Pdf – Οδηγός βήμα‑βήμα](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Πώς να προσθέσετε εικόνες σε PDF χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα‑βήμα](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Πώς να αφαιρέσετε γραφικά από PDF χρησιμοποιώντας Aspose.PDF .NET: Πλήρης οδηγός](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Πώς να προσθέσετε σφραγίδα σε PDF με Aspose.Pdf – Οδηγός βήμα‑βήμα](/pdf/el/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Πώς να προσθέσετε εικόνες σε PDF χρησιμοποιώντας Aspose.PDF for .NET: Οδηγός βήμα‑βήμα](/pdf/el/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Πώς να αφαιρέσετε γραφικά από PDF χρησιμοποιώντας Aspose.PDF .NET: Πλήρης οδηγός](/pdf/el/net/images-graphics/remove-graphics-aspose-pdf-net/)

@@ -207,5 +207,5 @@ static void ApplyBatesNumbering(string src, string dst, string prefix, int start
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء مستند PDF C# – إضافة ترقيم بايتس](/pdf/english/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
-- [إضافة ترقيم بايتس PDF – دليل خطوة بخطوة لترقيم صفحات PDF](/pdf/english/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)
+- [إنشاء مستند PDF C# – إضافة ترقيم بايتس](/pdf/ar/net/programming-with-pdf-pages/create-pdf-document-c-add-bates-numbering/)
+- [إضافة ترقيم بايتس PDF – دليل خطوة بخطوة لترقيم صفحات PDF](/pdf/ar/net/programming-with-pdf-pages/add-bates-numbering-pdf-step-by-step-guide-to-number-pdf-pag/)

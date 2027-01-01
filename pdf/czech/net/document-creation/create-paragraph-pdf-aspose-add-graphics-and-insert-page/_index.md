@@ -171,6 +171,6 @@ Neváhejte experimentovat s různými indexy stránek, tvary grafiky a možnostm
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit PDF dokument s Aspose.PDF – Přidat stránku, tvar a uložit](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Jak vytvořit PDF v C# – Přidat stránku, nakreslit obdélník a uložit](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET | Průvodce krok za krokem](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Vytvořit PDF dokument s Aspose.PDF – Přidat stránku, tvar a uložit](/pdf/cs/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Jak vytvořit PDF v C# – Přidat stránku, nakreslit obdélník a uložit](/pdf/cs/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Jak přidat prázdnou stránku na konec PDF pomocí Aspose.PDF pro .NET | Průvodce krok za krokem](/pdf/cs/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)

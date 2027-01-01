@@ -219,6 +219,6 @@ Bon codage!
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer un document PDF avec Aspose.PDF – Ajouter une page, une forme & enregistrer](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Comment ajouter une page vide à la fin d’un PDF avec Aspose.PDF pour .NET | Guide étape par étape](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Comment ajouter un tampon texte à un PDF avec Aspose.PDF .NET&#58; Guide complet](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Créer un document PDF avec Aspose.PDF – Ajouter une page, une forme & enregistrer](/pdf/fr/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Comment ajouter une page vide à la fin d’un PDF avec Aspose.PDF pour .NET | Guide étape par étape](/pdf/fr/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Comment ajouter un tampon texte à un PDF avec Aspose.PDF .NET&#58; Guide complet](/pdf/fr/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

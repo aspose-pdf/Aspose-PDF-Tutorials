@@ -267,5 +267,5 @@ Ekstensi ini memungkinkan Anda membangun pipeline intelijen dokumen end‑to‑e
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara membuat klien OpenAI dan menghasilkan ringkasan PDF dalam C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Cara mengonversi PDF ke ringkasan dengan Aspose.Pdf.AI dalam C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Cara membuat klien OpenAI dan menghasilkan ringkasan PDF dalam C#](/pdf/id/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Cara mengonversi PDF ke ringkasan dengan Aspose.Pdf.AI dalam C#](/pdf/id/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

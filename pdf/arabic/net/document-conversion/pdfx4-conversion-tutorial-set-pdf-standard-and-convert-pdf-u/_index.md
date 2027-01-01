@@ -213,6 +213,6 @@ Console.WriteLine(isCompliant
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [تحويل PDF/A إلى PDF قياسي باستخدام Aspose.PDF .NET : دليل شامل](/pdf/english/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
-- [كيفية تعيين تاريخ انتهاء الصلاحية على ملفات PDF باستخدام Aspose.PDF for .NET (دليل C#)](/pdf/english/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
-- [دليل شامل: تحويل PDF إلى TIFF باستخدام Aspose.PDF .NET لتحويل المستندات بسلاسة](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)
+- [تحويل PDF/A إلى PDF قياسي باستخدام Aspose.PDF .NET : دليل شامل](/pdf/ar/net/conversion-export/convert-pdf-a-standard-pdf-aspose-net/)
+- [كيفية تعيين تاريخ انتهاء الصلاحية على ملفات PDF باستخدام Aspose.PDF for .NET (دليل C#)](/pdf/ar/net/security-permissions/set-pdf-expiry-date-aspose-dotnet/)
+- [دليل شامل: تحويل PDF إلى TIFF باستخدام Aspose.PDF .NET لتحويل المستندات بسلاسة](/pdf/ar/net/conversion-export/convert-pdf-to-tiff-aspose-dotnet-guide/)

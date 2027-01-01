@@ -251,6 +251,6 @@ Document pdfDoc = new Document(inputPath, new LoadOptions { Password = "mySecret
 
 Следующие учебники охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Создать PDF‑документ с Aspose.PDF – добавить страницу, форму и сохранить](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Как добавить и настроить номера страниц в PDF с помощью Aspose.PDF для .NET | Руководство по манипуляции документами](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Как добавить гиперссылки в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)
+- [Создать PDF‑документ с Aspose.PDF – добавить страницу, форму и сохранить](/pdf/ru/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Как добавить и настроить номера страниц в PDF с помощью Aspose.PDF для .NET | Руководство по манипуляции документами](/pdf/ru/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Как добавить гиперссылки в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/ru/net/bookmarks-navigation/add-hyperlinks-pdf-aspose-net-guide/)

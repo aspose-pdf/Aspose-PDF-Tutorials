@@ -266,5 +266,5 @@ Essas extensões permitem construir pipelines de inteligência documental de pon
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Como criar cliente OpenAI e gerar um resumo PDF em C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Como converter PDF em resumo com Aspose.Pdf.AI em C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Como criar cliente OpenAI e gerar um resumo PDF em C#](/pdf/pt/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Como converter PDF em resumo com Aspose.Pdf.AI em C#](/pdf/pt/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

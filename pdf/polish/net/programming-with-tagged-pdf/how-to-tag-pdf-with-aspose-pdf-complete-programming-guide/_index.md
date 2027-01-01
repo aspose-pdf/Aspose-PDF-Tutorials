@@ -263,6 +263,6 @@ Masz własny pomysł, który wypróbowałeś? Podziel się nim w komentarzach lu
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak otagować PDF przy użyciu Aspose.PDF dla Javy – Dostępne PDF](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
-- [Jak otagować PDF w Javie przy użyciu Aspose.PDF: Kompletny przewodnik po dostępności i strukturze](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
-- [Jak tworzyć dostępne PDF z obrazami przy użyciu Aspose.PDF dla Javy](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
+- [Jak otagować PDF przy użyciu Aspose.PDF dla Javy – Dostępne PDF](/pdf/pl/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
+- [Jak otagować PDF w Javie przy użyciu Aspose.PDF: Kompletny przewodnik po dostępności i strukturze](/pdf/pl/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
+- [Jak tworzyć dostępne PDF z obrazami przy użyciu Aspose.PDF dla Javy](/pdf/pl/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)

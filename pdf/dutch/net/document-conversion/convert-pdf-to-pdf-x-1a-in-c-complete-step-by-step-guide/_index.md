@@ -268,6 +268,6 @@ PDF/X‑1A staat transparantie niet toe. De `ConvertErrorAction.Delete`‑vlag f
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF-paginagrootte naar A4 te converteren met Aspose.PDF .NET | Document Manipulation Guide](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [Hoe PDF naar XPS te converteren met Aspose.PDF for .NET: Een ontwikkelaarsgids](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [Hoe PDF-pagina's naar afbeeldingen te converteren met Aspose.PDF for .NET (Stapsgewijze gids)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Hoe PDF-paginagrootte naar A4 te converteren met Aspose.PDF .NET | Document Manipulation Guide](/pdf/nl/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Hoe PDF naar XPS te converteren met Aspose.PDF for .NET: Een ontwikkelaarsgids](/pdf/nl/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [Hoe PDF-pagina's naar afbeeldingen te converteren met Aspose.PDF for .NET (Stapsgewijze gids)](/pdf/nl/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

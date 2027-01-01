@@ -229,6 +229,6 @@ A: 출력 인코딩이 UTF‑8인지 확인하세요(Aspose.Words의 기본값).
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose.PDF를 사용한 C#에서 HTML을 PDF로 변환하기: 완전 가이드](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
-- [Aspose.PDF for .NET을 사용한 PDF를 HTML로 변환하기: 스트림 출력 가이드](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Aspose.PDF를 사용한 .NET에서 사용자 지정 이미지 경로로 PDF를 HTML로 변환하기](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Aspose.PDF를 사용한 C#에서 HTML을 PDF로 변환하기: 완전 가이드](/pdf/ko/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Aspose.PDF for .NET을 사용한 PDF를 HTML로 변환하기: 스트림 출력 가이드](/pdf/ko/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Aspose.PDF를 사용한 .NET에서 사용자 지정 이미지 경로로 PDF를 HTML로 변환하기](/pdf/ko/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)

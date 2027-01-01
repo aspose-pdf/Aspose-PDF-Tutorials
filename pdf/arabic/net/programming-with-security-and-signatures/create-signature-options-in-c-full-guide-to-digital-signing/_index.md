@@ -296,6 +296,6 @@ Signature verified successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [كيفية تغيير لغة توقيع PDF باستخدام Aspose.PDF لـ .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
+- [كيفية تغيير لغة توقيع PDF باستخدام Aspose.PDF لـ .NET](/pdf/ar/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [دورة توقيع رقمي Aspose Pdf .NET (ألمانية)](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [دورة توقيع رقمي Aspose Pdf .NET (فرنسية)](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

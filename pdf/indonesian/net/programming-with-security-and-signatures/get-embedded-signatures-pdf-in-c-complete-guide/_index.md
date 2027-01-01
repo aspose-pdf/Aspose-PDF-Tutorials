@@ -312,5 +312,5 @@ Ada pertanyaan atau mengalami masalah? Tinggalkan komentar di bawah, dan selamat
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Memverifikasi Tanda Tangan PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
-- [Cara Menghapus Tanda Tangan Digital PDF Menggunakan Aspose.PDF .NET | Panduan Lengkap](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [Cara Memverifikasi Tanda Tangan PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/id/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
+- [Cara Menghapus Tanda Tangan Digital PDF Menggunakan Aspose.PDF .NET | Panduan Lengkap](/pdf/id/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

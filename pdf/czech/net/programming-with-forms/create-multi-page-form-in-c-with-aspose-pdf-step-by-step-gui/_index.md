@@ -222,4 +222,4 @@ Máte vlastní tip nebo trik? Zanechte komentář níže a šťastné programov�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Jak přidat a extrahovat PDF formulářová pole pomocí Aspose.PDF pro .NET: Komplexní průvodce](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Jak přidat a extrahovat PDF formulářová pole pomocí Aspose.PDF pro .NET: Komplexní průvodce](/pdf/cs/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)

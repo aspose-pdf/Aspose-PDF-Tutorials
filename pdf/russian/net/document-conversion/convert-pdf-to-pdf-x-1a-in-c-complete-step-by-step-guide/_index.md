@@ -264,6 +264,6 @@ PDF/X‑1A запрещает прозрачность. Флаг `ConvertErrorAc
 
 Следующие учебники охватывают близкие темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Как изменить размер страницы PDF на A4 с помощью Aspose.PDF .NET | Руководство по манипуляции документами](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
-- [Как конвертировать PDF в XPS с помощью Aspose.PDF for .NET: Руководство разработчика](/pdf/english/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
-- [Как конвертировать страницы PDF в изображения с помощью Aspose.PDF for .NET (пошаговое руководство)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Как изменить размер страницы PDF на A4 с помощью Aspose.PDF .NET | Руководство по манипуляции документами](/pdf/ru/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Как конвертировать PDF в XPS с помощью Aspose.PDF for .NET: Руководство разработчика](/pdf/ru/net/conversion-export/convert-pdf-to-xps-aspose-dotnet-guide/)
+- [Как конвертировать страницы PDF в изображения с помощью Aspose.PDF for .NET (пошаговое руководство)](/pdf/ru/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)

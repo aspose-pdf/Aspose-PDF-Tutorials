@@ -196,5 +196,5 @@ Eseguendo il programma stampa il riepilogo in plain‑text sulla console e crea 
 
 Le seguenti guide coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come inizializzare il client OpenAI API in C# con Aspose.Pdf.AI e riassumere PDF con AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Come convertire PDF in riepilogo con Aspose.Pdf.AI in C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Come inizializzare il client OpenAI API in C# con Aspose.Pdf.AI e riassumere PDF con AI](/pdf/it/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Come convertire PDF in riepilogo con Aspose.Pdf.AI in C#](/pdf/it/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

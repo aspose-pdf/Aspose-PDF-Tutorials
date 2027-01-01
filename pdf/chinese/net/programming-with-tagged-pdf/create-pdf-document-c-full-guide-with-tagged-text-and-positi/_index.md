@@ -174,5 +174,5 @@ using (var doc = new Document())
 
 ## 相关教程
 
-- [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [使用 Aspose.PDF for .NET 创建标签 PDF&#58; 提升可访问性和文档结构的完整指南](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)
+- [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/zh/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [使用 Aspose.PDF for .NET 创建标签 PDF&#58; 提升可访问性和文档结构的完整指南](/pdf/zh/net/advanced-features/create-tagged-pdfs-aspose-pdf-dotnet/)

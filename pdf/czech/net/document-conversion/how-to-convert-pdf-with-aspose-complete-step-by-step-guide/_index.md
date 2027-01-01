@@ -202,6 +202,6 @@ Vyzkoušejte to ve svém projektu — zaměňte cesty k souborům, upravte cí
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Jak převést PDF do XML pomocí Aspose.PDF pro Java: průvodce krok za krokem](/pdf/english/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
-- [Jak převést PDF do Excelu pomocí Aspose.PDF pro Java | průvodce krok za krokem](/pdf/english/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
-- [Jak převést PDF do EMF pomocí Aspose.PDF pro Java: komplexní průvodce](/pdf/english/java/conversion-export/convert-pdf-to-emf-aspose-java/)
+- [Jak převést PDF do XML pomocí Aspose.PDF pro Java: průvodce krok za krokem](/pdf/cs/java/conversion-export/convert-pdfs-xml-aspose-pdf-java-guide/)
+- [Jak převést PDF do Excelu pomocí Aspose.PDF pro Java | průvodce krok za krokem](/pdf/cs/java/conversion-export/convert-pdf-excel-aspose-java-tutorial/)
+- [Jak převést PDF do EMF pomocí Aspose.PDF pro Java: komplexní průvodce](/pdf/cs/java/conversion-export/convert-pdf-to-emf-aspose-java/)

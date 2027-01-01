@@ -273,5 +273,5 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれており、API の追加機能を習得したり、代替実装アプローチを探求したりするのに役立ちます。
 
-- [Aspose.PDF for .NET でタグ付き PDF を作成 – アクセシビリティと文書構造を強化する完全ガイド](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Aspose.PDF .NET を使用して PDF ページサイズを A4 に変換する方法 | ドキュメント操作ガイド](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Aspose.PDF for .NET でタグ付き PDF を作成 – アクセシビリティと文書構造を強化する完全ガイド](/pdf/ja/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [Aspose.PDF .NET を使用して PDF ページサイズを A4 に変換する方法 | ドキュメント操作ガイド](/pdf/ja/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)

@@ -237,6 +237,6 @@ If you hit any
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة من الكود مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إضافة طبقات إلى ملف PDF](/pdf/english/net/programming-with-document/addlayers/)
-- [إضافة طبقات خطوط ملونة إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [كيفية إنشاء طبقات PDF باستخدام Aspose.PDF لـ Java – دليل خطوة بخطوة](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [إضافة طبقات إلى ملف PDF](/pdf/ar/net/programming-with-document/addlayers/)
+- [إضافة طبقات خطوط ملونة إلى ملفات PDF باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/ar/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [كيفية إنشاء طبقات PDF باستخدام Aspose.PDF لـ Java – دليل خطوة بخطوة](/pdf/ar/java/advanced-features/create-pdf-layers-aspose-java/)

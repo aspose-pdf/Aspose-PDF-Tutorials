@@ -204,6 +204,6 @@ Siap mengamankan PDF Anda? Implementasikan kode, ganti logika penandatanganan pl
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Memverifikasi Tanda Tangan di PDF menggunakan C# – Panduan Lengkap Aspose](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Validasi Tanda Tangan Digital PDF di C# – Panduan Lengkap Aspose-Pdf](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [Cara Memverifikasi Tanda Tangan di PDF menggunakan C# – Panduan Lengkap Aspose](/pdf/id/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah](/pdf/id/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Validasi Tanda Tangan Digital PDF di C# – Panduan Lengkap Aspose-Pdf](/pdf/id/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

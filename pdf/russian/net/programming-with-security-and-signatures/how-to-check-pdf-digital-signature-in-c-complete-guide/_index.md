@@ -254,6 +254,6 @@ Thumbprint: A1B2C3D4E5F60718293A...
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как извлечь информацию о подписи PDF с помощью Aspose.PDF .NET: пошаговое руководство](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Как извлечь изображения из полей подписи PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
+- [Как извлечь информацию о подписи PDF с помощью Aspose.PDF .NET: пошаговое руководство](/pdf/ru/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Как извлечь изображения из полей подписи PDF с помощью Aspose.PDF for .NET: пошаговое руководство](/pdf/ru/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Учебник по цифровой подписи Aspose Pdf Net](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

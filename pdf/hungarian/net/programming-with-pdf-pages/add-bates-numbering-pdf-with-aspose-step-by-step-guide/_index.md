@@ -260,6 +260,6 @@ Next steps you might explore:
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan adjunk hozzá és testre szabjuk az oldalszámokat PDF-ekben az Aspose.PDF for .NET használatával | Dokumentumkezelési útmutató](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Hogyan adjunk hozzá egy üres oldalt egy PDF végéhez az Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [PDF dokumentum létrehozása az Aspose.PDF‑vel – oldal, alakzat hozzáadása és mentés](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Hogyan adjunk hozzá és testre szabjuk az oldalszámokat PDF-ekben az Aspose.PDF for .NET használatával | Dokumentumkezelési útmutató](/pdf/hu/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Hogyan adjunk hozzá egy üres oldalt egy PDF végéhez az Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/hu/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [PDF dokumentum létrehozása az Aspose.PDF‑vel – oldal, alakzat hozzáadása és mentés](/pdf/hu/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

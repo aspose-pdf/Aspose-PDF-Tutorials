@@ -248,6 +248,6 @@ catch (FileNotFoundException ex)
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
-- [How to Set Up Aspose.PDF License via Embedded Resource in .NET](/pdf/english/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
-- [How to Track PDF Conversion Progress with Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
-- [How to Set Up XMP Metadata in a PDF Using Aspose.PDF](/pdf/english/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)
+- [How to Set Up Aspose.PDF License via Embedded Resource in .NET](/pdf/el/net/getting-started/setting-up-aspose-pdf-license-embedded-resource/)
+- [How to Track PDF Conversion Progress with Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/el/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [How to Set Up XMP Metadata in a PDF Using Aspose.PDF](/pdf/el/net/metadata-document-info/setup-xmp-metadata-aspose-pdf-dotnet/)

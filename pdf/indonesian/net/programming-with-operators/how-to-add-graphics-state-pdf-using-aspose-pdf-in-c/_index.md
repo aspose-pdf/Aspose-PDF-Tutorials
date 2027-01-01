@@ -193,6 +193,6 @@ Silakan bereksperimen dengan nilai opacity berbeda, blend mode, dan ruang lingku
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Menambahkan Stempel ke PDF dengan Aspose.Pdf – Panduan Langkah‑per‑Langkah](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Cara Menambahkan Gambar ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah‑per‑Langkah](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Cara Menghapus Grafik dari PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Cara Menambahkan Stempel ke PDF dengan Aspose.Pdf – Panduan Langkah‑per‑Langkah](/pdf/id/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Cara Menambahkan Gambar ke PDF Menggunakan Aspose.PDF untuk .NET&#58; Panduan Langkah‑per‑Langkah](/pdf/id/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Cara Menghapus Grafik dari PDF Menggunakan Aspose.PDF .NET&#58; Panduan Lengkap](/pdf/id/net/images-graphics/remove-graphics-aspose-pdf-net/)

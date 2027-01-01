@@ -269,6 +269,6 @@ Hast du weitere Fragen zu Aspose.Pdf oder dem PDF‑Druck
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um dir zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in deinen eigenen Projekten zu erkunden.
 
-- [Wie man einen Bildstempel zu einem PDF mit Aspose.PDF für .NET hinzufügt: Ein umfassender Leitfaden](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Wie man einen Bildkopf zu PDFs mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Wie man Bildfußzeilen zu PDFs mit Aspose.PDF .NET in C# hinzufügt](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [Wie man einen Bildstempel zu einem PDF mit Aspose.PDF für .NET hinzufügt: Ein umfassender Leitfaden](/pdf/de/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Wie man einen Bildkopf zu PDFs mit Aspose.PDF für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Wie man Bildfußzeilen zu PDFs mit Aspose.PDF .NET in C# hinzufügt](/pdf/de/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

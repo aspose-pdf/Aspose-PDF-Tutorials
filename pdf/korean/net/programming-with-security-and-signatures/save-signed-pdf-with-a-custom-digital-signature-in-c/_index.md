@@ -202,6 +202,6 @@ PDF를 안전하게 보호할 준비가 되셨나요? 코드를 구현하고 자
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움을 줍니다.
 
-- [C#를 사용한 PDF 서명 검증 방법 – 완전한 Aspose 가이드](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [Aspose.PDF .NET을 이용한 PDF 서명 정보 추출 – 단계별 가이드](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [C#에서 디지털 서명 PDF 검증 – 완전한 Aspose-Pdf 가이드](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [C#를 사용한 PDF 서명 검증 방법 – 완전한 Aspose 가이드](/pdf/ko/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [Aspose.PDF .NET을 이용한 PDF 서명 정보 추출 – 단계별 가이드](/pdf/ko/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [C#에서 디지털 서명 PDF 검증 – 완전한 Aspose-Pdf 가이드](/pdf/ko/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

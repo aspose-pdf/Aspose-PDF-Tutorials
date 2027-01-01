@@ -202,6 +202,6 @@ Nedan är det kompletta programmet som innehåller alla bästa praxis vi har dis
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man reparerar PDF-filer – Komplett C#-guide med Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [Hur man slår ihop PDF-filer med Aspose.PDF för .NET: Strömsammanfogning och bevarande av logisk struktur](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [Hur man lägger till PDF-filer med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [Hur man reparerar PDF-filer – Komplett C#-guide med Aspose.Pdf](/pdf/sv/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [Hur man slår ihop PDF-filer med Aspose.PDF för .NET: Strömsammanfogning och bevarande av logisk struktur](/pdf/sv/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [Hur man lägger till PDF-filer med Aspose.PDF för .NET: En omfattande guide](/pdf/sv/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

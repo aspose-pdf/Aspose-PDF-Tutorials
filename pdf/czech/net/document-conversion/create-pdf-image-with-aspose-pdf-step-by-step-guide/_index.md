@@ -202,6 +202,6 @@ Jste připraveni na další výzvu? Zkuste vytvořit PDF report, který kombinuj
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvoření PDF dokumentu s Aspose.PDF – Přidání stránky, tvaru a uložení](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Jak přidat obrázkový razítko do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Jak přidat obrázkovou hlavičku do PDF pomocí Aspose.PDF pro .NET: Krok za krokem](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Vytvoření PDF dokumentu s Aspose.PDF – Přidání stránky, tvaru a uložení](/pdf/cs/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Jak přidat obrázkový razítko do PDF pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/cs/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Jak přidat obrázkovou hlavičku do PDF pomocí Aspose.PDF pro .NET: Krok za krokem](/pdf/cs/net/images-graphics/add-image-header-pdf-aspose-dotnet/)

@@ -316,6 +316,6 @@ Signature verified successfully.
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式。每个资源都包含完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.PDF for .NET 更改 PDF 签名语言](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
+- [如何使用 Aspose.PDF for .NET 更改 PDF 签名语言](/pdf/zh/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Aspose Pdf .NET 数字签名教程（德语）](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Aspose Pdf .NET 数字签名教程（法语）](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

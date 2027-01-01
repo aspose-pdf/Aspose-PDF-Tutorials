@@ -238,5 +238,5 @@ class Program
 
 Následující tutoriály pokrývají úzce související témata, která navazují na techniky předvedené v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak vytvořit vlastní tabulky v PDF pomocí Aspose.PDF .NET](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [Jak vytvořit vlastní tabulky v PDF pomocí Aspose.PDF .NET](/pdf/cs/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Vytvořit vlastní PDF razítka Aspose Pdf Net](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

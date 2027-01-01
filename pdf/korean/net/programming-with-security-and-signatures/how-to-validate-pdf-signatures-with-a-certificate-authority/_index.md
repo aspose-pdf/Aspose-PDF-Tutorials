@@ -246,4 +246,4 @@ bool ValidateWithCache(Signature signature, string caUrl)
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [How to Verify PDF Signature in C# – Complete Guide](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)
+- [How to Verify PDF Signature in C# – Complete Guide](/pdf/ko/net/programming-with-security-and-signatures/how-to-verify-pdf-signature-in-c-complete-guide/)

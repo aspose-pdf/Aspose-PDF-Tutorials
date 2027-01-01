@@ -282,6 +282,6 @@ Ahora puedes **convertir PDF a HTML**, **guardar PDF como HTML**, y ajustar el p
 
 Los tutoriales siguientes tratan temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques alternativos en tus propios proyectos.
 
-- [Convertir PDF a HTML usando Aspose.PDF para .NET: Guía de salida de flujo](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Convertir PDF a HTML con Aspose.PDF para .NET: Conservar fuentes en formatos TTF y WOFF](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
-- [Convertir HTML a PDF en C# usando Aspose.PDF: Guía completa](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Convertir PDF a HTML usando Aspose.PDF para .NET: Guía de salida de flujo](/pdf/es/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Convertir PDF a HTML con Aspose.PDF para .NET: Conservar fuentes en formatos TTF y WOFF](/pdf/es/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
+- [Convertir HTML a PDF en C# usando Aspose.PDF: Guía completa](/pdf/es/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)

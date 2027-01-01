@@ -208,6 +208,6 @@ Powodzenia w kodowaniu i niech Twoje PDF‑y będą zawsze piękne i dostępne!
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak tworzyć oznaczone PDF‑y z obrazami w .NET przy użyciu Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [Jak tworzyć oznaczone PDF‑y z Aspose.PDF for .NET: Zaawansowany przewodnik](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [Jak tworzyć oznaczone PDF‑y z Aspose.PDF for .NET: Zwiększ dostępność](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Jak tworzyć oznaczone PDF‑y z obrazami w .NET przy użyciu Aspose.PDF](/pdf/pl/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [Jak tworzyć oznaczone PDF‑y z Aspose.PDF for .NET: Zaawansowany przewodnik](/pdf/pl/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [Jak tworzyć oznaczone PDF‑y z Aspose.PDF for .NET: Zwiększ dostępność](/pdf/pl/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

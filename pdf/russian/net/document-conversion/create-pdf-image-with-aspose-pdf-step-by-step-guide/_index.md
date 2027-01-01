@@ -190,6 +190,6 @@ Happy coding, and may your PDFs always look sharp!
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Создать PDF‑документ с Aspose.PDF – добавить страницу, форму и сохранить](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Как добавить заголовок‑изображение в PDF с помощью Aspose.PDF для .NET: Пошаговое руководство](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Создать PDF‑документ с Aspose.PDF – добавить страницу, форму и сохранить](/pdf/ru/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/ru/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Как добавить заголовок‑изображение в PDF с помощью Aspose.PDF для .NET: Пошаговое руководство](/pdf/ru/net/images-graphics/add-image-header-pdf-aspose-dotnet/)

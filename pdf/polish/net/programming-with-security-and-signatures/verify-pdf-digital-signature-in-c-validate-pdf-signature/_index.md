@@ -224,5 +224,5 @@ Miłego kodowania i niech Twoje PDF‑y będą godne zaufania!
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [zweryfikuj podpis PDF w C# – Kompletny przewodnik po walidacji cyfrowego podpisu PDF](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [zweryfikuj podpis PDF w C# – Kompletny przewodnik po walidacji cyfrowego podpisu PDF](/pdf/pl/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
 - [Aspose Pdf Net Weryfikacja cyfrowego podpisu](/pdf/german/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

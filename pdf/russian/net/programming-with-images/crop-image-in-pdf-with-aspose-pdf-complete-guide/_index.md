@@ -252,6 +252,6 @@ namespace CropImageInPdfDemo
 
 Следующие руководства охватывают тесно связанные темы, опирающиеся на техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как задать размер изображения в PDF с помощью Aspose.PDF для .NET](/pdf/english/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
-- [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Как извлечь информацию об изображениях из PDF с помощью Aspose.PDF для .NET](/pdf/english/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)
+- [Как задать размер изображения в PDF с помощью Aspose.PDF для .NET](/pdf/ru/net/images-graphics/set-image-size-pdf-aspose-dotnet/)
+- [Как добавить штамп‑изображение в PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/ru/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Как извлечь информацию об изображениях из PDF с помощью Aspose.PDF для .NET](/pdf/ru/net/images-graphics/extract-image-info-pdf-aspose-pdf-net/)

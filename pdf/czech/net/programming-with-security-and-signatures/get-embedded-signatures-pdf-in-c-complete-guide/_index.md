@@ -309,5 +309,5 @@ Máte otázky nebo narazíte na problém? Zanechte komentář níže a šťastn�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Jak ověřit PDF podpisy pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/english/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
-- [Jak odstranit digitální podpisy PDF pomocí Aspose.PDF .NET | Kompletní průvodce](/pdf/english/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)
+- [Jak ověřit PDF podpisy pomocí Aspose.PDF pro .NET: Kompletní průvodce](/pdf/cs/net/digital-signatures/verify-pdf-signatures-aspose-pdf-net/)
+- [Jak odstranit digitální podpisy PDF pomocí Aspose.PDF .NET | Kompletní průvodce](/pdf/cs/net/digital-signatures/remove-pdf-digital-signatures-aspose-pdf-net/)

@@ -201,6 +201,6 @@ openssl pkcs7 -inform DER -in SignedDocument.p7s -print_certs -noout
 
 ## 相关教程
 
-- [使用 Aspose.PDF Java 创建交互式 PDF 表单：完整指南](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
+- [使用 Aspose.PDF Java 创建交互式 PDF 表单：完整指南](/pdf/zh/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Aspose Pdf Net 创建自定义 PDF 水印](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Aspose Pdf Dot Net 在 PDF 中创建自定义表格](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)

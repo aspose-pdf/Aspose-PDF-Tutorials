@@ -261,6 +261,6 @@ Tem um cenário de PDF complicado que está lhe dando dor de cabeça? Deixe um c
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [How to Extract Text from Specific Regions in PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
-- [How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET](/pdf/english/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
-- [How to Extract PDF Metadata Using Aspose.PDF for .NET (C# Tutorial)](/pdf/english/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)
+- [How to Extract Text from Specific Regions in PDFs Using Aspose.PDF for .NET](/pdf/pt/net/text-operations/extract-text-specific-region-aspose-pdf-net/)
+- [How to Extract Highlighted Text from PDFs Using Aspose.PDF for .NET](/pdf/pt/net/text-operations/extract-highlighted-text-aspose-pdf-net/)
+- [How to Extract PDF Metadata Using Aspose.PDF for .NET (C# Tutorial)](/pdf/pt/net/metadata-document-info/extract-pdf-metadata-aspose-pdf-dotnet/)

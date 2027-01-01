@@ -239,6 +239,6 @@ Selamat coding, dan jangan ragu meninggalkan komentar jika Anda menemui kendala!
 
 Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [PDF ke HTML dengan Aspose.PDF .NET: Simpan Gambar sebagai PNG Eksternal](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Konversi PDF ke HTML di .NET dengan Jalur Gambar Kustom Menggunakan Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-- [Panduan Komprehensif: Konversi PDF ke HTML Menggunakan Aspose.PDF .NET dengan Strategi Kustom](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
+- [PDF ke HTML dengan Aspose.PDF .NET: Simpan Gambar sebagai PNG Eksternal](/pdf/id/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
+- [Konversi PDF ke HTML di .NET dengan Jalur Gambar Kustom Menggunakan Aspose.PDF](/pdf/id/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Panduan Komprehensif: Konversi PDF ke HTML Menggunakan Aspose.PDF .NET dengan Strategi Kustom](/pdf/id/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)

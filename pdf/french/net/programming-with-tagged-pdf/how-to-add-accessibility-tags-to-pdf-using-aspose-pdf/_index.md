@@ -257,6 +257,6 @@ L’exécution du programme produit `tagged_out.pdf`, un PDF qui contient mainte
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Créer des PDF balisés avec Aspose.PDF pour .NET : Guide complet pour améliorer l’accessibilité et la structure des documents](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Créer et gérer des PDF balisés avec Aspose.PDF pour .NET : Améliorer l’accessibilité et le SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET : Améliorer l’accessibilité PDF grâce au balisage](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [Créer des PDF balisés avec Aspose.PDF pour .NET : Guide complet pour améliorer l’accessibilité et la structure des documents](/pdf/fr/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [Créer et gérer des PDF balisés avec Aspose.PDF pour .NET : Améliorer l’accessibilité et le SEO](/pdf/fr/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET : Améliorer l’accessibilité PDF grâce au balisage](/pdf/fr/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

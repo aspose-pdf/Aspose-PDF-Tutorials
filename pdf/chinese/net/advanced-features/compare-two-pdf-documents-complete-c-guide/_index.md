@@ -251,6 +251,6 @@ class PdfDiffDemo
 
 以下教程与本指南紧密相关，进一步深化本章节展示的技术。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能或在项目中尝试替代实现方案。
 
-- [如何使用 Aspose.PDF for .NET 创建多层 PDF：完整指南](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-- [如何使用 Aspose.PDF for .NET 追加多个 PDF 文件：分步指南](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
-- [如何使用 Aspose.PDF for .NET 更改 PDF 密码：轻松保护文档](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
+- [如何使用 Aspose.PDF for .NET 创建多层 PDF：完整指南](/pdf/zh/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [如何使用 Aspose.PDF for .NET 追加多个 PDF 文件：分步指南](/pdf/zh/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
+- [如何使用 Aspose.PDF for .NET 更改 PDF 密码：轻松保护文档](/pdf/zh/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)

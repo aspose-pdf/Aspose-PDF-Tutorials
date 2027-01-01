@@ -276,5 +276,5 @@ Jó kódolást, és élvezze a nehéz PDF‑ek tömör, megosztható összefogla
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsék a további API‑funkciók elsajátítását és alternatív megvalósítási megközelítések felfedezését saját projektjeiben.
 
-- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [How to Create Tagged PDFs with Aspose.PDF for .NET&#58; An Advanced Guide](/pdf/hu/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [How to Create a PDF Portfolio Using Aspose.PDF for .NET&#58; A Comprehensive Guide](/pdf/hu/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

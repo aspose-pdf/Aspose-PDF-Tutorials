@@ -204,6 +204,6 @@ Hieronder staat het volledige, kant‑en‑klare programma. Het compileert met .
 
 ## Gerelateerde tutorials
 
-- [Maak interactieve PDF‑formulieren met Aspose.PDF Java: Een uitgebreide gids](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
+- [Maak interactieve PDF‑formulieren met Aspose.PDF Java: Een uitgebreide gids](/pdf/nl/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Maak aangepaste PDF‑stempels Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Maak aangepaste tabellen in PDF's Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)

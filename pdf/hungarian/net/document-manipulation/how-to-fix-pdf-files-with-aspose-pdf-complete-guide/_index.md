@@ -272,6 +272,6 @@ namespace PdfRepairFullDemo
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan javítsuk a PDF fájlokat – Teljes C# útmutató Aspose.Pdf segítségével](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [PDF fájlok egyesítése Aspose.PDF for .NET: adatfolyam összefűzés és logikai struktúra megőrzése](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [PDF fájlok hozzáfűzése Aspose.PDF for .NET: átfogó útmutató](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [Hogyan javítsuk a PDF fájlokat – Teljes C# útmutató Aspose.Pdf segítségével](/pdf/hu/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [PDF fájlok egyesítése Aspose.PDF for .NET: adatfolyam összefűzés és logikai struktúra megőrzése](/pdf/hu/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [PDF fájlok hozzáfűzése Aspose.PDF for .NET: átfogó útmutató](/pdf/hu/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

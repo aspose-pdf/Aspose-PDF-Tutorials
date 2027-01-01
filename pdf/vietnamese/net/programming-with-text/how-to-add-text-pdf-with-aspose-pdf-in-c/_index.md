@@ -199,6 +199,6 @@ Sẵn sàng khám phá thêm? Hãy thử thêm hình ảnh, vẽ hình dạng, h
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Thêm Dấu Văn Bản vào PDF bằng Aspose.PDF .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Cách Xoay Văn Bản trong PDF bằng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Thêm, Chỉnh sửa và Trích xuất Văn Bản bằng Aspose.PDF cho .NET](/pdf/english/net/programming-with-text/)
+- [Cách Thêm Dấu Văn Bản vào PDF bằng Aspose.PDF .NET: Hướng Dẫn Toàn Diện](/pdf/vi/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Cách Xoay Văn Bản trong PDF bằng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/vi/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Thêm, Chỉnh sửa và Trích xuất Văn Bản bằng Aspose.PDF cho .NET](/pdf/vi/net/programming-with-text/)

@@ -238,6 +238,6 @@ Nyugodtan módosítsd a kódot, tegyél fel kérdéseket a megjegyzésekben, vag
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
-- [Üres oldal beszúrása PDF‑be Aspose.PDF .NET&#58; Átfogó útmutató](/pdf/english/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
-- [Üres oldal hozzáadása PDF végéhez Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Oldaltörések hozzáadása PDF‑hez Aspose.PDF for .NET&#58; Teljes útmutató](/pdf/english/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)
+- [Üres oldal beszúrása PDF‑be Aspose.PDF .NET&#58; Átfogó útmutató](/pdf/hu/net/document-manipulation/aspose-pdf-net-insert-empty-page/)
+- [Üres oldal hozzáadása PDF végéhez Aspose.PDF for .NET használatával | Lépésről‑lépésre útmutató](/pdf/hu/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Oldaltörések hozzáadása PDF‑hez Aspose.PDF for .NET&#58; Teljes útmutató](/pdf/hu/net/document-manipulation/add-page-breaks-pdf-aspose-dotnet/)

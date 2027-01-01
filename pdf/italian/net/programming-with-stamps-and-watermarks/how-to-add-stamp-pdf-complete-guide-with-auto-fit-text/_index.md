@@ -191,6 +191,6 @@ Hai un'idea da condividere? Lascia un commento, o avvia un nuovo progetto e lasc
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come aggiungere un timbro di testo ai PDF usando Aspose.PDF per .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Come aggiungere e allineare timbri di testo nei PDF usando Aspose.PDF per .NET | Filigrane e sfondi](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Come aggiungere un timbro immagine a un PDF usando Aspose.PDF per .NET: Guida completa](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Come aggiungere un timbro di testo ai PDF usando Aspose.PDF per .NET](/pdf/it/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Come aggiungere e allineare timbri di testo nei PDF usando Aspose.PDF per .NET | Filigrane e sfondi](/pdf/it/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Come aggiungere un timbro immagine a un PDF usando Aspose.PDF per .NET: Guida completa](/pdf/it/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

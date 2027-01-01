@@ -191,6 +191,6 @@ Punya variasi yang ingin Anda bagikan? Tinggalkan komentar, atau buat proyek bar
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Menambahkan Text Stamp ke PDF Menggunakan Aspose.PDF untuk .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Cara Menambahkan dan Menyelaraskan Text Stamp di PDF Menggunakan Aspose.PDF untuk .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Cara Menambahkan Image Stamp ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Cara Menambahkan Text Stamp ke PDF Menggunakan Aspose.PDF untuk .NET](/pdf/id/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Cara Menambahkan dan Menyelaraskan Text Stamp di PDF Menggunakan Aspose.PDF untuk .NET | Watermarks & Backgrounds](/pdf/id/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Cara Menambahkan Image Stamp ke PDF Menggunakan Aspose.PDF untuk .NET: Panduan Komprehensif](/pdf/id/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

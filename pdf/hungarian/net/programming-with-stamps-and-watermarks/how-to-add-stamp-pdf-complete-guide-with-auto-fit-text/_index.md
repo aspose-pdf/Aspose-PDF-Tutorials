@@ -192,6 +192,6 @@ Van egy saját megoldása, amit meg szeretne osztani? Írjon kommentet, vagy ind
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeiben.
 
-- [Hogyan adjon hozzá szövegpecsétet PDF-ekhez az Aspose.PDF for .NET használatával](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Hogyan adjon hozzá és igazítson szövegpecséteket PDF-ekhez az Aspose.PDF for .NET használatával | Vízjelek és háttér](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Hogyan adjon hozzá képecséttel PDF-et az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Hogyan adjon hozzá szövegpecsétet PDF-ekhez az Aspose.PDF for .NET használatával](/pdf/hu/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Hogyan adjon hozzá és igazítson szövegpecséteket PDF-ekhez az Aspose.PDF for .NET használatával | Vízjelek és háttér](/pdf/hu/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Hogyan adjon hozzá képecséttel PDF-et az Aspose.PDF for .NET használatával: Átfogó útmutató](/pdf/hu/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

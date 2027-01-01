@@ -241,5 +241,5 @@ Viel Spaß beim Programmieren, und mögen all Ihre PDFs sicher signiert bleiben!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF‑Signatur in C# verifizieren – Vollständiger Leitfaden zur Validierung digitaler PDF‑Signaturen](/pdf/english/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [PDF‑Signaturinformationen mit Aspose.PDF .NET extrahieren: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [PDF‑Signatur in C# verifizieren – Vollständiger Leitfaden zur Validierung digitaler PDF‑Signaturen](/pdf/de/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
+- [PDF‑Signaturinformationen mit Aspose.PDF .NET extrahieren: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)

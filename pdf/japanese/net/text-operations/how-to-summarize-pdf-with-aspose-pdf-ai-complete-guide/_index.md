@@ -260,6 +260,6 @@ AI を使って **PDF を要約する方法** が分かったので、関連ト�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Aspose.PDF .NET を使用した PDF ページプロパティの抽出方法: ステップバイステップガイド](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [Aspose.PDF for .NET を使用した PDF から画像を抽出する方法: ステップバイステップガイド](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [Aspose.PDF for .NET を使用した PDF からハイパーリンクを抽出する方法: ステップバイステップガイド](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET を使用した PDF ページプロパティの抽出方法: ステップバイステップガイド](/pdf/ja/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [Aspose.PDF for .NET を使用した PDF から画像を抽出する方法: ステップバイステップガイド](/pdf/ja/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [Aspose.PDF for .NET を使用した PDF からハイパーリンクを抽出する方法: ステップバイステップガイド](/pdf/ja/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

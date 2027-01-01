@@ -261,6 +261,6 @@ class Program
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre szaggatott vonalakat PDF‑ekben az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/english/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
-- [Hogyan távolítsunk el grafikákat PDF‑ekből az Aspose.PDF .NET segítségével: Teljes útmutató](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
-- [Hogyan hozzunk létre több rétegű PDF‑eket az Aspose.PDF for .NET segítségével: Átfogó útmutató](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Hogyan hozzunk létre szaggatott vonalakat PDF‑ekben az Aspose.PDF for .NET segítségével: Lépésről‑lépésre útmutató](/pdf/hu/net/images-graphics/create-dashed-lines-aspose-pdf-net/)
+- [Hogyan távolítsunk el grafikákat PDF‑ekből az Aspose.PDF .NET segítségével: Teljes útmutató](/pdf/hu/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Hogyan hozzunk létre több rétegű PDF‑eket az Aspose.PDF for .NET segítségével: Átfogó útmutató](/pdf/hu/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)

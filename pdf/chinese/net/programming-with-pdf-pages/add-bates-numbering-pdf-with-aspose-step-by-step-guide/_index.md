@@ -256,6 +256,6 @@ Document pdfDocument = new Document("input.pdf");
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整的可运行代码示例和逐步解释。
 
-- [如何使用 Aspose.PDF for .NET 为 PDF 添加和自定义页码 | 文档操作指南](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [如何使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页 | 步骤指南](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [如何使用 Aspose.PDF for .NET 为 PDF 添加和自定义页码 | 文档操作指南](/pdf/zh/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [如何使用 Aspose.PDF for .NET 在 PDF 末尾添加空白页 | 步骤指南](/pdf/zh/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [使用 Aspose.PDF 创建 PDF 文档 – 添加页面、形状并保存](/pdf/zh/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

@@ -202,6 +202,6 @@ Aspose.Pdf와 C#을 사용해 **PDF 이미지 만들기** 전체 과정을 단�
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함합니다.
 
-- [Aspose.PDF로 PDF 문서 만들기 – 페이지 추가, 도형 삽입 및 저장](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Aspose.PDF for .NET을 사용해 PDF에 이미지 스탬프 추가하기: 종합 가이드](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET을 사용해 PDF에 이미지 헤더 추가하기: 단계별 가이드](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Aspose.PDF로 PDF 문서 만들기 – 페이지 추가, 도형 삽입 및 저장](/pdf/ko/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Aspose.PDF for .NET을 사용해 PDF에 이미지 스탬프 추가하기: 종합 가이드](/pdf/ko/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET을 사용해 PDF에 이미지 헤더 추가하기: 단계별 가이드](/pdf/ko/net/images-graphics/add-image-header-pdf-aspose-dotnet/)

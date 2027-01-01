@@ -248,6 +248,6 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Как цифрово подписать PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [Как цифрово подписать PDF с отметками времени, используя Aspose.PDF .NET | Руководство по безопасности и разрешениям](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [Цифровая подпись PDF с пользовательским внешним видом с помощью Aspose.PDF для .NET: Пошаговое руководство](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [Как цифрово подписать PDF с помощью Aspose.PDF для .NET: Полное руководство](/pdf/ru/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [Как цифрово подписать PDF с отметками времени, используя Aspose.PDF .NET | Руководство по безопасности и разрешениям](/pdf/ru/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [Цифровая подпись PDF с пользовательским внешним видом с помощью Aspose.PDF для .NET: Пошаговое руководство](/pdf/ru/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

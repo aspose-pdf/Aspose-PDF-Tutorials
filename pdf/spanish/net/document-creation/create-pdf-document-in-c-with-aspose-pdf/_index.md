@@ -219,6 +219,6 @@ A continuación, explora temas relacionados como **agregar imágenes a pdf**, **
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Crear documento PDF con Aspose.PDF – Agregar página, forma y guardar](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Cómo agregar una página vacía al final de un PDF usando Aspose.PDF para .NET | Guía paso a paso](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Cómo agregar una marca de texto a PDF usando Aspose.PDF .NET: Guía completa](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Crear documento PDF con Aspose.PDF – Agregar página, forma y guardar](/pdf/es/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Cómo agregar una página vacía al final de un PDF usando Aspose.PDF para .NET | Guía paso a paso](/pdf/es/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Cómo agregar una marca de texto a PDF usando Aspose.PDF .NET: Guía completa](/pdf/es/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

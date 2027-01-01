@@ -269,6 +269,6 @@ Masz więcej pytań o Aspose.Pdf lub drukowanie PDF?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Jak dodać pieczątkę obrazu do PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Jak dodać nagłówek obrazu do PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Jak dodać stopki obrazu do PDF przy użyciu Aspose.PDF .NET w C#](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [Jak dodać pieczątkę obrazu do PDF przy użyciu Aspose.PDF dla .NET: Kompletny przewodnik](/pdf/pl/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Jak dodać nagłówek obrazu do PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/pl/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Jak dodać stopki obrazu do PDF przy użyciu Aspose.PDF .NET w C#](/pdf/pl/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

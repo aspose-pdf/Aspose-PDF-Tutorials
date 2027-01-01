@@ -241,6 +241,6 @@ Wenn Sie dabei auf Probleme stoßen…
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten erkunden können.
 
-- [Ebenen zu PDF‑Datei hinzufügen](/pdf/english/net/programming-with-document/addlayers/)
-- [Farbige Linien‑Ebenen zu PDFs mit Aspose.PDF für .NET hinzufügen: Ein umfassender Leitfaden](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [Wie man PDF‑Ebenen mit Aspose.PDF für Java erstellt – Schritt‑für‑Schritt‑Anleitung](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Ebenen zu PDF‑Datei hinzufügen](/pdf/de/net/programming-with-document/addlayers/)
+- [Farbige Linien‑Ebenen zu PDFs mit Aspose.PDF für .NET hinzufügen: Ein umfassender Leitfaden](/pdf/de/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [Wie man PDF‑Ebenen mit Aspose.PDF für Java erstellt – Schritt‑für‑Schritt‑Anleitung](/pdf/de/java/advanced-features/create-pdf-layers-aspose-java/)

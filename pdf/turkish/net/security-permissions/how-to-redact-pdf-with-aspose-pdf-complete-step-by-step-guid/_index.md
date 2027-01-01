@@ -234,6 +234,6 @@ Serbestçe deneyin, dikdörtgen boyutlarını ayarlayın veya bunu Aspose.Pdf'ni
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF for .NET ile PDF Açıklamaları Nasıl Kaldırılır: Tam Kılavuz](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [Aspose.PDF for Java ile PDF'lerden Belirli Meta Verileri Nasıl Kaldırılır: Kapsamlı Kılavuz](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [Aspose.PDF .NET ile PDF'den Tüm Ekleri Nasıl Kaldırılır: Kapsamlı Kılavuz](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET ile PDF Açıklamaları Nasıl Kaldırılır: Tam Kılavuz](/pdf/tr/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [Aspose.PDF for Java ile PDF'lerden Belirli Meta Verileri Nasıl Kaldırılır: Kapsamlı Kılavuz](/pdf/tr/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [Aspose.PDF .NET ile PDF'den Tüm Ekleri Nasıl Kaldırılır: Kapsamlı Kılavuz](/pdf/tr/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

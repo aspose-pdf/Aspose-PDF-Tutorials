@@ -261,6 +261,6 @@ for (int i = 1; i <= pdfDocument.Pages.Count; i++)
 
 Τα παρακάτω σεμινάρια καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Ετικετοποιήσετε PDF με Aspose.PDF για Java - Προσβάσιμα PDFs](/pdf/english/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
-- [Πώς να Ετικετοποιήσετε PDF σε Java χρησιμοποιώντας Aspose.PDF: Πλήρης Οδηγός για Προσβασιμότητα και Δομή](/pdf/english/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
-- [Πώς να Δημιουργήσετε Προσβάσιμα PDFs με Εικόνες Χρησιμοποιώντας Aspose.PDF για Java](/pdf/english/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)
+- [Πώς να Ετικετοποιήσετε PDF με Aspose.PDF για Java - Προσβάσιμα PDFs](/pdf/el/java/advanced-features/master-aspose-pdf-java-tagged-pdfs/)
+- [Πώς να Ετικετοποιήσετε PDF σε Java χρησιμοποιώντας Aspose.PDF: Πλήρης Οδηγός για Προσβασιμότητα και Δομή](/pdf/el/java/advanced-features/master-tagged-pdfs-java-aspose-pdf-guide/)
+- [Πώς να Δημιουργήσετε Προσβάσιμα PDFs με Εικόνες Χρησιμοποιώντας Aspose.PDF για Java](/pdf/el/java/images-graphics/create-accessible-pdfs-images-aspose-pdf-java/)

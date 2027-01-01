@@ -203,4 +203,4 @@ Nyugodtan módosítsa a kódot többoldalas dokumentumokhoz, különböző átl�
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Hogyan hozhatunk létre üres grafikus állapotot egy PDF-ben C#‑ban](/pdf/english/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)
+- [Hogyan hozhatunk létre üres grafikus állapotot egy PDF-ben C#‑ban](/pdf/hu/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

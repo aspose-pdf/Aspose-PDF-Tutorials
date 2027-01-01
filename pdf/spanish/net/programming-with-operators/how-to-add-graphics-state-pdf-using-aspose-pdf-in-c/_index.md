@@ -193,6 +193,6 @@ Siéntete libre de experimentar con diferentes valores de opacidad, modos de fus
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo agregar una marca de agua a PDF con Aspose.Pdf – Guía paso a paso](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Cómo agregar imágenes a PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Cómo eliminar gráficos de PDFs usando Aspose.PDF .NET: Guía completa](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Cómo agregar una marca de agua a PDF con Aspose.Pdf – Guía paso a paso](/pdf/es/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Cómo agregar imágenes a PDFs usando Aspose.PDF para .NET: Guía paso a paso](/pdf/es/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Cómo eliminar gráficos de PDFs usando Aspose.PDF .NET: Guía completa](/pdf/es/net/images-graphics/remove-graphics-aspose-pdf-net/)

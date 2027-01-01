@@ -270,6 +270,6 @@ namespace PdfRepairFullDemo
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách Sửa Các Tệp PDF – Hướng Dẫn C# Toàn Diện với Aspose.Pdf](/pdf/english/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
-- [Cách Gộp Các Tệp PDF Sử Dụng Aspose.PDF cho .NET: Kết Nối Luồng và Bảo Vệ Cấu Trúc Logic](/pdf/english/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
-- [Cách Thêm Các Tệp PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/english/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)
+- [Cách Sửa Các Tệp PDF – Hướng Dẫn C# Toàn Diện với Aspose.Pdf](/pdf/vi/net/programming-with-security-and-signatures/how-to-repair-pdf-files-complete-c-guide-with-aspose-pdf/)
+- [Cách Gộp Các Tệp PDF Sử Dụng Aspose.PDF cho .NET: Kết Nối Luồng và Bảo Vệ Cấu Trúc Logic](/pdf/vi/net/document-manipulation/merge-pdf-aspose-net-streams-structure/)
+- [Cách Thêm Các Tệp PDF Sử Dụng Aspose.PDF cho .NET: Hướng Dẫn Toàn Diện](/pdf/vi/net/document-manipulation/append-pdf-files-aspose-pdf-net-guide/)

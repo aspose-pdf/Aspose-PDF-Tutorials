@@ -206,6 +206,6 @@ Lycka till med kodandet! 🚀
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Hur man importerar XFDF‑data till PDF‑filer med Aspose.PDF .NET: En omfattande guide](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
-- [Hur man importerar PDF‑formulärdata med C# och Aspose.PDF för .NET: En komplett guide](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
-- [Exportera PDF‑data till FDF med Aspose.PDF för Java: En omfattande guide](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
+- [Hur man importerar XFDF‑data till PDF‑filer med Aspose.PDF .NET: En omfattande guide](/pdf/sv/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
+- [Hur man importerar PDF‑formulärdata med C# och Aspose.PDF för .NET: En komplett guide](/pdf/sv/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
+- [Exportera PDF‑data till FDF med Aspose.PDF för Java: En omfattande guide](/pdf/sv/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)

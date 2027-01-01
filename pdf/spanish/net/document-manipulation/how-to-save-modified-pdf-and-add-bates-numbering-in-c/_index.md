@@ -241,5 +241,5 @@ A partir de aquí puedes explorar mejoras adicionales:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo agregar forma a PDF con Aspose.PDF en C# – Guía paso a paso](/pdf/english/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
-- [Crear documento PDF con Aspose.PDF – Agregar página, forma y guardar](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Cómo agregar forma a PDF con Aspose.PDF en C# – Guía paso a paso](/pdf/es/net/images-graphics/how-to-add-shape-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Crear documento PDF con Aspose.PDF – Agregar página, forma y guardar](/pdf/es/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

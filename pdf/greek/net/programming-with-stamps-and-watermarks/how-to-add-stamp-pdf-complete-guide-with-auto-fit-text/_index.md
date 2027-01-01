@@ -194,6 +194,6 @@ document.Pages[1].AddStamp(imgStamp);
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να Προσθέσετε Σφραγίδα Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [Πώς να Προσθέσετε και να Ευθυγραμμίσετε Σφραγίδες Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET | Υδατογραφήματα & Υπόβαθρα](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [Πώς να Προσθέσετε Σφραγίδα Εικόνας σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET: Ένας Πλήρης Οδηγός](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Πώς να Προσθέσετε Σφραγίδα Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET](/pdf/el/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [Πώς να Προσθέσετε και να Ευθυγραμμίσετε Σφραγίδες Κειμένου σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET | Υδατογραφήματα & Υπόβαθρα](/pdf/el/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [Πώς να Προσθέσετε Σφραγίδα Εικόνας σε PDF Χρησιμοποιώντας το Aspose.PDF for .NET: Ένας Πλήρης Οδηγός](/pdf/el/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

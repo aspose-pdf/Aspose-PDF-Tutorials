@@ -271,5 +271,5 @@ class Program
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ
 
-- [วิธีสร้าง Tagged PDFs ด้วย Aspose.PDF สำหรับ .NET: คู่มือขั้นสูง](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [วิธีสร้าง PDF Portfolio ด้วย Aspose.PDF สำหรับ .NET: คู่มือครบวงจร](/pdf/english/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)
+- [วิธีสร้าง Tagged PDFs ด้วย Aspose.PDF สำหรับ .NET: คู่มือขั้นสูง](/pdf/th/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [วิธีสร้าง PDF Portfolio ด้วย Aspose.PDF สำหรับ .NET: คู่มือครบวงจร](/pdf/th/net/pdf-portfolios/create-pdf-portfolio-aspose-net/)

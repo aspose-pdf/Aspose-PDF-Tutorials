@@ -190,6 +190,6 @@ document.Pages[1].AddStamp(imgStamp);
 
 以下教程与本指南紧密相关，帮助您进一步掌握 API 功能并探索替代实现方式：
 
-- [如何使用 Aspose.PDF for .NET 为 PDF 添加文本印章](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [如何使用 Aspose.PDF for .NET 在 PDF 中添加并对齐文本印章 | 水印与背景](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像印章：完整指南](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 为 PDF 添加文本印章](/pdf/zh/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [如何使用 Aspose.PDF for .NET 在 PDF 中添加并对齐文本印章 | 水印与背景](/pdf/zh/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [如何使用 Aspose.PDF for .NET 为 PDF 添加图像印章：完整指南](/pdf/zh/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

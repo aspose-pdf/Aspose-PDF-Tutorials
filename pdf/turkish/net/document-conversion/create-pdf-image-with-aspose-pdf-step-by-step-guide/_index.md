@@ -204,6 +204,6 @@ Bir sonraki meydan okumaya hazır mısınız? Tablolar, grafikler ve görüntül
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini hâkim olmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF ile PDF Belgesi Oluşturma – Sayfa Ekle, Şekil & Kaydet](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Aspose.PDF for .NET Kullanarak PDF'e Görüntü Damgası Ekleme: Kapsamlı Rehber](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET Kullanarak PDF'lere Görüntü Başlığı Ekleme: Adım Adım Kılavuz](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Aspose.PDF ile PDF Belgesi Oluşturma – Sayfa Ekle, Şekil & Kaydet](/pdf/tr/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Aspose.PDF for .NET Kullanarak PDF'e Görüntü Damgası Ekleme: Kapsamlı Rehber](/pdf/tr/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET Kullanarak PDF'lere Görüntü Başlığı Ekleme: Adım Adım Kılavuz](/pdf/tr/net/images-graphics/add-image-header-pdf-aspose-dotnet/)

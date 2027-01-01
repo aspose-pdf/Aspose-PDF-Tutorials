@@ -200,5 +200,5 @@ Amikor megnyitod az `output_with_custom_gs.pdf` fájlt egy PDF megjelenítőben,
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Hogyan hozzunk létre egyedi táblázatokat PDF-ekben az Aspose.PDF .NET használatával](/pdf/english/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
+- [Hogyan hozzunk létre egyedi táblázatokat PDF-ekben az Aspose.PDF .NET használatával](/pdf/hu/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)
 - [Egyedi PDF pecsétek létrehozása Aspose Pdf .NET‑ben](/pdf/hongkong/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)

@@ -205,6 +205,6 @@ Abaixo está o programa completo, pronto para copiar e colar. Ele compila com .N
 
 ## Tutoriais Relacionados
 
-- [Criar Formulários PDF Interativos com Aspose.PDF Java: Um Guia Abrangente](/pdf/english/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
+- [Criar Formulários PDF Interativos com Aspose.PDF Java: Um Guia Abrangente](/pdf/pt/java/forms-annotations/interactive-pdf-forms-asposepdf-java/)
 - [Criar Selos PDF Personalizados Aspose Pdf Net](/pdf/hindi/net/images-graphics/create-custom-pdf-stamps-aspose-pdf-net/)
 - [Criar Tabelas Personalizadas em PDFs Aspose Pdf Dot Net](/pdf/hindi/net/tables-lists/create-custom-tables-in-pdfs-aspose-pdf-dot-net/)

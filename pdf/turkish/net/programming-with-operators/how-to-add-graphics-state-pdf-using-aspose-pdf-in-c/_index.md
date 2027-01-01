@@ -192,6 +192,6 @@ Farklı opacity değerleri, blend mode'lar ve kaynak kapsamlarıyla denemeler ya
 
 Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan örnekler sunar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir, böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose.Pdf ile PDF'ye Damga Ekleme – Adım Adım Kılavuz](/pdf/english/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Aspose.PDF for .NET ile PDF'lere Görüntü Ekleme – Adım Adım Kılavuz](/pdf/english/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
-- [Aspose.PDF .NET ile PDF'lerden Grafikleri Kaldırma – Tam Kılavuz](/pdf/english/net/images-graphics/remove-graphics-aspose-pdf-net/)
+- [Aspose.Pdf ile PDF'ye Damga Ekleme – Adım Adım Kılavuz](/pdf/tr/net/programming-with-stamps-and-watermarks/how-to-add-stamp-to-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Aspose.PDF for .NET ile PDF'lere Görüntü Ekleme – Adım Adım Kılavuz](/pdf/tr/net/images-graphics/add-images-to-pdfs-aspose-pdf-net/)
+- [Aspose.PDF .NET ile PDF'lerden Grafikleri Kaldırma – Tam Kılavuz](/pdf/tr/net/images-graphics/remove-graphics-aspose-pdf-net/)

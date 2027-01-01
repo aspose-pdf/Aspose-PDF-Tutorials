@@ -248,5 +248,5 @@ Próximos pasos que podrías explorar:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo convertir PDF a resumen con Aspose.Pdf.AI en C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
-- [Cómo crear un folleto PDF usando Aspose.PDF .NET: Guía completa](/pdf/english/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)
+- [Cómo convertir PDF a resumen con Aspose.Pdf.AI en C#](/pdf/es/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Cómo crear un folleto PDF usando Aspose.PDF .NET: Guía completa](/pdf/es/net/printing-rendering/create-pdf-booklet-using-asposepdf-dotnet/)

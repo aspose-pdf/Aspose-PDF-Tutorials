@@ -218,6 +218,6 @@ PDF created successfully at: C:\YourProject\bin\Debug\net6.0\output.pdf
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Создание PDF‑документа с Aspose.PDF – Добавление страницы, фигуры и сохранение](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
-- [Как добавить пустую страницу в конец PDF с помощью Aspose.PDF для .NET | Пошаговое руководство](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Как добавить текстовый штамп в PDF с помощью Aspose.PDF .NET&#58; Полное руководство](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Создание PDF‑документа с Aspose.PDF – Добавление страницы, фигуры и сохранение](/pdf/ru/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Как добавить пустую страницу в конец PDF с помощью Aspose.PDF для .NET | Пошаговое руководство](/pdf/ru/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Как добавить текстовый штамп в PDF с помощью Aspose.PDF .NET&#58; Полное руководство](/pdf/ru/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)

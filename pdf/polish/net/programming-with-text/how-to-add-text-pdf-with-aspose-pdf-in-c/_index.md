@@ -201,6 +201,6 @@ Gotowy, aby odkrywać więcej? Spróbuj dodać obrazy, rysować kształty lub tw
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak dodać znak wodny tekstowy do PDF przy użyciu Aspose.PDF .NET: Kompletny przewodnik](/pdf/english/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
-- [Jak obrócić tekst w PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/english/net/text-operations/rotate-text-aspose-pdf-net-guide/)
-- [Dodawanie, edycja i wyodrębnianie tekstu przy użyciu Aspose.PDF dla .NET](/pdf/english/net/programming-with-text/)
+- [Jak dodać znak wodny tekstowy do PDF przy użyciu Aspose.PDF .NET: Kompletny przewodnik](/pdf/pl/net/watermarks-backgrounds/add-text-stamp-pdf-aspose-pdf-dotnet/)
+- [Jak obrócić tekst w PDF przy użyciu Aspose.PDF dla .NET: Przewodnik krok po kroku](/pdf/pl/net/text-operations/rotate-text-aspose-pdf-net-guide/)
+- [Dodawanie, edycja i wyodrębnianie tekstu przy użyciu Aspose.PDF dla .NET](/pdf/pl/net/programming-with-text/)

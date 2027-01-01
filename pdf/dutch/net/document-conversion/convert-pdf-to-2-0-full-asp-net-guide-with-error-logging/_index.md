@@ -249,6 +249,6 @@ Happy coding, en laat gerust een reactie achter als je ergens vastloopt!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe PDF naar XML converteren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Hoe PDF‑pagina’s naar afbeeldingen converteren met Aspose.PDF voor .NET (stapsgewijze gids)](/pdf/english/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
-- [Hoe PDF naar TIFF converteren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/english/net/conversion-export/convert-pdf-to-tiff-aspose-net/)
+- [Hoe PDF naar XML converteren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Hoe PDF‑pagina’s naar afbeeldingen converteren met Aspose.PDF voor .NET (stapsgewijze gids)](/pdf/nl/net/conversion-export/convert-pdf-pages-to-images-aspose-pdf-net/)
+- [Hoe PDF naar TIFF converteren met Aspose.PDF voor .NET: Een stapsgewijze gids](/pdf/nl/net/conversion-export/convert-pdf-to-tiff-aspose-net/)

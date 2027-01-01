@@ -236,5 +236,5 @@ Happy coding, and may your PDFs always be print‑ready!
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Aspose.PDF for .NET を使用した PDF を XML に変換する方法&#58; ステップバイステップガイド](/pdf/english/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
-- [Aspose.PDF for .NET で PDF 変換の進行状況を追跡する方法&#58; ステップバイステップガイド](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Aspose.PDF for .NET を使用した PDF を XML に変換する方法&#58; ステップバイステップガイド](/pdf/ja/net/conversion-export/pdf-to-xml-conversion-aspose-pdf-net/)
+- [Aspose.PDF for .NET で PDF 変換の進行状況を追跡する方法&#58; ステップバイステップガイド](/pdf/ja/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

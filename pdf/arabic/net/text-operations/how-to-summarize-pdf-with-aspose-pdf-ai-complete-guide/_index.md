@@ -262,6 +262,6 @@ var options = OpenAISummaryCopilotOptions.Create()
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
 
-- [كيفية استخراج خصائص صفحات PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/english/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
-- [كيفية استخراج الصور من ملفات PDF باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/english/net/images-graphics/extract-images-aspose-pdf-net-guide/)
-- [كيفية استخراج الروابط التشعبية من ملفات PDF باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/english/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)
+- [كيفية استخراج خصائص صفحات PDF باستخدام Aspose.PDF .NET: دليل خطوة بخطوة](/pdf/ar/net/metadata-document-info/extract-pdf-page-properties-aspose-dotnet/)
+- [كيفية استخراج الصور من ملفات PDF باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/ar/net/images-graphics/extract-images-aspose-pdf-net-guide/)
+- [كيفية استخراج الروابط التشعبية من ملفات PDF باستخدام Aspose.PDF for .NET: دليل خطوة بخطوة](/pdf/ar/net/bookmarks-navigation/extract-links-pdf-aspose-pdf-dotnet/)

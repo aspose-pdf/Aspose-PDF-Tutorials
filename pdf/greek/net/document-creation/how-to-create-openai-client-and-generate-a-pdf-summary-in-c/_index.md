@@ -257,6 +257,6 @@ class PdfSummarizer
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε PDF σε C# – Προσθήκη σελίδας, Σχεδίαση ορθογωνίου & Αποθήκευση](/pdf/english/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
-- [Μάθετε πώς να δημιουργείτε έγγραφα PDF με το Aspose.PDF για .NET](/pdf/english/net/document-creation/)
-- [Πώς να δημιουργήσετε Tagged PDFs με το Aspose.PDF για .NET – Βελτιώστε την προσβασιμότητα](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [Πώς να δημιουργήσετε PDF σε C# – Προσθήκη σελίδας, Σχεδίαση ορθογωνίου & Αποθήκευση](/pdf/el/net/document-creation/how-to-create-pdf-in-c-add-page-draw-rectangle-save/)
+- [Μάθετε πώς να δημιουργείτε έγγραφα PDF με το Aspose.PDF για .NET](/pdf/el/net/document-creation/)
+- [Πώς να δημιουργήσετε Tagged PDFs με το Aspose.PDF για .NET – Βελτιώστε την προσβασιμότητα](/pdf/el/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

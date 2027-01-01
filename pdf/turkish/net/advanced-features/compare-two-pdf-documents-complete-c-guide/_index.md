@@ -254,6 +254,6 @@ Aspose.Pdf kullanarak **iki PDF belgesini nasıl karşılaştıracağınızı**,
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose.PDF for .NET Kullanarak Çok Katmanlı PDF'ler Nasıl Oluşturulur: Kapsamlı Bir Rehber](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET Kullanarak Birden Çok PDF Dosyası Nasıl Ekleilir: Adım Adım Kılavuz](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
-- [Aspose.PDF for .NET Kullanarak PDF Şifreleri Nasıl Değiştirilir: Belgelerinizi Kolayca Güvenceye Alın](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET Kullanarak Çok Katmanlı PDF'ler Nasıl Oluşturulur: Kapsamlı Bir Rehber](/pdf/tr/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET Kullanarak Birden Çok PDF Dosyası Nasıl Ekleilir: Adım Adım Kılavuz](/pdf/tr/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
+- [Aspose.PDF for .NET Kullanarak PDF Şifreleri Nasıl Değiştirilir: Belgelerinizi Kolayca Güvenceye Alın](/pdf/tr/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)

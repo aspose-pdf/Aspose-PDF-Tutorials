@@ -254,6 +254,6 @@ namespace PdfTagger
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Создание помеченных PDF с Aspose.PDF для .NET: Полное руководство по улучшению доступности и структуры документа](/pdf/english/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
-- [Создание и управление помеченными PDF с Aspose.PDF для .NET: Улучшение доступности и SEO](/pdf/english/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF .NET: Повышение доступности PDF через тегирование](/pdf/english/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)
+- [Создание помеченных PDF с Aspose.PDF для .NET: Полное руководство по улучшению доступности и структуры документа](/pdf/ru/net/advanced-features/create-tagged-pdfs-aspose-pdf-net/)
+- [Создание и управление помеченными PDF с Aspose.PDF для .NET: Улучшение доступности и SEO](/pdf/ru/net/advanced-features/create-manage-tagged-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF .NET: Повышение доступности PDF через тегирование](/pdf/ru/net/advanced-features/aspose-pdf-net-accessible-tagging-guide/)

@@ -206,6 +206,6 @@ foreach (var fdfFile in fdfFiles)
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [Aspose.PDF .NET을 사용하여 XFDF 데이터를 PDF에 가져오는 방법: 종합 가이드](/pdf/english/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
-- [C#와 Aspose.PDF for .NET을 사용하여 PDF 양식 데이터를 가져오는 방법: 완전 가이드](/pdf/english/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
-- [Aspose.PDF for Java를 사용하여 PDF 데이터를 FDF로 내보내는 방법: 종합 가이드](/pdf/english/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)
+- [Aspose.PDF .NET을 사용하여 XFDF 데이터를 PDF에 가져오는 방법: 종합 가이드](/pdf/ko/net/forms-annotations/import-xfdf-data-aspose-pdf-net-guide/)
+- [C#와 Aspose.PDF for .NET을 사용하여 PDF 양식 데이터를 가져오는 방법: 완전 가이드](/pdf/ko/net/forms-annotations/import-pdf-form-data-using-csharp-asposepdf/)
+- [Aspose.PDF for Java를 사용하여 PDF 데이터를 FDF로 내보내는 방법: 종합 가이드](/pdf/ko/java/conversion-export/export-pdf-data-to-fdf-aspose-pdf-java/)

@@ -188,6 +188,6 @@ Hãy tự do thử nghiệm các thiết lập nhiệt độ, prompt tùy chỉn
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách chuyển đổi tệp MHT sang PDF bằng Aspose.PDF cho .NET - Hướng dẫn từng bước](/pdf/english/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
-- [Cách chuyển đổi tệp CGM sang PDF bằng Aspose.PDF cho .NET](/pdf/english/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
-- [Cách chuyển đổi tệp CGM sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển](/pdf/english/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)
+- [Cách chuyển đổi tệp MHT sang PDF bằng Aspose.PDF cho .NET - Hướng dẫn từng bước](/pdf/vi/net/conversion-export/convert-mht-files-to-pdf-aspose-dotnet/)
+- [Cách chuyển đổi tệp CGM sang PDF bằng Aspose.PDF cho .NET](/pdf/vi/net/conversion-export/aspose-pdf-net-cgm-to-pdf-conversion/)
+- [Cách chuyển đổi tệp CGM sang PDF bằng Aspose.PDF cho .NET: Hướng dẫn dành cho nhà phát triển](/pdf/vi/net/conversion-export/convert-cgm-to-pdf-aspose-dotnet-guide/)

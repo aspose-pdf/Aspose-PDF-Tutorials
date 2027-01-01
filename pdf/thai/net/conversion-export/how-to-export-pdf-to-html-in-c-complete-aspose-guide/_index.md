@@ -269,6 +269,6 @@ A: ได้—Aspose ยังมี `SvgSaveOptions`. กระบวนกา
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ.
 
-- [แปลง PDF เป็น HTML ด้วย Aspose.PDF สำหรับ .NET: คู่มือการส่งออกเป็นสตรีม](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [แปลง PDF เป็น HTML ด้วย Aspose.PDF สำหรับ .NET: รักษาแบบอักษรในรูปแบบ TTF และ WOFF](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
-- [แปลง HTML เป็น PDF ใน C# ด้วย Aspose.PDF: คู่มือฉบับสมบูรณ์](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [แปลง PDF เป็น HTML ด้วย Aspose.PDF สำหรับ .NET: คู่มือการส่งออกเป็นสตรีม](/pdf/th/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [แปลง PDF เป็น HTML ด้วย Aspose.PDF สำหรับ .NET: รักษาแบบอักษรในรูปแบบ TTF และ WOFF](/pdf/th/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
+- [แปลง HTML เป็น PDF ใน C# ด้วย Aspose.PDF: คู่มือฉบับสมบูรณ์](/pdf/th/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)

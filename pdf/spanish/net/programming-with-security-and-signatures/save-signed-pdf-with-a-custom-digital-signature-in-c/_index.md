@@ -202,6 +202,6 @@ Desde aquí puedes explorar temas relacionados como la personalización de la ap
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Cómo verificar la firma en PDF usando C# – Guía completa de Aspose](/pdf/english/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
-- [Cómo extraer información de firma PDF usando Aspose.PDF .NET: Guía paso a paso](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Validar firma digital PDF en C# – Guía completa de Aspose-Pdf](/pdf/english/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)
+- [Cómo verificar la firma en PDF usando C# – Guía completa de Aspose](/pdf/es/net/programming-with-security-and-signatures/how-to-verify-signature-in-pdf-using-c-complete-aspose-guide/)
+- [Cómo extraer información de firma PDF usando Aspose.PDF .NET: Guía paso a paso](/pdf/es/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Validar firma digital PDF en C# – Guía completa de Aspose-Pdf](/pdf/es/net/programming-with-security-and-signatures/validate-digital-signature-pdf-in-c-complete-aspose-pdf-guid/)

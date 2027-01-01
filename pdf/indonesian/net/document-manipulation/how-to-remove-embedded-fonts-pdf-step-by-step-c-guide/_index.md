@@ -224,6 +224,6 @@ Punya kasus penggunaan lain? Mungkin Anda perlu mempertahankan font tertentu sam
 
 ## Tutorial Terkait
 
-- [Melepaskan Font dari PDF Menggunakan Aspose.PDF untuk .NET: Mengurangi Ukuran File dan Meningkatkan Kinerja](/pdf/english/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
-- [Cara Menyematkan dan Membuat Subset Font dalam PDF Menggunakan Aspose.PDF untuk .NET - Panduan Komprehensif](/pdf/english/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
-- [Cara Menghapus Semua Lampiran dari PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [Melepaskan Font dari PDF Menggunakan Aspose.PDF untuk .NET: Mengurangi Ukuran File dan Meningkatkan Kinerja](/pdf/id/net/performance-optimization/optimize-pdfs-unembed-fonts-aspose-pdf-net/)
+- [Cara Menyematkan dan Membuat Subset Font dalam PDF Menggunakan Aspose.PDF untuk .NET - Panduan Komprehensif](/pdf/id/net/text-operations/embed-subset-fonts-aspose-pdf-net/)
+- [Cara Menghapus Semua Lampiran dari PDF Menggunakan Aspose.PDF .NET: Panduan Komprehensif](/pdf/id/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

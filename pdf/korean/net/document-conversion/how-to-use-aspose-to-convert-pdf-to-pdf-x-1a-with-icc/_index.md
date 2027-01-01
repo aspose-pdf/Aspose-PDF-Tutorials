@@ -141,6 +141,6 @@ Putting the three steps together yields a self‑contained program you can copy�
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose PDF 변환에서 ICC 설정 방법 – 완전 가이드](/pdf/english/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
-- [Aspose.PDF for Java를 사용한 PDF를 PDF/A로 변환하는 방법 : 단계별 가이드](/pdf/english/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
-- [Aspose.PDF for .NET으로 PDF 변환 진행 상황 추적하기 : 단계별 가이드](/pdf/english/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)
+- [Aspose PDF 변환에서 ICC 설정 방법 – 완전 가이드](/pdf/ko/net/document-conversion/how-to-set-icc-in-aspose-pdf-conversion-complete-guide/)
+- [Aspose.PDF for Java를 사용한 PDF를 PDF/A로 변환하는 방법 : 단계별 가이드](/pdf/ko/java/pdfa-compliance/convert-pdf-to-pdfa-aspose-java-guide/)
+- [Aspose.PDF for .NET으로 PDF 변환 진행 상황 추적하기 : 단계별 가이드](/pdf/ko/net/conversion-export/track-pdf-conversion-progress-aspose-dotnet/)

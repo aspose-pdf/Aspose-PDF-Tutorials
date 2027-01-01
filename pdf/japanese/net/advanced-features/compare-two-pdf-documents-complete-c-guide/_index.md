@@ -252,6 +252,6 @@ class PdfDiffDemo
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能習得や代替実装の検討に役立ちます。
 
-- [Aspose.PDF for .NET を使用したマルチレイヤ PDF の作成方法：包括的ガイド](/pdf/english/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
-- [Aspose.PDF for .NET を使用した複数 PDF ファイルの結合方法：ステップバイステップガイド](/pdf/english/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
-- [Aspose.PDF for .NET を使用した PDF パスワード変更方法：簡単にドキュメントを保護](/pdf/english/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET を使用したマルチレイヤ PDF の作成方法：包括的ガイド](/pdf/ja/net/advanced-features/create-multi-layer-pdfs-aspose-pdf-dotnet/)
+- [Aspose.PDF for .NET を使用した複数 PDF ファイルの結合方法：ステップバイステップガイド](/pdf/ja/net/document-manipulation/append-multiple-pdf-files-aspose-net/)
+- [Aspose.PDF for .NET を使用した PDF パスワード変更方法：簡単にドキュメントを保護](/pdf/ja/net/security-permissions/change-pdf-passwords-aspose-pdf-dotnet/)

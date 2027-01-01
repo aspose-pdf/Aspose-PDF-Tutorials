@@ -248,6 +248,6 @@ Des questions ou un scénario difficile ? Laissez un commentaire ci‑dessous,
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Comment signer numériquement des PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [Comment signer numériquement des PDF avec horodatage en utilisant Aspose.PDF .NET | Guide Sécurité & Permissions](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [Signer numériquement un PDF avec une apparence personnalisée en utilisant Aspose.PDF pour .NET : Guide étape par étape](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [Comment signer numériquement des PDF avec Aspose.PDF pour .NET : Guide complet](/pdf/fr/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [Comment signer numériquement des PDF avec horodatage en utilisant Aspose.PDF .NET | Guide Sécurité & Permissions](/pdf/fr/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [Signer numériquement un PDF avec une apparence personnalisée en utilisant Aspose.PDF pour .NET : Guide étape par étape](/pdf/fr/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

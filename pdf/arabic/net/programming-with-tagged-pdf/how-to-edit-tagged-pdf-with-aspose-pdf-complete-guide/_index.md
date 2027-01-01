@@ -207,6 +207,6 @@ class TaggedPdfEditor
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية إنشاء PDFs موسومة مع صور في .NET باستخدام Aspose.PDF](/pdf/english/net/images-graphics/create-tagged-pdf-image-dotnet/)
-- [كيفية إنشاء PDFs موسومة باستخدام Aspose.PDF for .NET: دليل متقدم](/pdf/english/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
-- [كيفية إنشاء PDFs موسومة باستخدام Aspose.PDF for .NET: تحسين إمكانية الوصول](/pdf/english/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)
+- [كيفية إنشاء PDFs موسومة مع صور في .NET باستخدام Aspose.PDF](/pdf/ar/net/images-graphics/create-tagged-pdf-image-dotnet/)
+- [كيفية إنشاء PDFs موسومة باستخدام Aspose.PDF for .NET: دليل متقدم](/pdf/ar/net/advanced-features/creating-tagged-pdfs-aspose-pdf-dotnet/)
+- [كيفية إنشاء PDFs موسومة باستخدام Aspose.PDF for .NET: تحسين إمكانية الوصول](/pdf/ar/net/bookmarks-navigation/tagged-pdf-creation-aspose-pdf-net/)

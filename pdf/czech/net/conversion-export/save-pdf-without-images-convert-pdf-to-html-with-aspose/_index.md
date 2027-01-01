@@ -238,6 +238,6 @@ Jste připraveni na další krok? Zkuste přidat stylový list pro úpravu vygen
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převod PDF do HTML pomocí Aspose.PDF .NET&#58; Uložit obrázky jako externí PNG](/pdf/english/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
-- [Převést PDF do HTML v .NET s vlastními cestami k obrázkům pomocí Aspose.PDF](/pdf/english/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
-- [Komplexní průvodce&#58; Převod PDF do HTML pomocí Aspose.PDF .NET s vlastními strategiemi](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)
+- [Převod PDF do HTML pomocí Aspose.PDF .NET&#58; Uložit obrázky jako externí PNG](/pdf/cs/net/conversion-export/pdf-to-html-conversion-external-png-aspose-pdf-net/)
+- [Převést PDF do HTML v .NET s vlastními cestami k obrázkům pomocí Aspose.PDF](/pdf/cs/net/conversion-export/convert-pdf-html-custom-image-paths-dotnet/)
+- [Komplexní průvodce&#58; Převod PDF do HTML pomocí Aspose.PDF .NET s vlastními strategiemi](/pdf/cs/net/conversion-export/convert-pdf-html-aspose-dotnet-custom-strategies/)

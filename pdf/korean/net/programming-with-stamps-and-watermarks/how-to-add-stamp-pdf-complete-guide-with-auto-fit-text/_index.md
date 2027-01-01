@@ -192,6 +192,6 @@ document.Pages[1].AddStamp(imgStamp);
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
-- [How to Add a Text Stamp to PDFs Using Aspose.PDF for .NET](/pdf/english/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
-- [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/english/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
-- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [How to Add a Text Stamp to PDFs Using Aspose.PDF for .NET](/pdf/ko/net/document-manipulation/add-text-stamp-pdf-aspose-dotnet/)
+- [How to Add and Align Text Stamps in PDFs Using Aspose.PDF for .NET | Watermarks & Backgrounds](/pdf/ko/net/watermarks-backgrounds/add-text-stamp-aspose-pdf-dotnet/)
+- [How to Add an Image Stamp to a PDF Using Aspose.PDF for .NET: A Comprehensive Guide](/pdf/ko/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)

@@ -274,6 +274,6 @@ Sentiti libero di sperimentare, condividere i tuoi risultati o fare domande nei 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Come aggiungere un'intestazione immagine ai PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [Come aggiungere un timbro immagine a un PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Aggiungere un timbro immagine al piè di pagina PDF usando Aspose.PDF .NET: Guida passo‑passo](/pdf/english/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)
+- [Come aggiungere un'intestazione immagine ai PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/it/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [Come aggiungere un timbro immagine a un PDF usando Aspose.PDF per .NET: Guida passo‑passo](/pdf/it/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aggiungere un timbro immagine al piè di pagina PDF usando Aspose.PDF .NET: Guida passo‑passo](/pdf/it/net/document-manipulation/add-image-stamp-pdf-footer-aspose-dotnet/)

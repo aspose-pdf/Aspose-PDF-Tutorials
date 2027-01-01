@@ -254,6 +254,6 @@ Aspose.Pdf 또는 PDF 인쇄에 대해 추가 질문이 있나요
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 작동 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose.PDF for .NET를 사용하여 PDF에 이미지 스탬프 추가하기: 종합 가이드](/pdf/english/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
-- [Aspose.PDF for .NET를 사용하여 PDF에 이미지 헤더 추가하기: 단계별 가이드](/pdf/english/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
-- [C#에서 Aspose.PDF .NET을 사용하여 PDF에 이미지 푸터 추가하기](/pdf/english/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)
+- [Aspose.PDF for .NET를 사용하여 PDF에 이미지 스탬프 추가하기: 종합 가이드](/pdf/ko/net/images-graphics/add-image-stamp-pdf-aspose-dotnet/)
+- [Aspose.PDF for .NET를 사용하여 PDF에 이미지 헤더 추가하기: 단계별 가이드](/pdf/ko/net/images-graphics/add-image-header-pdf-aspose-dotnet/)
+- [C#에서 Aspose.PDF .NET을 사용하여 PDF에 이미지 푸터 추가하기](/pdf/ko/net/images-graphics/aspose-pdf-net-add-image-footers-pdfs/)

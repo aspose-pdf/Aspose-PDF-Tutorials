@@ -232,6 +232,6 @@ namespace PdfRedactionDemo
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية إزالة تعليقات PDF باستخدام Aspose.PDF for .NET: دليل كامل](/pdf/english/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
-- [كيفية إزالة بيانات التعريف المحددة من ملفات PDF باستخدام Aspose.PDF for Java: دليل شامل](/pdf/english/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
-- [كيفية إزالة جميع المرفقات من PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/english/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)
+- [كيفية إزالة تعليقات PDF باستخدام Aspose.PDF for .NET: دليل كامل](/pdf/ar/net/forms-annotations/delete-annotations-aspose-pdf-net-guide/)
+- [كيفية إزالة بيانات التعريف المحددة من ملفات PDF باستخدام Aspose.PDF for Java: دليل شامل](/pdf/ar/java/metadata-document-info/remove-metadata-aspose-pdf-java-tutorial/)
+- [كيفية إزالة جميع المرفقات من PDF باستخدام Aspose.PDF .NET: دليل شامل](/pdf/ar/net/attachments-embedded-files/remove-attachments-pdf-aspose-dotnet/)

@@ -261,6 +261,6 @@ Console.WriteLine(isValid ? "Signature is valid." : "Signature failed validation
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [كيفية توقيع ملفات PDF رقمياً باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/english/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
-- [كيفية توقيع ملفات PDF رقمياً مع طوابع زمنية باستخدام Aspose.PDF .NET | دليل الأمان والأذونات](/pdf/english/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
-- [توقيع PDF رقمياً بمظهر مخصص باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/english/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)
+- [كيفية توقيع ملفات PDF رقمياً باستخدام Aspose.PDF لـ .NET: دليل شامل](/pdf/ar/net/security-permissions/digitally-sign-pdf-aspose-pdf-net/)
+- [كيفية توقيع ملفات PDF رقمياً مع طوابع زمنية باستخدام Aspose.PDF .NET | دليل الأمان والأذونات](/pdf/ar/net/security-permissions/digitally-sign-pdfs-aspose-pdf-net/)
+- [توقيع PDF رقمياً بمظهر مخصص باستخدام Aspose.PDF لـ .NET: دليل خطوة بخطوة](/pdf/ar/net/digital-signatures/digitally-sign-pdf-custom-appearance-aspose-pdf-net/)

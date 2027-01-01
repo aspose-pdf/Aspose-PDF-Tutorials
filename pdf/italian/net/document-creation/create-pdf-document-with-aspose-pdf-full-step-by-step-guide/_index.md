@@ -220,5 +220,5 @@ Sentiti libero di sperimentare—sostituisci il rettangolo con cerchi, cambia i 
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci alternativi di implementazione nei tuoi progetti.
 
-- [Come aggiungere e personalizzare i numeri di pagina nei PDF usando Aspose.PDF per .NET | Guida alla manipolazione dei documenti](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Come convertire le dimensioni della pagina PDF in A4 usando Aspose.PDF .NET | Guida alla manipolazione dei documenti](/pdf/english/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)
+- [Come aggiungere e personalizzare i numeri di pagina nei PDF usando Aspose.PDF per .NET | Guida alla manipolazione dei documenti](/pdf/it/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Come convertire le dimensioni della pagina PDF in A4 usando Aspose.PDF .NET | Guida alla manipolazione dei documenti](/pdf/it/net/document-manipulation/update-pdf-page-dimensions-aspose-net/)

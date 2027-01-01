@@ -258,6 +258,6 @@ Apa selanjutnya dalam jalur belajar Anda? Cobalah menambahkan dukungan untuk ban
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah](/pdf/english/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
-- [Cara Mengekstrak Gambar dari Kolom Tanda Tangan PDF menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/english/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
+- [Cara Mengekstrak Informasi Tanda Tangan PDF Menggunakan Aspose.PDF .NET: Panduan Langkah demi Langkah](/pdf/id/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
+- [Cara Mengekstrak Gambar dari Kolom Tanda Tangan PDF menggunakan Aspose.PDF untuk .NET: Panduan Langkah demi Langkah](/pdf/id/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
 - [Tutorial Tanda Tangan Digital Aspose Pdf Net](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)

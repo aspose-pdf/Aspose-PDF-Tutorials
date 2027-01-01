@@ -204,6 +204,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [Java を使用して PDF に構造要素を追加する](/pdf/english/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
-- [Aspose.PDF for Java を使用して PDF にテキストを追加する方法：包括的ガイド](/pdf/english/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
-- [Aspose.PDF for Java を使用して PDF にテキストスタンプを追加する方法](/pdf/english/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)
+- [Java を使用して PDF に構造要素を追加する](/pdf/ja/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
+- [Aspose.PDF for Java を使用して PDF にテキストを追加する方法：包括的ガイド](/pdf/ja/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
+- [Aspose.PDF for Java を使用して PDF にテキストスタンプを追加する方法](/pdf/ja/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)

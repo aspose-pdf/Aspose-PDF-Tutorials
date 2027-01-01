@@ -237,6 +237,6 @@ foreach (var layer in layers.Where(l => l.Id % 2 == 0))
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方案，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [添加图层到 PDF 文件](/pdf/english/net/programming-with-document/addlayers/)
-- [使用 Aspose.PDF for .NET 为 PDF 添加彩色线条图层：全面指南](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [使用 Aspose.PDF for Java 创建 PDF 图层 – 步骤指南](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [添加图层到 PDF 文件](/pdf/zh/net/programming-with-document/addlayers/)
+- [使用 Aspose.PDF for .NET 为 PDF 添加彩色线条图层：全面指南](/pdf/zh/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [使用 Aspose.PDF for Java 创建 PDF 图层 – 步骤指南](/pdf/zh/java/advanced-features/create-pdf-layers-aspose-java/)

@@ -222,4 +222,4 @@ Tem alguma variação que gostaria de compartilhar? Deixe um comentário abaixo,
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como Adicionar e Extrair Campos de Formulário PDF Usando Aspose.PDF para .NET: Guia Abrangente](/pdf/english/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)
+- [Como Adicionar e Extrair Campos de Formulário PDF Usando Aspose.PDF para .NET: Guia Abrangente](/pdf/pt/net/forms-annotations/manage-pdf-form-fields-aspose-dotnet/)

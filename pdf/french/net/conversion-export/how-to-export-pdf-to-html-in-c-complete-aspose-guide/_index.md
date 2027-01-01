@@ -267,6 +267,6 @@ Vous avez d’autres questions sur **pdf to html c#** ou vous rencontrez un PDF 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convertir PDF en HTML avec Aspose.PDF pour .NET : Guide de sortie en flux](/pdf/english/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
-- [Convertir PDF en HTML avec Aspose.PDF pour .NET : Conserver les polices aux formats TTF et WOFF](/pdf/english/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
-- [Convertir HTML en PDF en C# avec Aspose.PDF : Guide complet](/pdf/english/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)
+- [Convertir PDF en HTML avec Aspose.PDF pour .NET : Guide de sortie en flux](/pdf/fr/net/conversion-export/convert-pdf-html-aspose-dotnet-guide/)
+- [Convertir PDF en HTML avec Aspose.PDF pour .NET : Conserver les polices aux formats TTF et WOFF](/pdf/fr/net/conversion-export/convert-pdf-html-aspose-net-truetype-woff/)
+- [Convertir HTML en PDF en C# avec Aspose.PDF : Guide complet](/pdf/fr/net/conversion-export/convert-html-pdf-aspose-pdf-net-csharp/)

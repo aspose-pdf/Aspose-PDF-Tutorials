@@ -267,5 +267,5 @@ Summary PDF saved to YOUR_DIRECTORY/Summary_out.pdf
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Πώς να δημιουργήσετε πελάτη OpenAI και να δημιουργήσετε PDF περίληψη σε C#](/pdf/english/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
-- [Πώς να μετατρέψετε PDF σε περίληψη με Aspose.Pdf.AI σε C#](/pdf/english/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)
+- [Πώς να δημιουργήσετε πελάτη OpenAI και να δημιουργήσετε PDF περίληψη σε C#](/pdf/el/net/document-creation/how-to-create-openai-client-and-generate-a-pdf-summary-in-c/)
+- [Πώς να μετατρέψετε PDF σε περίληψη με Aspose.Pdf.AI σε C#](/pdf/el/net/text-operations/how-to-convert-pdf-to-summary-with-aspose-pdf-ai-in-c/)

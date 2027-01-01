@@ -259,6 +259,6 @@ Next steps you might explore:
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Como adicionar e personalizar números de página em PDFs usando Aspose.PDF para .NET | Guia de Manipulação de Documentos](/pdf/english/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
-- [Como adicionar uma página vazia ao final de um PDF usando Aspose.PDF para .NET | Guia passo a passo](/pdf/english/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
-- [Criar documento PDF com Aspose.PDF – adicionar página, forma e salvar](/pdf/english/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)
+- [Como adicionar e personalizar números de página em PDFs usando Aspose.PDF para .NET | Guia de Manipulação de Documentos](/pdf/pt/net/document-manipulation/add-customize-page-numbers-aspose-pdf-dot-net/)
+- [Como adicionar uma página vazia ao final de um PDF usando Aspose.PDF para .NET | Guia passo a passo](/pdf/pt/net/document-manipulation/add-empty-page-end-pdf-aspose-pdf-net/)
+- [Criar documento PDF com Aspose.PDF – adicionar página, forma e salvar](/pdf/pt/net/document-creation/create-pdf-document-with-aspose-pdf-add-page-shape-save/)

@@ -239,6 +239,6 @@ Om du stöter på några
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till lager i PDF‑fil](/pdf/english/net/programming-with-document/addlayers/)
-- [Lägg till färgade linjelager i PDF‑filer med Aspose.PDF för .NET: En omfattande guide](/pdf/english/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
-- [Hur man skapar PDF‑lager med Aspose.PDF för Java – Steg‑för‑steg‑guide](/pdf/english/java/advanced-features/create-pdf-layers-aspose-java/)
+- [Lägg till lager i PDF‑fil](/pdf/sv/net/programming-with-document/addlayers/)
+- [Lägg till färgade linjelager i PDF‑filer med Aspose.PDF för .NET: En omfattande guide](/pdf/sv/net/advanced-features/add-colored-lines-pdfs-using-aspose-pdf-net/)
+- [Hur man skapar PDF‑lager med Aspose.PDF för Java – Steg‑för‑steg‑guide](/pdf/sv/java/advanced-features/create-pdf-layers-aspose-java/)

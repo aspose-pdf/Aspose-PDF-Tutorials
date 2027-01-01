@@ -299,6 +299,6 @@ Silakan sesuaikan kode untuk kebijakan keamanan Anda sendiri, dan bagikan pengal
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mengubah Bahasa Tanda Tangan PDF dengan Aspose.PDF untuk .NET](/pdf/english/net/digital-signatures/change-pdf-signature-language-aspose-net/)
+- [Cara Mengubah Bahasa Tanda Tangan PDF dengan Aspose.PDF untuk .NET](/pdf/id/net/digital-signatures/change-pdf-signature-language-aspose-net/)
 - [Tutorial Tanda Tangan Digital Aspose Pdf Net](/pdf/german/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
 - [Tutorial Tanda Tangan Digital Aspose Pdf Net](/pdf/french/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
