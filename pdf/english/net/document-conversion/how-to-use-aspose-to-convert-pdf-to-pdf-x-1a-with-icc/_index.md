@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: How to use Aspose to convert a PDF to PDF/X‑1A while specifying an ICC

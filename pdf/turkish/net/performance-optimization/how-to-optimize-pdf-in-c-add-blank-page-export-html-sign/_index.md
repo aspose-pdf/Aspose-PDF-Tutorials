@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: C# ile kayıpsız görüntü sıkıştırması, boş sayfa ekleme, PDF'yi HTML'ye

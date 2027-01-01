@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Maak een samenvattende PDF met Aspose.Pdf.AI en OpenAI in C#. Leer hoe

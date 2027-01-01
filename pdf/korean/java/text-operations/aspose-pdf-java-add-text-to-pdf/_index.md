@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java를 사용하여 기존 PDF 문서에 텍스트를 원활하게 추가하는 방법을 알아보세요. 이 가이드에서는 PDF 파일을 쉽게 로드, 편집 및 저장하는 방법을 다룹니다."
 "title": "Aspose.PDF for Java를 사용하여 PDF에 텍스트를 추가하는 방법: 포괄적인 가이드"

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-23
 description: สร้างเอกสาร PDF ด้วย C# อย่างรวดเร็ว เรียนรู้วิธีเพิ่มหน้าใน PDF, สร้างฟิลด์ฟอร์ม

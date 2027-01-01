@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Добавьте прозрачность в PDF с помощью Aspose.PDF для .NET, отредактируйте

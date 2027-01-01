@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Δημιουργήστε προσαρμοσμένη κατάσταση γραφικών σε PDF με το Aspose.Pdf.

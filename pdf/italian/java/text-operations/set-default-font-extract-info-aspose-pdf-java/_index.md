@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Scopri come impostare un font predefinito ed estrarre metadati come il numero di pagine dai PDF utilizzando Aspose.PDF per Java. Migliora l'elaborazione dei tuoi documenti con queste soluzioni automatizzate."
 "title": "Imposta il font predefinito ed estrai le informazioni PDF utilizzando Aspose.PDF Java"

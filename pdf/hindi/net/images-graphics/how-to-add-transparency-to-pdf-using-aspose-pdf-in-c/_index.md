@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Aspose.PDF for .NET का उपयोग करके PDF में पारदर्शिता जोड़ें, PDF संसाधनों

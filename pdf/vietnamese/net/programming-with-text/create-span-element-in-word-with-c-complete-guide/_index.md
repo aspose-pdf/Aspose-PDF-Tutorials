@@ -203,5 +203,5 @@ Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu c
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Thêm Phần tử Cấu trúc vào Phần tử trong PDF bằng Java](/pdf/vi/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
-- [Cách Thêm Văn bản vào PDF bằng Aspose.PDF for Java: Hướng dẫn Toàn diện](/pdf/vi/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
+- Cách Thêm Văn bản vào PDF bằng Aspose.PDF for Java: Hướng dẫn Toàn diện
 - [Cách Thêm Dấu Văn bản vào PDF bằng Aspose.PDF for Java](/pdf/vi/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)

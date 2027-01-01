@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: تعلم كيفية تغيير شفافية PDF في C# باستخدام Aspose.Pdf. يغطي هذا الدليل

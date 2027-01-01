@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: เพิ่มความโปร่งใสให้กับ PDF ด้วย Aspose.PDF สำหรับ .NET, แก้ไขทรัพยากร

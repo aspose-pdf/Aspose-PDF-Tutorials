@@ -228,4 +228,4 @@ A: يمكن لـ Apache PDFBox و iText تعديل إجراءات الفتح، �
 
 - [دورة Aspose.PDF Java: فتح، تحميل ملفات PDF والوصول إلى بيانات XMP Metadata بفعالية](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [إنشاء جدول محتويات (TOC) في ملفات PDF باستخدام Aspose.PDF for Java: دليل المطور](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [كيفية تشفير ملفات PDF باستخدام AES-256 مع Aspose.PDF for Java: دليل خطوة بخطوة](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
+- كيفية تشفير ملفات PDF باستخدام AES-256 مع Aspose.PDF for Java: دليل خطوة بخطوة

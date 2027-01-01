@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: C#でPDFドキュメントを作成するステップバイステップガイド。PDFへのページ追加方法、フィールドのリンク方法、そして手間なくPDFを保存する方法を学びましょう。

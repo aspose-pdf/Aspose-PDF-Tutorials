@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Jak używać Aspose do konwersji PDF na PDF/X‑1A przy określaniu profilu

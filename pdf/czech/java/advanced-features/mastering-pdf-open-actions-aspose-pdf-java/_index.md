@@ -236,4 +236,4 @@ A: Apache PDFBox a iText mohou manipulovat s open actions, ale mohou vyžadovat 
 
 - [Aspose.PDF Java Tutorial: Otevření, načtení PDF a efektivní přístup k XMP metadatům](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [Vytvoření obsahu (TOC) v PDF pomocí Aspose.PDF for Java: Průvodce pro vývojáře](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [Jak šifrovat PDF pomocí AES-256 s Aspose.PDF for Java: Krok za krokem](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
+- Jak šifrovat PDF pomocí AES-256 s Aspose.PDF for Java: Krok za krokem

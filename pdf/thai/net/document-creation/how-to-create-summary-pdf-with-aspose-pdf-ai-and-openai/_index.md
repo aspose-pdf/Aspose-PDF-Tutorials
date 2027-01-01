@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: สร้างไฟล์ PDF สรุปโดยใช้ Aspose.Pdf.AI และ OpenAI ใน C# เรียนรู้วิธีตั้งค่า

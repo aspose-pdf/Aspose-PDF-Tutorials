@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Ismerje meg, hogyan teheti biztonságossá PDF-dokumentumait AES-256 titkosítással Java nyelven az Aspose.PDF segítségével. Kövesse ezt az átfogó útmutatót a dokumentumok biztonságának fokozása és a bizalmas információk védelme érdekében."
 "title": "PDF-ek titkosítása AES-256 használatával az Aspose.PDF for Java segítségével – lépésről lépésre útmutató"

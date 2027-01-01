@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-10"
 "description": "Tìm hiểu cách tự động tạo PDF dựa trên Java bằng Aspose.PDF cho .NET, điều chỉnh hướng hình ảnh theo kích thước một cách linh hoạt."
 "title": "Hướng dẫn tạo PDF Java với Aspose: Định hướng hình ảnh động cho nhà phát triển .NET"

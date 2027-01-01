@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Cómo usar Aspose para convertir un PDF a PDF/X‑1A especificando un perfil

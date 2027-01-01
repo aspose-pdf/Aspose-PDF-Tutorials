@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: Vytvořte PDF dokument v C# s podrobným návodem krok za krokem. Naučte

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Jak použít Aspose k převodu PDF na PDF/X‑1A při specifikaci ICC profilu.

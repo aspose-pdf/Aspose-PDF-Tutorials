@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Vytvořte souhrnný PDF pomocí Aspose.Pdf.AI a OpenAI v C#. Naučte se,

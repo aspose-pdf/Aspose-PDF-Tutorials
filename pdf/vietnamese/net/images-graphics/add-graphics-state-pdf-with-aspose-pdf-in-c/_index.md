@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Thêm trạng thái đồ họa PDF bằng Aspose.Pdf trong C# để thay đổi độ trong

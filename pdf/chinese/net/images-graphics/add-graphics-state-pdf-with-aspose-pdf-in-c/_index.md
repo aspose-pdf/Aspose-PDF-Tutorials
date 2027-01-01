@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: 使用 Aspose.Pdf 在 C# 中添加图形状态 PDF，以修改 PDF 透明度。请按照本分步指南嵌入自定义图形状态并控制不透明度。

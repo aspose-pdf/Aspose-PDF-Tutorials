@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: C# में बिना गुणवत्ता खोए इमेज कंप्रेशन के साथ PDF को ऑप्टिमाइज़ करना,

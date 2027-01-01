@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Aspose.PDF ile Java'da AES-256 şifrelemesini kullanarak PDF belgelerinizi nasıl güvence altına alacağınızı öğrenin. Belge güvenliğini artırmak ve hassas bilgileri korumak için bu kapsamlı kılavuzu izleyin."
 "title": "Aspose.PDF for Java ile AES-256 Kullanarak PDF'leri Nasıl Şifreleyebilirsiniz? Adım Adım Kılavuz"

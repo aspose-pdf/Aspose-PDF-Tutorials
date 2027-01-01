@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Voeg een graphics state toe aan een PDF met Aspose.Pdf in C# om de transparantie

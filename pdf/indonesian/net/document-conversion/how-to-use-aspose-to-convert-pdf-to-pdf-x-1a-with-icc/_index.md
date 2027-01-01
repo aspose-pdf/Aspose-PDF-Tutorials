@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Cara menggunakan Aspose untuk mengonversi PDF ke PDF/X‑1A sambil menentukan

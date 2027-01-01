@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Aspose kullanarak bir PDF'yi ICC profili belirterek PDF/X‑1A'ye nasıl

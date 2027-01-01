@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: كيفية استخدام Aspose لتحويل ملف PDF إلى PDF/X‑1A مع تحديد ملف تعريف ICC.

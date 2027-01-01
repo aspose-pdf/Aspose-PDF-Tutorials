@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: Aprenda a alterar a transparência de PDFs em C# com Aspose.Pdf. Este

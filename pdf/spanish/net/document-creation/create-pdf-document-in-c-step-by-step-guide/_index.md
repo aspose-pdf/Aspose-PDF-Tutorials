@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: Crear documento PDF en C# con una guía paso a paso. Aprende cómo agregar

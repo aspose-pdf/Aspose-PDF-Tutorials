@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Créez un état graphique personnalisé dans un PDF avec Aspose.Pdf. Apprenez

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-10"
 "description": "Erfahren Sie, wie Sie die Java-basierte PDF-Erstellung mit Aspose.PDF für .NET automatisieren und die Bildausrichtung dynamisch anhand der Abmessungen anpassen."
 "title": "Java-PDF-Erstellung mit Aspose – Leitfaden zur dynamischen Bildausrichtung für .NET-Entwickler"

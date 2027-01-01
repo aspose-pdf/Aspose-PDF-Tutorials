@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Leer hoe je PDF in C# optimaliseert met verliesloze beeldcompressie,

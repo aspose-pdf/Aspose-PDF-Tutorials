@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: إضافة حالة رسومية إلى ملف PDF باستخدام Aspose.Pdf في C# لتعديل شفافية

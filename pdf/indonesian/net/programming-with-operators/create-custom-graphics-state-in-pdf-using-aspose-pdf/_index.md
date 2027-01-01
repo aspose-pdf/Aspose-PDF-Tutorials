@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Buat state grafik khusus dalam PDF dengan Aspose.Pdf. Pelajari cara mengedit

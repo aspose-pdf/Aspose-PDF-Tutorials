@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Aprenda a definir uma fonte padrão e extrair metadados, como contagem de páginas, de PDFs usando o Aspose.PDF para Java. Aprimore o processamento de documentos com estas soluções automatizadas."
 "title": "Definir fonte padrão e extrair informações do PDF usando Aspose.PDF Java"

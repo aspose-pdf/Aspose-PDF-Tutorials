@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: 在 C# 中建立 PDF 文件，提供逐步指南。學習如何向 PDF 添加頁面、如何連結欄位，以及如何在 C# 中輕鬆儲存 PDF。

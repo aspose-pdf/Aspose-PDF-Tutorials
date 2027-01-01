@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: 使用 Aspose.Pdf 在 PDF 中创建自定义图形状态。了解如何编辑 PDF 资源并仅需几步即可添加透明 PDF。

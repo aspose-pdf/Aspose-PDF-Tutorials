@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-10"
 "description": "Lär dig hur du automatiserar Java-baserad PDF-skapande med Aspose.PDF för .NET, och dynamiskt justerar bildorienteringen baserat på dimensioner."
 "title": "Skapande av Java PDF med Aspose's dynamiska bildorienteringsguide för .NET-utvecklare"

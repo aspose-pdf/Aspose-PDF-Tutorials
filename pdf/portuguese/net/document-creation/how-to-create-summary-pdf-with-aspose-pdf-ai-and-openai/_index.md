@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Crie um PDF resumido usando Aspose.Pdf.AI e OpenAI em C#. Aprenda como

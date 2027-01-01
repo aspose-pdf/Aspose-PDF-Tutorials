@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Crea un PDF di riepilogo usando Aspose.Pdf.AI e OpenAI in C#. Scopri

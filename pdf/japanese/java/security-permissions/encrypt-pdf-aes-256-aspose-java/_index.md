@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Aspose.PDF を使って、Java で AES-256 暗号化を使用して PDF ドキュメントを保護する方法を学びましょう。この包括的なガイドに従って、ドキュメントのセキュリティを強化し、機密情報を保護しましょう。"
 "title": "Aspose.PDF for JavaでAES-256を使用してPDFを暗号化する方法 - ステップバイステップガイド"

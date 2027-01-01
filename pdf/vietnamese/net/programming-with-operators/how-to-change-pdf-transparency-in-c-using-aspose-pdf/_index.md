@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: Tìm hiểu cách thay đổi độ trong suốt của PDF trong C# với Aspose.Pdf.

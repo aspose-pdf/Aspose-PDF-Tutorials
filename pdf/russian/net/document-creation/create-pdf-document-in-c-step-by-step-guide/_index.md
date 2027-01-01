@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: Создайте PDF‑документ на C# с пошаговым руководством. Узнайте, как добавлять

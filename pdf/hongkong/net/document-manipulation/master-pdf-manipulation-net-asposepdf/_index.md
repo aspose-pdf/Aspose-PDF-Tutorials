@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "了解如何使用 Aspose.PDF for .NET 高效管理 PDF。按照本詳細指南無縫地附加、提取和拆分 PDF 文件。"
 "title": "使用 Aspose.PDF: 掌握 .NET 中的 PDF 操作綜合指南"

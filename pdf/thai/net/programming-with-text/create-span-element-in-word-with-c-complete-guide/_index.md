@@ -203,5 +203,5 @@ class Program
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
 
 - [Add Structure Element into Element in PDF using Java](/pdf/th/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
-- [How to Add Text to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/th/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
+- How to Add Text to PDFs Using Aspose.PDF for Java: A Comprehensive Guide
 - [How to Add Text Stamps to PDFs Using Aspose.PDF for Java](/pdf/th/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)

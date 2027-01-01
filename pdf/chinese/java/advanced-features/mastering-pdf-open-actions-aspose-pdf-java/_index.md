@@ -230,4 +230,4 @@ A: Apache PDFBox 和 iText 可以操作打开动作，但可能需要更底层�
 
 - [Aspose.PDF Java 教程：打开、加载 PDF 并有效访问 XMP 元数据](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [使用 Aspose.PDF for Java 在 PDF 中创建目录（TOC）：开发者指南](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [使用 Aspose.PDF for Java 通过 AES-256 加密 PDF：分步指南](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
+- 使用 Aspose.PDF for Java 通过 AES-256 加密 PDF：分步指南

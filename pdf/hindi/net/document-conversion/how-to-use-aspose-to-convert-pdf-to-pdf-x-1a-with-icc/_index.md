@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Aspose का उपयोग करके PDF को PDF/X‑1A में परिवर्तित करने के लिए ICC प्रोफ़ाइल

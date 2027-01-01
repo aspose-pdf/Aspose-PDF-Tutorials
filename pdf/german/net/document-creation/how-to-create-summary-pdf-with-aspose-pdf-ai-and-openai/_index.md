@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Erstellen Sie ein Zusammenfassungs‑PDF mit Aspose.Pdf.AI und OpenAI in

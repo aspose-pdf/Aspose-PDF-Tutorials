@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: Naučte se, jak změnit průhlednost PDF v C# pomocí Aspose.Pdf. Tento krok‑za‑krokem

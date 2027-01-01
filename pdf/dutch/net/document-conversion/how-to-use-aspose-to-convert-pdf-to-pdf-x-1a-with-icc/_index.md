@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Hoe Aspose te gebruiken om een PDF naar PDF/X‑1A te converteren met een

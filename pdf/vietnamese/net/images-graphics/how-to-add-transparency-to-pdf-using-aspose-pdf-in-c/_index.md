@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Thêm độ trong suốt vào PDF bằng Aspose.PDF cho .NET, chỉnh sửa tài nguyên

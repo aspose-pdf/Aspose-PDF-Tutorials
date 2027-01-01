@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Naučte se, jak efektivně uspořádat více stránek PDF do nových rozvržení pomocí metody MakeNUp v Aspose.PDF .NET. Ideální pro newslettery, brožury a zprávy."
 "title": "Zvládněte metodu MakeNUp v Aspose.PDF .NET pro efektivní rozvržení PDF"

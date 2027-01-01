@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Naučte se, jak optimalizovat PDF v C# pomocí bezztrátové komprese obrázků,

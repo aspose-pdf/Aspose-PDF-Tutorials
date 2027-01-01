@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: C#와 Aspose.Pdf를 사용하여 PDF 투명도를 변경하는 방법을 배워보세요. 이 단계별 가이드는 PDF 불투명도, 블렌드

@@ -232,4 +232,4 @@ A: Apache PDFBox 與 iText 也能操作 open actions，但可能需要更低階�
 
 - [Aspose.PDF Java 教學：開啟、載入 PDF 並有效存取 XMP 中繼資料](/pdf/java/metadata-document-info/aspose-pdf-java-open-load-xmp-metadata/)
 - [使用 Aspose.PDF for Java 在 PDF 中建立目錄 (TOC)：開發者指南](/pdf/java/bookmarks-navigation/aspose-pdf-java-create-toc-in-pdfs/)
-- [如何使用 Aspose.PDF for Java 以 AES-256 加密 PDF：逐步指南](/pdf/java/security-permissions/encrypt-pdf-aes-256-aspose-java/)
+- 如何使用 Aspose.PDF for Java 以 AES-256 加密 PDF：逐步指南

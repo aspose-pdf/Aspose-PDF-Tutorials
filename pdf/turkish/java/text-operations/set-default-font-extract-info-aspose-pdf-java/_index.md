@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Aspose.PDF for Java kullanarak PDF'lerden varsayılan yazı tipini nasıl ayarlayacağınızı ve sayfa sayısı gibi meta verileri nasıl çıkaracağınızı öğrenin. Bu otomatik çözümlerle belge işlemenizi geliştirin."
 "title": "Varsayılan Yazı Tipini Ayarlayın ve Aspose.PDF Java Kullanarak PDF Bilgilerini Çıkarın"

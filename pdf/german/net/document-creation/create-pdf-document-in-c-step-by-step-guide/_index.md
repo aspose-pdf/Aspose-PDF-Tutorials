@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: Erstelle ein PDF‑Dokument in C# mit einer Schritt‑für‑Schritt‑Anleitung.

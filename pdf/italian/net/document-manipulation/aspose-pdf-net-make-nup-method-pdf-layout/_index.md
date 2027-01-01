@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Scopri come riorganizzare in modo efficiente più pagine PDF in nuovi layout utilizzando il metodo MakeNUp di Aspose.PDF .NET. Ideale per newsletter, brochure e report."
 "title": "Padroneggia il metodo MakeNUp di Aspose.PDF .NET per layout PDF efficienti"

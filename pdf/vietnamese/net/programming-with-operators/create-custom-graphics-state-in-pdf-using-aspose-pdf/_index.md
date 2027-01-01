@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Tạo trạng thái đồ họa tùy chỉnh trong PDF với Aspose.Pdf. Tìm hiểu cách

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Học cách tối ưu PDF trong C# với nén ảnh không mất dữ liệu, chèn trang

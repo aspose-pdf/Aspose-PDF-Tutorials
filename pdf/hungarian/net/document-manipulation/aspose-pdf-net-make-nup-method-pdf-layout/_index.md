@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Tanulja meg, hogyan rendezhet át hatékonyan több PDF-oldalt új elrendezésekbe az Aspose.PDF .NET MakeNUp metódusával. Ideális hírlevelekhez, brosúrákhoz és jelentésekhez."
 "title": "Sajátítsa el az Aspose.PDF .NET MakeNUp metódusát a hatékony PDF-elrendezésekhez"

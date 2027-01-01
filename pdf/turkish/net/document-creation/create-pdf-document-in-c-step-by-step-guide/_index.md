@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: C# ile adım adım kılavuzda PDF belgesi oluşturun. PDF'e sayfa eklemeyi,

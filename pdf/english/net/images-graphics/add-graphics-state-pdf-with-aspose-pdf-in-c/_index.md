@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Add graphics state pdf using Aspose.Pdf in C# to modify PDF transparency.

@@ -205,5 +205,5 @@ Ahora sabes exactamente cómo **crear un elemento span**, **agregar un span** a 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Agregar elemento de estructura dentro de un elemento en PDF usando Java](/pdf/es/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
-- [Cómo agregar texto a PDFs usando Aspose.PDF para Java: Guía completa](/pdf/es/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
+- Cómo agregar texto a PDFs usando Aspose.PDF para Java: Guía completa
 - [Cómo agregar sellos de texto a PDFs usando Aspose.PDF para Java](/pdf/es/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: Dowiedz się, jak zmienić przezroczystość PDF w C# przy użyciu Aspose.Pdf.

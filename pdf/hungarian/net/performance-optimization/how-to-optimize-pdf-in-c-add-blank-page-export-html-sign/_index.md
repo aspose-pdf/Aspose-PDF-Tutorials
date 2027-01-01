@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Tanulja meg, hogyan optimalizálja a PDF-et C#-ban veszteségmentes képtömörítéssel,

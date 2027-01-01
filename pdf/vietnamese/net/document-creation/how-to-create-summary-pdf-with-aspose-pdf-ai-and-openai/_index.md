@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Tạo PDF tóm tắt bằng Aspose.Pdf.AI và OpenAI trong C#. Tìm hiểu cách

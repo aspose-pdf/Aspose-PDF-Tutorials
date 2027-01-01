@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Naučte se, jak bez problémů přidávat text do existujících PDF dokumentů pomocí Aspose.PDF pro Javu. Tato příručka se zabývá snadným načítáním, úpravami a ukládáním PDF souborů."
 "title": "Jak přidat text do PDF pomocí Aspose.PDF pro Javu – Komplexní průvodce"

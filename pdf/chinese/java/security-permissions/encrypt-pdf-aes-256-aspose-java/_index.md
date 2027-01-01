@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "了解如何使用 Aspose.PDF 在 Java 中使用 AES-256 加密技术保护您的 PDF 文档。遵循这份全面的指南，增强文档安全性并保护敏感信息。"
 "title": "如何使用 Aspose.PDF for Java 加密 PDF（AES-256 算法）——分步指南"

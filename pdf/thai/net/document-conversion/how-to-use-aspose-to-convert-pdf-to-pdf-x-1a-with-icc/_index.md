@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: วิธีใช้ Aspose เพื่อแปลง PDF เป็น PDF/X‑1A พร้อมระบุโปรไฟล์ ICC. เรียนรู้ตัวเลือกการแปลง

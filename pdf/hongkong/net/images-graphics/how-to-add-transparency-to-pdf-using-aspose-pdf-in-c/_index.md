@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: 使用 Aspose.PDF for .NET 為 PDF 添加透明度，編輯 PDF 資源，並在單一可執行範例中儲存修改後的 PDF 檔案。

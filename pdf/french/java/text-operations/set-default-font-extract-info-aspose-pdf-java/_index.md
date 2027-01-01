@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Découvrez comment définir une police par défaut et extraire des métadonnées comme le nombre de pages de vos PDF avec Aspose.PDF pour Java. Optimisez le traitement de vos documents grâce à ces solutions automatisées."
 "title": "Définir la police par défaut et extraire les informations PDF à l'aide d'Aspose.PDF Java"

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: C# と Aspose.Pdf を使用して PDF の透明度を変更する方法を学びましょう。このステップバイステップガイドでは、PDF の不透明度、ブレンドモード、グラフィックスステートの編集について解説します。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: C#でAspose.Pdf.AIとOpenAIを使用して要約PDFを作成します。OpenAI APIキーの設定方法、PDF要約の生成方法、オプションのカスタマイズ方法を学びましょう。

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: Aspose.Pdf के साथ C# में PDF की पारदर्शिता कैसे बदलें, सीखें। यह चरण‑दर‑चरण

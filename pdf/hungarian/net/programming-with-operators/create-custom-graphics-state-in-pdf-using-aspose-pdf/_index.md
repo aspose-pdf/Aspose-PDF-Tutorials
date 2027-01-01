@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Egyedi grafikai állapot létrehozása PDF-ben az Aspose.Pdf segítségével.

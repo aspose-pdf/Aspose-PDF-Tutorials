@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: Aspose.Pdf ile C#’ta PDF şeffaflığını nasıl değiştireceğinizi öğrenin.

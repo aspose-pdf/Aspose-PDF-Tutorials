@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: أضف الشفافية إلى ملف PDF باستخدام Aspose.PDF لـ .NET، حرّر موارد PDF،

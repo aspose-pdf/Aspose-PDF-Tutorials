@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: C#에서 Aspose.Pdf를 사용하여 PDF 투명도를 수정하기 위해 그래픽 상태를 추가합니다. 사용자 정의 그래픽 상태를

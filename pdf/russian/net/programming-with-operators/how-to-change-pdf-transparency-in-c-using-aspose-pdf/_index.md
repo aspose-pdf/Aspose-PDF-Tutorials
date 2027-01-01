@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: Узнайте, как изменить прозрачность PDF в C# с помощью Aspose.Pdf. Это

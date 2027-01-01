@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: 學習如何在 C# 中使用 Aspose.Pdf 更改 PDF 透明度。本分步指南涵蓋 PDF 不透明度、混合模式與圖形狀態編輯。

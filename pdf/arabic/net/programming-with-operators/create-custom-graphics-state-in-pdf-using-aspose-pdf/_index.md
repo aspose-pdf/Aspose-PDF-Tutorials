@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: إنشاء حالة رسومات مخصصة في PDF باستخدام Aspose.Pdf. تعلم كيفية تعديل

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Naučte se, jak nastavit výchozí písmo a extrahovat metadata, jako je počet stránek, z PDF souborů pomocí Aspose.PDF pro Javu. Vylepšete zpracování dokumentů pomocí těchto automatizovaných řešení."
 "title": "Nastavení výchozího písma a extrakce informací o PDF pomocí Aspose.PDF v Javě"

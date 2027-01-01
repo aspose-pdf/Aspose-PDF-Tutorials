@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Aspose を使用して ICC プロファイルを指定しながら PDF を PDF/X‑1A に変換する方法。PDF 変換オプション、ICC

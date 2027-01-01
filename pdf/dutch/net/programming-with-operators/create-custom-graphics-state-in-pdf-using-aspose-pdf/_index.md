@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Maak een aangepaste grafische toestand in PDF met Aspose.Pdf. Leer hoe

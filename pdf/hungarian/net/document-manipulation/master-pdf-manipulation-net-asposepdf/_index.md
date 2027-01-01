@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Tanulja meg, hogyan kezelheti hatékonyan a PDF-fájlokat az Aspose.PDF for .NET segítségével. Ezzel a részletes útmutatóval zökkenőmentesen fűzhet hozzá, bonthat ki és oszthat fel PDF-fájlokat."
 "title": "PDF-manipuláció mestere .NET-ben az Aspose.PDF használatával – Átfogó útmutató"

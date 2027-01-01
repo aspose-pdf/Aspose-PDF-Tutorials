@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Lägg till grafikstatus i PDF med Aspose.Pdf i C# för att ändra PDF‑transparensen.

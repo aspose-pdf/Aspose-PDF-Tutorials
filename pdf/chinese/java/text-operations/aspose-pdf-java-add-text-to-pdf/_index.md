@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "学习如何使用 Aspose.PDF for Java 将文本无缝添加到现有 PDF 文档。本指南涵盖了轻松加载、编辑和保存 PDF 文件的方法。"
 "title": "如何使用 Aspose.PDF for Java 向 PDF 添加文本——综合指南"

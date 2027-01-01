@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Как использовать Aspose для конвертации PDF в PDF/X‑1A с указанием ICC‑профиля.

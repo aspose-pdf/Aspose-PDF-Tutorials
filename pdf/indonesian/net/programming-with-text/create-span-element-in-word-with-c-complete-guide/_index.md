@@ -205,5 +205,5 @@ Selamat coding, dan silakan tinggalkan komentar jika ada yang belum jelas!
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Tambahkan Elemen Struktur ke Elemen dalam PDF menggunakan Java](/pdf/id/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
-- [Cara Menambahkan Teks ke PDF Menggunakan Aspose.PDF untuk Java: Panduan Komprehensif](/pdf/id/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
+- Cara Menambahkan Teks ke PDF Menggunakan Aspose.PDF untuk Java: Panduan Komprehensif
 - [Cara Menambahkan Stempel Teks ke PDF Menggunakan Aspose.PDF untuk Java](/pdf/id/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)

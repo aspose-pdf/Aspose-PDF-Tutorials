@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Leer hoe u een standaardlettertype instelt en metadata zoals paginanummers uit pdf's haalt met Aspose.PDF voor Java. Verbeter uw documentverwerking met deze geautomatiseerde oplossingen."
 "title": "Standaardlettertype instellen en PDF-info extraheren met Aspose.PDF Java"

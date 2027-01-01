@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Create summary PDF using Aspose.Pdf.AI and OpenAI in C#. Learn how to

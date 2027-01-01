@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Skapa sammanfattnings‑PDF med Aspose.Pdf.AI och OpenAI i C#. Lär dig

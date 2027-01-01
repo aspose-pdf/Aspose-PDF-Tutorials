@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Átlátszóság hozzáadása PDF-hez az Aspose.PDF for .NET segítségével, PDF-erőforrások

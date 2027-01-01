@@ -271,5 +271,5 @@ Teraz wiesz, jak **utworzyć pusty słownik PDF** i **edytować zasoby PDF** prz
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Utwórz niestandardowy stan graficzny w PDF przy użyciu Aspose.Pdf](/pdf/pl/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
+- Utwórz niestandardowy stan graficzny w PDF przy użyciu Aspose.Pdf
 - [Jak utworzyć pusty stan graficzny w PDF przy użyciu C#](/pdf/pl/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

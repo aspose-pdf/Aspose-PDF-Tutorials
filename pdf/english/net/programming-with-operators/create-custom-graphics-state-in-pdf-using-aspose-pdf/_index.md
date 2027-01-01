@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Create custom graphics state in PDF with Aspose.Pdf. Learn how to edit

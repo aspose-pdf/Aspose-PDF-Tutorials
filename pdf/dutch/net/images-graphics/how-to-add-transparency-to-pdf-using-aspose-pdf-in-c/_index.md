@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Voeg transparantie toe aan PDF met Aspose.PDF voor .NET, bewerk PDF‑bronnen

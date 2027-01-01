@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Cách sử dụng Aspose để chuyển đổi PDF sang PDF/X‑1A đồng thời chỉ định

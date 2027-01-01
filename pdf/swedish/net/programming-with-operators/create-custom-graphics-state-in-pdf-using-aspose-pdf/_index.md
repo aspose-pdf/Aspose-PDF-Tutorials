@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Skapa anpassat grafikläge i PDF med Aspose.Pdf. Lär dig hur du redigerar

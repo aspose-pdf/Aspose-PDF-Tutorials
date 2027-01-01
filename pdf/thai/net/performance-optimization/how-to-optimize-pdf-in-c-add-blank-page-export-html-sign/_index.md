@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: เรียนรู้วิธีการปรับแต่ง PDF ใน C# ด้วยการบีบอัดภาพแบบไม่มีการสูญเสียข้อมูล,

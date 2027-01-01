@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Προσθέστε διαφάνεια σε PDF με το Aspose.PDF για .NET, επεξεργαστείτε

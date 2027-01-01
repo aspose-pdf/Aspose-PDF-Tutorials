@@ -269,5 +269,5 @@ Nyní víte, jak **vytvořit prázdný PDF slovník** objekty a **upravit PDF zd
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Vytvořit vlastní grafický stav v PDF pomocí Aspose.Pdf](/pdf/cs/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
+- Vytvořit vlastní grafický stav v PDF pomocí Aspose.Pdf
 - [Jak vytvořit prázdný grafický stav v PDF s C#](/pdf/cs/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

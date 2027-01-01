@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Scopri come aggiungere testo senza problemi ai documenti PDF esistenti utilizzando Aspose.PDF per Java. Questa guida illustra come caricare, modificare e salvare file PDF con facilità."
 "title": "Come aggiungere testo ai PDF utilizzando Aspose.PDF per Java: una guida completa"

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Pelajari cara mengatur font default dan mengekstrak metadata seperti jumlah halaman dari PDF menggunakan Aspose.PDF untuk Java. Tingkatkan pemrosesan dokumen Anda dengan solusi otomatis ini."
 "title": "Mengatur Font Default & Mengekstrak Info PDF Menggunakan Aspose.PDF Java"

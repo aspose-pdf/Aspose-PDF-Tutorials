@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: Maak een pdf‑document in C# met een stapsgewijze handleiding. Leer hoe

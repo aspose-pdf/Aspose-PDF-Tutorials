@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: สร้างสถานะกราฟิกแบบกำหนดเองใน PDF ด้วย Aspose.Pdf เรียนรู้วิธีแก้ไขทรัพยากร

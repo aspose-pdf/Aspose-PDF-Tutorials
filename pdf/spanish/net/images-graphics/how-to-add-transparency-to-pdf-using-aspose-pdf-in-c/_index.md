@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Añada transparencia a PDF con Aspose.PDF para .NET, edite los recursos

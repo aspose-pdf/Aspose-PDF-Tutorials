@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-24
 description: Μάθετε πώς να αλλάζετε τη διαφάνεια PDF σε C# με το Aspose.Pdf. Αυτός

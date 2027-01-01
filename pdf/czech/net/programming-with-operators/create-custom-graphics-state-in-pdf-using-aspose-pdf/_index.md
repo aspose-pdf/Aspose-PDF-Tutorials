@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Vytvořte vlastní grafický stav v PDF pomocí Aspose.Pdf. Naučte se, jak

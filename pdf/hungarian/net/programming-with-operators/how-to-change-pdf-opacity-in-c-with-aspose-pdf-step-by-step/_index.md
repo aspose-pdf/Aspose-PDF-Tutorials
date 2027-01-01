@@ -243,4 +243,4 @@ Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a techni
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [PDF átlátszóság módosítása Aspose.PDF‑vel – Teljes C# útmutató](/pdf/hu/net/programming-with-stamps-and-watermarks/change-pdf-opacity-with-aspose-pdf-complete-c-guide/)
-- [Hogyan változtassuk meg a PDF átlátszóságát C#‑ban az Aspose.Pdf használatával](/pdf/hu/net/programming-with-operators/how-to-change-pdf-transparency-in-c-using-aspose-pdf/)
+- Hogyan változtassuk meg a PDF átlátszóságát C#‑ban az Aspose.Pdf használatával

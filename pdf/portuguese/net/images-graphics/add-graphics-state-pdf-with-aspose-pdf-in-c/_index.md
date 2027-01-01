@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Adicione estado gráfico PDF usando Aspose.Pdf em C# para modificar a

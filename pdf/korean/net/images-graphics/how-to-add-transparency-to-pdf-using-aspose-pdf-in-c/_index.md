@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Aspose.PDF for .NET을 사용하여 PDF에 투명성을 추가하고, PDF 리소스를 편집하며, 단일 실행 가능한 예제에서

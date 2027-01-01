@@ -205,5 +205,5 @@ Feliz codificação, e sinta‑se à vontade para deixar um comentário se algo 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Add Structure Element into Element in PDF using Java](/pdf/pt/java/pdf-structure-elements/add-structure-element-into-element-in-pdf-using-java/)
-- [How to Add Text to PDFs Using Aspose.PDF for Java: A Comprehensive Guide](/pdf/pt/java/text-operations/aspose-pdf-java-add-text-to-pdf/)
+- How to Add Text to PDFs Using Aspose.PDF for Java: A Comprehensive Guide
 - [How to Add Text Stamps to PDFs Using Aspose.PDF for Java](/pdf/pt/java/watermarks-backgrounds/aspose-pdf-java-add-text-stamp/)

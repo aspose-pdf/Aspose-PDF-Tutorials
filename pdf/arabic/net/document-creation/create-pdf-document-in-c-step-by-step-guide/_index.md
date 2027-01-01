@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: إنشاء مستند PDF في C# مع دليل خطوة بخطوة. تعلم كيفية إضافة صفحات إلى

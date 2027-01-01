@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Lär dig hur du effektivt arrangerar om flera PDF-sidor till nya layouter med Aspose.PDF .NETs MakeNUp-metod. Perfekt för nyhetsbrev, broschyrer och rapporter."
 "title": "Bemästra Aspose.PDF .NETs MakeNUp-metod för effektiva PDF-layouter"

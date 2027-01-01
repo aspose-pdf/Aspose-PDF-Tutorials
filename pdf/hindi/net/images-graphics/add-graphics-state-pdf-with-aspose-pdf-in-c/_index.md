@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Aspose.Pdf का उपयोग करके C# में ग्राफ़िक्स स्टेट PDF जोड़ें ताकि PDF

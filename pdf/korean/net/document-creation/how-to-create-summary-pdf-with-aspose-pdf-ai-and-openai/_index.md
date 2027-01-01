@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: C#에서 Aspose.Pdf.AI와 OpenAI를 사용하여 요약 PDF를 만들기. OpenAI API 키 설정 방법, PDF

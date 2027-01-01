@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Erstellen Sie einen benutzerdefinierten Grafikzustand in PDF mit Aspose.Pdf.

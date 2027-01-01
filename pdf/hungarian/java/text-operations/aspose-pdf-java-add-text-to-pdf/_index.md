@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Ismerje meg, hogyan adhat zökkenőmentesen szöveget meglévő PDF dokumentumokhoz az Aspose.PDF for Java használatával. Ez az útmutató a PDF fájlok egyszerű betöltését, szerkesztését és mentését ismerteti."
 "title": "Hogyan adhatunk szöveget PDF-ekhez az Aspose.PDF for Java használatával – Átfogó útmutató"

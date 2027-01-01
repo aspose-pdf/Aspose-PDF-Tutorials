@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: Skapa pdf-dokument i C# med en steg‑för‑steg‑guide. Lär dig hur du lägger

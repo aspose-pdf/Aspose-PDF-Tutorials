@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Tìm hiểu cách sắp xếp lại hiệu quả nhiều trang PDF thành các bố cục mới bằng phương pháp MakeNUp của Aspose.PDF .NET. Lý tưởng cho bản tin, tờ rơi và báo cáo."
 "title": "Làm chủ phương pháp MakeNUp của Aspose.PDF .NET để có bố cục PDF hiệu quả"

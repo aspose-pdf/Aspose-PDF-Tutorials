@@ -273,5 +273,5 @@ Vous savez maintenant comment **créer des objets dictionnaire PDF vides** et **
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Créer un état graphique personnalisé dans un PDF avec Aspose.Pdf](/pdf/fr/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
+- Créer un état graphique personnalisé dans un PDF avec Aspose.Pdf
 - [Comment créer un état graphique vide dans un PDF avec C#](/pdf/fr/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Utwórz podsumowanie PDF przy użyciu Aspose.Pdf.AI i OpenAI w C#. Dowiedz

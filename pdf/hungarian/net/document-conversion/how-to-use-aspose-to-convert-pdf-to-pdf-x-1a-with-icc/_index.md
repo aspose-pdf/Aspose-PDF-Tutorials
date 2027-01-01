@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-09-08
 description: Hogyan használjuk az Aspose-t PDF PDF/X‑1A formátumba konvertálásához

@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Aspose.PDF .NETのMakeNUpメソッドを使用して、複数のPDFページを効率的に新しいレイアウトに並べ替える方法を学びましょう。ニュースレター、パンフレット、レポートなどに最適です。"
 "title": "効率的な PDF レイアウトを実現する Aspose.PDF .NET の MakeNUp メソッドをマスターする"

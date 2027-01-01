@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Créer un PDF de résumé en utilisant Aspose.Pdf.AI et OpenAI en C#. Apprenez

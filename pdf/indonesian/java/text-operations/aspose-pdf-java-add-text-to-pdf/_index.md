@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-14"
 "description": "Pelajari cara menambahkan teks ke dokumen PDF yang ada dengan mudah menggunakan Aspose.PDF untuk Java. Panduan ini mencakup cara memuat, mengedit, dan menyimpan file PDF dengan mudah."
 "title": "Cara Menambahkan Teks ke PDF Menggunakan Aspose.PDF untuk Java; Panduan Lengkap"

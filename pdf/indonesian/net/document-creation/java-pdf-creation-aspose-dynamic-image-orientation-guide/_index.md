@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-10"
 "description": "Pelajari cara mengotomatiskan pembuatan PDF berbasis Java menggunakan Aspose.PDF untuk .NET, menyesuaikan orientasi gambar secara dinamis berdasarkan dimensi."
 "title": "Panduan Pembuatan PDF Java dengan Orientasi Gambar Dinamis Aspose untuk Pengembang .NET"

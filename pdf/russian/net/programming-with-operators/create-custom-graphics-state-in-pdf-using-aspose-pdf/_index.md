@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Создайте пользовательское графическое состояние в PDF с помощью Aspose.Pdf.

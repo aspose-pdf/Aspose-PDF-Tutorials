@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: C# में Aspose.Pdf.AI और OpenAI का उपयोग करके सारांश PDF बनाएं। जानें

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-02-25
 description: PDF dokumentum létrehozása C#-ban lépésről‑lépésre útmutatóval. Tanulja

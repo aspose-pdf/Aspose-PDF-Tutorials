@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Pdf를 사용하여 PDF에서 사용자 정의 그래픽 상태를 생성합니다. 몇 단계만으로 PDF 리소스를 편집하고 투명도를

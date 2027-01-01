@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Lär dig hur du optimerar PDF i C# med förlustfri bildkomprimering, infogar

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-03-01
 description: Erfahren Sie, wie Sie PDF in C# mit verlustfreier Bildkompression optimieren,

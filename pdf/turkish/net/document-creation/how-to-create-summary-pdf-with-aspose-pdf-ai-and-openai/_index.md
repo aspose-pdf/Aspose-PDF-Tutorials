@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Aspose.Pdf.AI ve OpenAI kullanarak C#'te özet PDF oluşturun. OpenAI API

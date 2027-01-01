@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Grafikus állapot hozzáadása PDF-hez az Aspose.Pdf C# használatával a

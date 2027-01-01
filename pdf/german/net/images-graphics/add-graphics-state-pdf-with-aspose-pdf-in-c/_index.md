@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-07
 description: Grafikzustand PDF mit Aspose.Pdf in C# hinzufügen, um die PDF‑Transparenz

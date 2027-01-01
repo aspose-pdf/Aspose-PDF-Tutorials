@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-11-28
 description: Создайте PDF‑резюме с помощью Aspose.Pdf.AI и OpenAI на C#. Узнайте,

@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-10-17
 description: Aspose.PDF for .NET ile PDF'ye şeffaflık ekleyin, PDF kaynaklarını düzenleyin

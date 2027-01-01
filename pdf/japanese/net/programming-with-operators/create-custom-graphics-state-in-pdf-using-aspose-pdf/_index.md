@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Pdf を使用して PDF にカスタム グラフィックス状態を作成します。PDF のリソースを編集し、数ステップで透過 PDF

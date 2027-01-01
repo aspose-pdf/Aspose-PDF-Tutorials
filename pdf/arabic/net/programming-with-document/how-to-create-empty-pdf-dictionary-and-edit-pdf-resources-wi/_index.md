@@ -269,5 +269,5 @@ PDF updated successfully.
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة قابلة للتنفيذ مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [إنشاء حالة رسومية مخصصة في PDF باستخدام Aspose.Pdf](/pdf/ar/net/programming-with-operators/create-custom-graphics-state-in-pdf-using-aspose-pdf/)
+- إنشاء حالة رسومية مخصصة في PDF باستخدام Aspose.Pdf
 - [كيفية إنشاء حالة رسومية فارغة في PDF باستخدام C#](/pdf/ar/net/programming-with-operators/how-to-create-empty-graphics-state-in-a-pdf-with-c/)

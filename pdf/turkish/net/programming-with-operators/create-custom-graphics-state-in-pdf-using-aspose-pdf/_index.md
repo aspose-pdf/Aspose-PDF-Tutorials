@@ -1,4 +1,5 @@
 ---
+draft: true
 category: general
 date: 2026-08-20
 description: Aspose.Pdf ile PDF'de özel grafik durumu oluşturun. PDF kaynaklarını

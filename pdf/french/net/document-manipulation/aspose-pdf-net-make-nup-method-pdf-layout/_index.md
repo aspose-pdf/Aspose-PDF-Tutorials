@@ -1,4 +1,5 @@
 ---
+draft: true
 "date": "2025-04-13"
 "description": "Apprenez à réorganiser efficacement plusieurs pages PDF pour créer de nouvelles mises en page grâce à la méthode MakeNUp d'Aspose.PDF .NET. Idéal pour les newsletters, brochures et rapports."
 "title": "Maîtrisez la méthode MakeNUp d'Aspose.PDF .NET pour des mises en page PDF efficaces"
