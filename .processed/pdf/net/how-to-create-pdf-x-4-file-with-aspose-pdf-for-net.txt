@@ -1,0 +1,7 @@
+Title: How to create pdf/x-4 file with Aspose.PDF for .NET
+Slug: how-to-create-pdf-x-4-file-with-aspose-pdf-for-net
+Category: conversion-export
+ProcessedDate: 2027-01-02T06:58:56.424864
+SourceRepo: AI Search API
+Keywords: create pdf/x-4 file, export pdf as pdf/x-4, how to convert pdf to pdf/x-4
+PRNumber: 1133
