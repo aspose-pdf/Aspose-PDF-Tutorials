@@ -243,6 +243,6 @@ Trong hướng dẫn này, chúng tôi đã trình bày **cách đọc chữ ký
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [pdf signature extraction tutorial – How to List PDF Signatures in C#](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [How to Validate Signatures in PDF using Aspose – C# Tutorial](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [pdf signature extraction tutorial – How to List PDF Signatures in C#](/pdf/vi/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [Check PDF for Signatures – How to List Signatures in C# with Aspose.PDF](/pdf/vi/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [How to Validate Signatures in PDF using Aspose – C# Tutorial](/pdf/vi/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

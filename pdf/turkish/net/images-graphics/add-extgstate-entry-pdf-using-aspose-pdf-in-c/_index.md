@@ -232,6 +232,6 @@ Daha derinlemesine bilgi için resmi Aspose.Pdf belgelerinde [graphics state obj
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsamaktadır. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Add custom ExtGState PDF with Aspose.PDF – step‑by‑step guide](/pdf/english/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Add graphics state to PDF using Aspose.PDF for .NET (C#)](/pdf/english/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
-- [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Add custom ExtGState PDF with Aspose.PDF – step‑by‑step guide](/pdf/tr/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Add graphics state to PDF using Aspose.PDF for .NET (C#)](/pdf/tr/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
+- [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/tr/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)

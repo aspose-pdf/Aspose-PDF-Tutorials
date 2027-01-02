@@ -214,6 +214,6 @@ class Program
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσθήκη πεδίου κειμένου Aspose Pdf Net](/pdf/spanish/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Προσθήκη πεδίου κειμένου Aspose Pdf Net](/pdf/german/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Προσθήκη πεδίου κειμένου Aspose Pdf Net](/pdf/french/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Προσθήκη πεδίου κειμένου Aspose Pdf Net](/pdf/el/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Προσθήκη πεδίου κειμένου Aspose Pdf Net](/pdf/el/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Προσθήκη πεδίου κειμένου Aspose Pdf Net](/pdf/el/net/forms-annotations/add-textbox-field-aspose-pdf-net/)

@@ -238,6 +238,6 @@ dotnet run --project PdfSignatureReader.csproj
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명이 포함된 완전한 코드 예제가 제공되어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [PDF 서명 추출 튜토리얼 – C#에서 PDF 서명 나열하기](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [PDF 서명 확인 – Aspose.PDF를 사용한 C#에서 서명 나열하기](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [Aspose를 사용한 PDF 서명 검증 방법 – C# 튜토리얼](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [PDF 서명 추출 튜토리얼 – C#에서 PDF 서명 나열하기](/pdf/ko/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [PDF 서명 확인 – Aspose.PDF를 사용한 C#에서 서명 나열하기](/pdf/ko/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [Aspose를 사용한 PDF 서명 검증 방법 – C# 튜토리얼](/pdf/ko/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

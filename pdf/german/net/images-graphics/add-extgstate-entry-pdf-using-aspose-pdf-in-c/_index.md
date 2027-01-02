@@ -232,6 +232,6 @@ Für weiterführende Informationen siehe die offizielle Aspose.Pdf‑Dokumentati
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Benutzerdefiniertes ExtGState‑PDF mit Aspose.PDF hinzufügen – Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Graphics‑State zu PDF hinzufügen mit Aspose.PDF für .NET (C#)](/pdf/english/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
-- [Transparenz zu PDF hinzufügen mit Aspose PDF in C# – Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Benutzerdefiniertes ExtGState‑PDF mit Aspose.PDF hinzufügen – Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Graphics‑State zu PDF hinzufügen mit Aspose.PDF für .NET (C#)](/pdf/de/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
+- [Transparenz zu PDF hinzufügen mit Aspose PDF in C# – Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)

@@ -230,6 +230,6 @@ class AddExtGStateExample
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。
 
-- [Add custom ExtGState PDF with Aspose.PDF – step‑by‑step guide](/pdf/english/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Add graphics state to PDF using Aspose.PDF for .NET (C#)](/pdf/english/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
-- [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Add custom ExtGState PDF with Aspose.PDF – step‑by‑step guide](/pdf/zh/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Add graphics state to PDF using Aspose.PDF for .NET (C#)](/pdf/zh/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
+- [Add Transparency to PDF with Aspose PDF in C# – Step‑by‑Step Guide](/pdf/zh/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)

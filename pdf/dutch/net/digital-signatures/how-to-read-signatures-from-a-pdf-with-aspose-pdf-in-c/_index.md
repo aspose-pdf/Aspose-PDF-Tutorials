@@ -240,6 +240,6 @@ In deze gids hebben we **hoe handtekeningen** uit een PDF te lezen met Aspose.PD
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om u te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in uw eigen projecten te verkennen.
 
-- [pdf handtekening extractie tutorial – Hoe PDF-handtekeningen te lijsten in C#](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [Controleer PDF op handtekeningen – Hoe handtekeningen te lijsten in C# met Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [Hoe handtekeningen te valideren in PDF met Aspose – C# tutorial](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [pdf handtekening extractie tutorial – Hoe PDF-handtekeningen te lijsten in C#](/pdf/nl/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [Controleer PDF op handtekeningen – Hoe handtekeningen te lijsten in C# met Aspose.PDF](/pdf/nl/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [Hoe handtekeningen te valideren in PDF met Aspose – C# tutorial](/pdf/nl/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

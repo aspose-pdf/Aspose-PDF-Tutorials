@@ -222,6 +222,6 @@ Mở `Summary_out.pdf` sẽ hiển thị cùng một tóm tắt được định
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Cách khởi tạo client OpenAI API trong C# với Aspose.Pdf.AI và tóm tắt PDF bằng AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Cách Trích xuất & Lưu các Trang PDF Cụ thể Sử dụng Aspose.PDF cho .NET - Hướng Dẫn Toàn Diện](/pdf/english/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
-- [Trích xuất Giá Trị Trường PDF Sử dụng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/english/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)
+- [Cách khởi tạo client OpenAI API trong C# với Aspose.Pdf.AI và tóm tắt PDF bằng AI](/pdf/vi/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Cách Trích xuất & Lưu các Trang PDF Cụ thể Sử dụng Aspose.PDF cho .NET - Hướng Dẫn Toàn Diện](/pdf/vi/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
+- [Trích xuất Giá Trị Trường PDF Sử dụng Aspose.PDF cho .NET: Hướng Dẫn Từng Bước](/pdf/vi/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)

@@ -210,6 +210,6 @@ class Program
 
 以下教學與本指南的技巧緊密相關，提供完整的程式碼範例與逐步說明，協助您掌握更多 API 功能並探索其他實作方式。
 
-- [Add Textbox Field Aspose Pdf Net](/pdf/spanish/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Add Textbox Field Aspose Pdf Net](/pdf/german/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Add Textbox Field Aspose Pdf Net](/pdf/french/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Add Textbox Field Aspose Pdf Net](/pdf/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Add Textbox Field Aspose Pdf Net](/pdf/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Add Textbox Field Aspose Pdf Net](/pdf/net/forms-annotations/add-textbox-field-aspose-pdf-net/)

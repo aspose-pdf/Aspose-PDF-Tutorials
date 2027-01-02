@@ -244,6 +244,6 @@ In diesem Leitfaden haben wir **wie man Signaturen** aus einer PDF mit Aspose.PD
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [PDF‑Signatur‑Extraktionstutorial – Wie man PDF‑Signaturen in C# auflistet](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [PDF auf Signaturen prüfen – Wie man Signaturen in C# mit Aspose.PDF auflistet](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [Wie man Signaturen in PDF mit Aspose validiert – C#‑Tutorial](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [PDF‑Signatur‑Extraktionstutorial – Wie man PDF‑Signaturen in C# auflistet](/pdf/de/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [PDF auf Signaturen prüfen – Wie man Signaturen in C# mit Aspose.PDF auflistet](/pdf/de/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [Wie man Signaturen in PDF mit Aspose validiert – C#‑Tutorial](/pdf/de/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

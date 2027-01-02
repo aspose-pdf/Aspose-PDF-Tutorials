@@ -210,6 +210,6 @@ class Program
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連テーマを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能や別実装アプローチを自分のプロジェクトでマスターできます。
 
-- [Add Textbox Field Aspose Pdf Net](/pdf/spanish/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Add Textbox Field Aspose Pdf Net](/pdf/german/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Add Textbox Field Aspose Pdf Net](/pdf/french/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Add Textbox Field Aspose Pdf Net](/pdf/ja/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Add Textbox Field Aspose Pdf Net](/pdf/ja/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Add Textbox Field Aspose Pdf Net](/pdf/ja/net/forms-annotations/add-textbox-field-aspose-pdf-net/)

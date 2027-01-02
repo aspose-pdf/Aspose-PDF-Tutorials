@@ -243,6 +243,6 @@ I den här guiden demonstrerade vi **hur man läser signaturer** från en PDF me
 
 De följande handledningarna täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [pdf signaturutdragning handledning – Hur man listar PDF‑signaturer i C#](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [Kontrollera PDF för signaturer – Hur man listar signaturer i C# med Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [Hur man validerar signaturer i PDF med Aspose – C# handledning](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [pdf signaturutdragning handledning – Hur man listar PDF‑signaturer i C#](/pdf/sv/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [Kontrollera PDF för signaturer – Hur man listar signaturer i C# med Aspose.PDF](/pdf/sv/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [Hur man validerar signaturer i PDF med Aspose – C# handledning](/pdf/sv/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

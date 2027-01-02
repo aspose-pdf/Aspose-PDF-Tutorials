@@ -241,6 +241,6 @@ Ebben az útmutatóban bemutattuk, **hogyan olvassuk ki az aláírásokat** egy 
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [PDF aláírás kinyerési oktatóanyag – Hogyan listázzuk a PDF-aláírásokat C#-ban](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [PDF aláírások ellenőrzése – Hogyan listázzuk az aláírásokat C#-ban az Aspose.PDF használatával](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [Hogyan validáljuk az aláírásokat PDF-ben az Aspose használatával – C# oktatóanyag](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [PDF aláírás kinyerési oktatóanyag – Hogyan listázzuk a PDF-aláírásokat C#-ban](/pdf/hu/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [PDF aláírások ellenőrzése – Hogyan listázzuk az aláírásokat C#-ban az Aspose.PDF használatával](/pdf/hu/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [Hogyan validáljuk az aláírásokat PDF-ben az Aspose használatával – C# oktatóanyag](/pdf/hu/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

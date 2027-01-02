@@ -208,6 +208,6 @@ class Program
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Metin Kutusu Alanı Ekle Aspose Pdf Net](/pdf/spanish/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Metin Kutusu Alanı Ekle Aspose Pdf Net](/pdf/german/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Metin Kutusu Alanı Ekle Aspose Pdf Net](/pdf/french/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Metin Kutusu Alanı Ekle Aspose Pdf Net](/pdf/tr/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Metin Kutusu Alanı Ekle Aspose Pdf Net](/pdf/tr/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Metin Kutusu Alanı Ekle Aspose Pdf Net](/pdf/tr/net/forms-annotations/add-textbox-field-aspose-pdf-net/)

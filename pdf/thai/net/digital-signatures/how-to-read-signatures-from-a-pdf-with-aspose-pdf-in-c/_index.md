@@ -238,6 +238,6 @@ dotnet run --project PdfSignatureReader.csproj
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง.
 
-- [บทแนะนำการสกัดลายเซ็น PDF – วิธีแสดงรายการลายเซ็น PDF ใน C#](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [ตรวจสอบ PDF สำหรับลายเซ็น – วิธีแสดงรายการลายเซ็นใน C# ด้วย Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [วิธีตรวจสอบลายเซ็นใน PDF ด้วย Aspose – บทแนะนำ C#](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [บทแนะนำการสกัดลายเซ็น PDF – วิธีแสดงรายการลายเซ็น PDF ใน C#](/pdf/th/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [ตรวจสอบ PDF สำหรับลายเซ็น – วิธีแสดงรายการลายเซ็นใน C# ด้วย Aspose.PDF](/pdf/th/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [วิธีตรวจสอบลายเซ็นใน PDF ด้วย Aspose – บทแนะนำ C#](/pdf/th/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

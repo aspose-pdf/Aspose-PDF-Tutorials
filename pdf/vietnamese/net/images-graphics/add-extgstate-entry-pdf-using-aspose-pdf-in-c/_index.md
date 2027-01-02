@@ -231,6 +231,6 @@ Bây giờ bạn đã biết **cách thêm extgstate entry pdf**, bạn có th�
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Thêm ExtGState tùy chỉnh vào PDF với Aspose.PDF – hướng dẫn chi tiết](/pdf/english/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Thêm trạng thái đồ họa vào PDF bằng Aspose.PDF cho .NET (C#)](/pdf/english/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
-- [Thêm độ trong suốt vào PDF với Aspose PDF trong C# – Hướng dẫn chi tiết](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Thêm ExtGState tùy chỉnh vào PDF với Aspose.PDF – hướng dẫn chi tiết](/pdf/vi/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Thêm trạng thái đồ họa vào PDF bằng Aspose.PDF cho .NET (C#)](/pdf/vi/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
+- [Thêm độ trong suốt vào PDF với Aspose PDF trong C# – Hướng dẫn chi tiết](/pdf/vi/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)

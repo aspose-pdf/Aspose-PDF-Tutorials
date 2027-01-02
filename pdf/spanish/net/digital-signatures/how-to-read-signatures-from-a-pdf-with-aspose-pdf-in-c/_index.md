@@ -241,6 +241,6 @@ En esta guía demostramos **cómo leer firmas** de un PDF usando Aspose.PDF para
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [tutorial de extracción de firmas PDF – Cómo listar firmas PDF en C#](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [Comprobar PDF en busca de firmas – Cómo listar firmas en C# con Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [Cómo validar firmas en PDF usando Aspose – Tutorial C#](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [tutorial de extracción de firmas PDF – Cómo listar firmas PDF en C#](/pdf/es/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [Comprobar PDF en busca de firmas – Cómo listar firmas en C# con Aspose.PDF](/pdf/es/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [Cómo validar firmas en PDF usando Aspose – Tutorial C#](/pdf/es/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

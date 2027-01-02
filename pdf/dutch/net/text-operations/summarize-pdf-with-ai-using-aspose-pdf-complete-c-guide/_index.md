@@ -223,6 +223,6 @@ Het openen van `Summary_out.pdf` toont dezelfde samenvatting, maar dan opgemaakt
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe OpenAI API‑client initialiseren in C# met Aspose.Pdf.AI en PDF met AI samenvatten](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Hoe specifieke PDF‑pagina's extraheren & opslaan met Aspose.PDF voor .NET – Een uitgebreide gids](/pdf/english/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
-- [PDF‑veldwaarden extraheren met Aspose.PDF voor .NET: Een stap‑voor‑stap gids](/pdf/english/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)
+- [Hoe OpenAI API‑client initialiseren in C# met Aspose.Pdf.AI en PDF met AI samenvatten](/pdf/nl/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Hoe specifieke PDF‑pagina's extraheren & opslaan met Aspose.PDF voor .NET – Een uitgebreide gids](/pdf/nl/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
+- [PDF‑veldwaarden extraheren met Aspose.PDF voor .NET: Een stap‑voor‑stap gids](/pdf/nl/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)

@@ -233,6 +233,6 @@ Untuk pendalaman lebih lanjut, lihat dokumentasi resmi Aspose.Pdf tentang [objek
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Tambahkan ExtGState PDF khusus dengan Aspose.PDF – panduan langkah‑demi‑langkah](/pdf/english/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Tambahkan graphics state ke PDF menggunakan Aspose.PDF untuk .NET (C#)](/pdf/english/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
-- [Tambahkan Transparansi ke PDF dengan Aspose PDF di C# – Panduan Langkah‑demi‑Langkah](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Tambahkan ExtGState PDF khusus dengan Aspose.PDF – panduan langkah‑demi‑langkah](/pdf/id/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Tambahkan graphics state ke PDF menggunakan Aspose.PDF untuk .NET (C#)](/pdf/id/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
+- [Tambahkan Transparansi ke PDF dengan Aspose PDF di C# – Panduan Langkah‑demi‑Langkah](/pdf/id/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)

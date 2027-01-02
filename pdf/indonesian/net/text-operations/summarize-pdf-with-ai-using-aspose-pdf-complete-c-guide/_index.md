@@ -222,6 +222,6 @@ Membuka `Summary_out.pdf` menampilkan ringkasan yang sama dalam format dokumen P
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Cara menginisialisasi klien OpenAI API di C# dengan Aspose.Pdf.AI dan merangkum PDF dengan AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Cara Mengekstrak & Menyimpan Halaman PDF Spesifik Menggunakan Aspose.PDF untuk .NET - Panduan Komprehensif](/pdf/english/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
-- [Mengekstrak Nilai Field PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah-demi-Langkah](/pdf/english/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)
+- [Cara menginisialisasi klien OpenAI API di C# dengan Aspose.Pdf.AI dan merangkum PDF dengan AI](/pdf/id/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Cara Mengekstrak & Menyimpan Halaman PDF Spesifik Menggunakan Aspose.PDF untuk .NET - Panduan Komprehensif](/pdf/id/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
+- [Mengekstrak Nilai Field PDF Menggunakan Aspose.PDF untuk .NET: Panduan Langkah-demi-Langkah](/pdf/id/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)

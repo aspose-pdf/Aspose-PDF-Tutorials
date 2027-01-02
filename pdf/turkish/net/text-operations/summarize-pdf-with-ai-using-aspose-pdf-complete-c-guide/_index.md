@@ -220,6 +220,6 @@ PDF summary saved to: C:\Path\To\PdfSummarizer\Data\Summary_out.pdf
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri içerir.
 
-- [C#'ta Aspose.Pdf.AI ile OpenAI API istemcisini nasıl başlatılır ve AI ile PDF özetlenir](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Aspose.PDF for .NET kullanarak Belirli PDF Sayfalarını Nasıl Çıkarıp Kaydedilir – Kapsamlı Rehber](/pdf/english/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
-- [Aspose.PDF for .NET ile PDF Alan Değerlerini Çıkarma: Adım Adım Kılavuz](/pdf/english/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)
+- [C#'ta Aspose.Pdf.AI ile OpenAI API istemcisini nasıl başlatılır ve AI ile PDF özetlenir](/pdf/tr/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Aspose.PDF for .NET kullanarak Belirli PDF Sayfalarını Nasıl Çıkarıp Kaydedilir – Kapsamlı Rehber](/pdf/tr/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
+- [Aspose.PDF for .NET ile PDF Alan Değerlerini Çıkarma: Adım Adım Kılavuz](/pdf/tr/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)

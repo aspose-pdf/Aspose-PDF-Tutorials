@@ -219,6 +219,6 @@ PDF summary saved to: C:\Path\To\PdfSummarizer\Data\Summary_out.pdf
 
 以下教程涵盖了与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在自己的项目中探索替代实现方案。
 
-- [如何在 C# 中使用 Aspose.Pdf.AI 初始化 OpenAI API 客户端并使用 AI 摘要 PDF](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [使用 Aspose.PDF for .NET 提取并保存特定 PDF 页面 – 综合指南](/pdf/english/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
-- [使用 Aspose.PDF for .NET 提取 PDF 字段值 – 步骤指南](/pdf/english/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)
+- [如何在 C# 中使用 Aspose.Pdf.AI 初始化 OpenAI API 客户端并使用 AI 摘要 PDF](/pdf/zh/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [使用 Aspose.PDF for .NET 提取并保存特定 PDF 页面 – 综合指南](/pdf/zh/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
+- [使用 Aspose.PDF for .NET 提取 PDF 字段值 – 步骤指南](/pdf/zh/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)

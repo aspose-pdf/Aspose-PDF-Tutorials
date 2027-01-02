@@ -221,6 +221,6 @@ PDF summary saved to: C:\Path\To\PdfSummarizer\Data\Summary_out.pdf
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 숙달하고, 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
 
-- [C#에서 Aspose.Pdf.AI와 함께 OpenAI API 클라이언트를 초기화하고 AI로 PDF를 요약하는 방법](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Aspose.PDF for .NET을 사용하여 특정 PDF 페이지를 추출 및 저장하는 방법 - 종합 가이드](/pdf/english/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
-- [Aspose.PDF for .NET을 사용하여 PDF 필드 값을 추출하는 방법: 단계별 가이드](/pdf/english/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)
+- [C#에서 Aspose.Pdf.AI와 함께 OpenAI API 클라이언트를 초기화하고 AI로 PDF를 요약하는 방법](/pdf/ko/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Aspose.PDF for .NET을 사용하여 특정 PDF 페이지를 추출 및 저장하는 방법 - 종합 가이드](/pdf/ko/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
+- [Aspose.PDF for .NET을 사용하여 PDF 필드 값을 추출하는 방법: 단계별 가이드](/pdf/ko/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)

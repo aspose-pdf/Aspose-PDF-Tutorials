@@ -240,6 +240,6 @@ Dalam panduan ini kami menunjukkan **cara membaca tanda tangan** dari PDF menggu
 
 Tutorial berikut mencakup topik yang terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [tutorial ekstraksi tanda tangan pdf – Cara Menampilkan Tanda Tangan PDF di C#](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [Periksa PDF untuk Tanda Tangan – Cara Menampilkan Tanda Tangan di C# dengan Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [Cara Memvalidasi Tanda Tangan di PDF menggunakan Aspose – Tutorial C#](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [tutorial ekstraksi tanda tangan pdf – Cara Menampilkan Tanda Tangan PDF di C#](/pdf/id/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [Periksa PDF untuk Tanda Tangan – Cara Menampilkan Tanda Tangan di C# dengan Aspose.PDF](/pdf/id/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [Cara Memvalidasi Tanda Tangan di PDF menggunakan Aspose – Tutorial C#](/pdf/id/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

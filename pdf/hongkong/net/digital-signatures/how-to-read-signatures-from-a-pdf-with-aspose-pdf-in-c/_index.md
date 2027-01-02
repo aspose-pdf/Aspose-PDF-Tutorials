@@ -239,6 +239,6 @@ dotnet run --project PdfSignatureReader.csproj
 
 以下教學涵蓋與本指南技術密切相關的主題，並以完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [pdf 簽章提取教學 – 如何在 C# 中列出 PDF 簽章](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [檢查 PDF 簽章 – 如何在 C# 使用 Aspose.PDF 列出簽章](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [如何使用 Aspose 驗證 PDF 簽章 – C# 教學](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [pdf 簽章提取教學 – 如何在 C# 中列出 PDF 簽章](/pdf/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [檢查 PDF 簽章 – 如何在 C# 使用 Aspose.PDF 列出簽章](/pdf/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [如何使用 Aspose 驗證 PDF 簽章 – C# 教學](/pdf/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

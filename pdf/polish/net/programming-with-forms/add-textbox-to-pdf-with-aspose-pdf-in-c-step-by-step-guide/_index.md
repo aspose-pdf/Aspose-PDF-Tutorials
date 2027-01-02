@@ -215,6 +215,6 @@ class Program
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj pole tekstowe Aspose Pdf Net](/pdf/spanish/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Dodaj pole tekstowe Aspose Pdf Net](/pdf/german/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
-- [Dodaj pole tekstowe Aspose Pdf Net](/pdf/french/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Dodaj pole tekstowe Aspose Pdf Net](/pdf/pl/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Dodaj pole tekstowe Aspose Pdf Net](/pdf/pl/net/forms-annotations/add-textbox-field-aspose-pdf-net/)
+- [Dodaj pole tekstowe Aspose Pdf Net](/pdf/pl/net/forms-annotations/add-textbox-field-aspose-pdf-net/)

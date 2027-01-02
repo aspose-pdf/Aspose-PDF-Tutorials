@@ -239,6 +239,6 @@ dotnet run --project PdfSignatureReader.csproj
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [دليل استخراج توقيع PDF – كيفية سرد توقيعات PDF في C#](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [تحقق من PDF للتوقيعات – كيفية سرد التوقيعات في C# باستخدام Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [كيفية التحقق من صحة التوقيعات في PDF باستخدام Aspose – دليل C#](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [دليل استخراج توقيع PDF – كيفية سرد توقيعات PDF في C#](/pdf/ar/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [تحقق من PDF للتوقيعات – كيفية سرد التوقيعات في C# باستخدام Aspose.PDF](/pdf/ar/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [كيفية التحقق من صحة التوقيعات في PDF باستخدام Aspose – دليل C#](/pdf/ar/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

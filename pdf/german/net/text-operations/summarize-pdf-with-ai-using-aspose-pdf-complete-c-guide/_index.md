@@ -222,6 +222,6 @@ Das Öffnen von `Summary_out.pdf` zeigt dieselbe Zusammenfassung, formatiert als
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Wie man den OpenAI‑API‑Client in C# mit Aspose.Pdf.AI initialisiert und PDF mit KI zusammenfasst](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Wie man bestimmte PDF‑Seiten mit Aspose.PDF für .NET extrahiert und speichert – ein umfassender Leitfaden](/pdf/english/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
-- [PDF‑Feldwerte mit Aspose.PDF für .NET extrahieren: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/english/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)
+- [Wie man den OpenAI‑API‑Client in C# mit Aspose.Pdf.AI initialisiert und PDF mit KI zusammenfasst](/pdf/de/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Wie man bestimmte PDF‑Seiten mit Aspose.PDF für .NET extrahiert und speichert – ein umfassender Leitfaden](/pdf/de/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
+- [PDF‑Feldwerte mit Aspose.PDF für .NET extrahieren: Eine Schritt‑für‑Schritt‑Anleitung](/pdf/de/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)

@@ -231,6 +231,6 @@ Pro podrobnější informace si prohlédněte oficiální dokumentaci Aspose.Pdf
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Přidat vlastní ExtGState PDF s Aspose.PDF – krok za krokem průvodce](/pdf/english/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Přidat graphics state do PDF pomocí Aspose.PDF pro .NET (C#)](/pdf/english/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
-- [Přidat průhlednost do PDF s Aspose PDF v C# – krok za krokem průvodce](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Přidat vlastní ExtGState PDF s Aspose.PDF – krok za krokem průvodce](/pdf/cs/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Přidat graphics state do PDF pomocí Aspose.PDF pro .NET (C#)](/pdf/cs/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
+- [Přidat průhlednost do PDF s Aspose PDF v C# – krok za krokem průvodce](/pdf/cs/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)

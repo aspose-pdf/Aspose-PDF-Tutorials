@@ -231,6 +231,6 @@ För djupare kunskap, se den officiella Aspose.Pdf‑dokumentationen om [graphic
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](/pdf/english/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Lägg till grafik‑tillstånd i PDF med Aspose.PDF för .NET (C#)](/pdf/english/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
-- [Lägg till transparens i PDF med Aspose PDF i C# – steg‑för‑steg‑guide](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Lägg till anpassad ExtGState PDF med Aspose.PDF – steg‑för‑steg‑guide](/pdf/sv/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Lägg till grafik‑tillstånd i PDF med Aspose.PDF för .NET (C#)](/pdf/sv/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
+- [Lägg till transparens i PDF med Aspose PDF i C# – steg‑för‑steg‑guide](/pdf/sv/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)

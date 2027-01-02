@@ -242,6 +242,6 @@ dotnet run --project PdfSignatureReader.csproj
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με εξηγήσεις βήμα‑βήμα για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [εκμάθηση εξαγωγής υπογραφής PDF – Πώς να Καταγράψετε Υπογραφές PDF σε C#](/pdf/english/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
-- [Έλεγχος PDF για Υπογραφές – Πώς να Καταγράψετε Υπογραφές σε C# με Aspose.PDF](/pdf/english/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
-- [Πώς να Επικυρώσετε Υπογραφές σε PDF χρησιμοποιώντας Aspose – Tutorial C#](/pdf/english/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)
+- [εκμάθηση εξαγωγής υπογραφής PDF – Πώς να Καταγράψετε Υπογραφές PDF σε C#](/pdf/el/net/programming-with-security-and-signatures/pdf-signature-extraction-tutorial-how-to-list-pdf-signatures/)
+- [Έλεγχος PDF για Υπογραφές – Πώς να Καταγράψετε Υπογραφές σε C# με Aspose.PDF](/pdf/el/net/programming-with-security-and-signatures/check-pdf-for-signatures-how-to-list-signatures-in-c-with-as/)
+- [Πώς να Επικυρώσετε Υπογραφές σε PDF χρησιμοποιώντας Aspose – Tutorial C#](/pdf/el/net/programming-with-security-and-signatures/how-to-validate-signatures-in-pdf-using-aspose-c-tutorial/)

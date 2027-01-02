@@ -220,6 +220,6 @@ Otworzenie `Summary_out.pdf` wyświetla to samo podsumowanie sformatowane jako d
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak zainicjować klienta API OpenAI w C# z Aspose.Pdf.AI i streszczyć PDF przy użyciu AI](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Jak wyodrębnić i zapisać konkretne strony PDF przy użyciu Aspose.PDF dla .NET – kompleksowy przewodnik](/pdf/english/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
-- [Wyodrębnianie wartości pól PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/english/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)
+- [Jak zainicjować klienta API OpenAI w C# z Aspose.Pdf.AI i streszczyć PDF przy użyciu AI](/pdf/pl/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Jak wyodrębnić i zapisać konkretne strony PDF przy użyciu Aspose.PDF dla .NET – kompleksowy przewodnik](/pdf/pl/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
+- [Wyodrębnianie wartości pól PDF przy użyciu Aspose.PDF dla .NET: przewodnik krok po kroku](/pdf/pl/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)

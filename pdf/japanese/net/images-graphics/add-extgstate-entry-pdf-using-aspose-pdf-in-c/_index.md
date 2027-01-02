@@ -230,6 +230,6 @@ class AddExtGStateExample
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose.PDF を使用したカスタム ExtGState PDF の追加 – ステップバイステップガイド](/pdf/english/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Aspose.PDF for .NET (C#) を使用して PDF に graphics state を追加する](/pdf/english/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
-- [Aspose PDF を使用した C# での PDF への透明度追加 – ステップバイステップガイド](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Aspose.PDF を使用したカスタム ExtGState PDF の追加 – ステップバイステップガイド](/pdf/ja/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Aspose.PDF for .NET (C#) を使用して PDF に graphics state を追加する](/pdf/ja/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
+- [Aspose PDF を使用した C# での PDF への透明度追加 – ステップバイステップガイド](/pdf/ja/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)

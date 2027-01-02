@@ -221,6 +221,6 @@ PDF summary saved to: C:\Path\To\PdfSummarizer\Data\Summary_out.pdf
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
 
-- [Hogyan inicializáld az OpenAI API klienst C#‑ban az Aspose.Pdf.AI‑val és összefoglalj PDF‑et AI‑val](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
-- [Hogyan vonj ki és ments el specifikus PDF oldalakat az Aspose.PDF for .NET használatával – átfogó útmutató](/pdf/english/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
-- [PDF mezőértékek kinyerése az Aspose.PDF for .NET segítségével: lépésről‑lépésre útmutató](/pdf/english/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)
+- [Hogyan inicializáld az OpenAI API klienst C#‑ban az Aspose.Pdf.AI‑val és összefoglalj PDF‑et AI‑val](/pdf/hu/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)
+- [Hogyan vonj ki és ments el specifikus PDF oldalakat az Aspose.PDF for .NET használatával – átfogó útmutató](/pdf/hu/net/document-manipulation/extract-save-pdf-pages-aspose-net/)
+- [PDF mezőértékek kinyerése az Aspose.PDF for .NET segítségével: lépésről‑lépésre útmutató](/pdf/hu/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)

@@ -221,6 +221,6 @@ L'ouverture de `Summary_out.pdf` affiche le même résumé formaté en document 
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Comment initialiser le client API OpenAI en C# avec Aspose.Pdf.AI et résumer un PDF avec l'IA](/pdf/english/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)  
-- [Comment extraire et enregistrer des pages PDF spécifiques avec Aspose.PDF pour .NET – Guide complet](/pdf/english/net/document-manipulation/extract-save-pdf-pages-aspose-net/)  
-- [Extraire les valeurs des champs PDF avec Aspose.PDF pour .NET : guide étape par étape](/pdf/english/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)
+- [Comment initialiser le client API OpenAI en C# avec Aspose.Pdf.AI et résumer un PDF avec l'IA](/pdf/fr/net/document-creation/how-to-initialize-openai-client-and-summarize-pdf-with-ai/)  
+- [Comment extraire et enregistrer des pages PDF spécifiques avec Aspose.PDF pour .NET – Guide complet](/pdf/fr/net/document-manipulation/extract-save-pdf-pages-aspose-net/)  
+- [Extraire les valeurs des champs PDF avec Aspose.PDF pour .NET : guide étape par étape](/pdf/fr/net/text-operations/extract-pdf-field-values-aspose-dotnet-guide/)

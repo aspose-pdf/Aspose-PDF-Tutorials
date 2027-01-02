@@ -233,6 +233,6 @@ class AddExtGStateExample
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Προσθήκη προσαρμοσμένου ExtGState PDF με Aspose.PDF – οδηγός βήμα‑βήμα](/pdf/english/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Προσθήκη graphics state σε PDF χρησιμοποιώντας Aspose.PDF για .NET (C#)](/pdf/english/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
-- [Προσθήκη διαφάνειας σε PDF με Aspose PDF σε C# – Οδηγός βήμα‑βήμα](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Προσθήκη προσαρμοσμένου ExtGState PDF με Aspose.PDF – οδηγός βήμα‑βήμα](/pdf/el/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Προσθήκη graphics state σε PDF χρησιμοποιώντας Aspose.PDF για .NET (C#)](/pdf/el/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
+- [Προσθήκη διαφάνειας σε PDF με Aspose PDF σε C# – Οδηγός βήμα‑βήμα](/pdf/el/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)

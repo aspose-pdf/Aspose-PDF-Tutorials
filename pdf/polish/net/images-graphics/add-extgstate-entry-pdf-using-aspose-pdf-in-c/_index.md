@@ -233,6 +233,6 @@ Aby zagłębić się bardziej, zobacz oficjalną dokumentację Aspose.Pdf dotycz
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Dodaj niestandardowy ExtGState PDF przy użyciu Aspose.PDF – przewodnik krok po kroku](/pdf/english/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
-- [Dodaj stan graficzny do PDF przy użyciu Aspose.PDF dla .NET (C#)](/pdf/english/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
-- [Dodaj przezroczystość do PDF przy użyciu Aspose PDF w C# – przewodnik krok po kroku](/pdf/english/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
+- [Dodaj niestandardowy ExtGState PDF przy użyciu Aspose.PDF – przewodnik krok po kroku](/pdf/pl/net/images-graphics/add-custom-extgstate-pdf-with-aspose-pdf-step-by-step-guide/)
+- [Dodaj stan graficzny do PDF przy użyciu Aspose.PDF dla .NET (C#)](/pdf/pl/net/programming-with-operators/how-to-add-graphics-state-pdf-using-aspose-pdf-in-c/)
+- [Dodaj przezroczystość do PDF przy użyciu Aspose PDF w C# – przewodnik krok po kroku](/pdf/pl/net/images-graphics/add-transparency-to-pdf-with-aspose-pdf-in-c-step-by-step-gu/)
