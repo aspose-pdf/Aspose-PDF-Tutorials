@@ -1,0 +1,7 @@
+Title: Add extgstate entry pdf using Aspose.Pdf in C#
+Slug: add-extgstate-entry-pdf-using-aspose-pdf-in-c
+Category: images-graphics
+ProcessedDate: 2027-01-02T06:59:06.868108
+SourceRepo: AI Search API
+Keywords: add extgstate entry pdf
+PRNumber: 1133
