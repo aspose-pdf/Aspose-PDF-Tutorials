@@ -235,4 +235,4 @@ Feel free to tweak the OCSP endpoint, plug in your own certificate store, or ext
 ## Related Tutorials
 
 - [verify pdf signature in C# – Complete Guide to Validate Digital Signature PDF](/pdf/net/digital-signatures/verify-pdf-signature-in-c-complete-guide-to-validate-digital/)
-- [Aspose Pdf Net Verify Digital Signature](/pdf/hindi/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)
+- [Aspose Pdf Net Verify Digital Signature](/pdf/net/digital-signatures/aspose-pdf-net-verify-digital-signature/)

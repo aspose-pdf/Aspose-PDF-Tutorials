@@ -306,4 +306,4 @@ The following tutorials cover closely related topics that build on the technique
 
 - [How to Extract PDF Signature Information Using Aspose.PDF .NET: A Step-by-Step Guide](/pdf/net/digital-signatures/extract-pdf-signature-info-aspose-pdf-net/)
 - [How to Extract Images from PDF Signature Fields using Aspose.PDF for .NET: A Step-by-Step Guide](/pdf/net/forms-annotations/extract-images-from-pdf-signature-fields-aspose-pdf-net/)
-- [Digital Signature Aspose Pdf Net Tutorial](/pdf/hindi/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
+- [Digital Signature Aspose Pdf Net Tutorial](/pdf/net/digital-signatures/digital-signature-aspose-pdf-net-tutorial/)
