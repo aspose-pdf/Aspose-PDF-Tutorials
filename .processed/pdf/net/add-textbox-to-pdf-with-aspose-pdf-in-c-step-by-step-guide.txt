@@ -1,0 +1,7 @@
+Title: Add textbox to PDF with Aspose.PDF in C# – step‑by‑step guide
+Slug: add-textbox-to-pdf-with-aspose-pdf-in-c-step-by-step-guide
+Category: programming-with-forms
+ProcessedDate: 2027-01-02T06:59:04.456410
+SourceRepo: AI Search API
+Keywords: add textbox to pdf, create pdf form field, load existing pdf, save updated pdf, how to add textbox
+PRNumber: 1133
